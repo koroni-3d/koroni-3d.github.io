@@ -1,0 +1,571 @@
+{
+  "measurementDE": "Maßstudie für die Einrichtung, örtliche Koordinaten U Ost und V Süd, Höhe ab Schwelle. Durchgänge an den vorgeschlagenen Möbeln geprüft, keine baurechtliche Prüfung.",
+  "measurementEL": "Σπουδή εξοπλισμού. Τοπικές συντεταγμένες U ανατολικά και V νότια, ύψη από το κατώφλι. Έλεγχος διέλευσης ανάμεσα στα προτεινόμενα έπιπλα, χωρίς έλεγχο πολεοδομικών διατάξεων.",
+  "cameraArgs": "u v height yaw pitch roll f k1. Angles in degrees, frame 878 × 747. Reprojection error before radial distortion correction.",
+  "originXYZ": [
+    -41.786,
+    1.639,
+    -243.536
+  ],
+  "axisDeg": -1.178,
+  "photo": "https://koroni-guide.gr/wp-content/uploads/2020/06/115702935_323357965702597_9211333449206381060_n.jpg",
+  "trials": [
+    {
+      "label": "soft",
+      "parameters": [
+        3.7611,
+        -4.7294,
+        1.2658,
+        220.0083,
+        -4.0365,
+        -0.6203,
+        569.1667,
+        0.0107
+      ],
+      "rmsPx": 7.74,
+      "levels": {
+        "westEndBase": {
+          "uva": [
+            319,
+            435,
+            0
+          ],
+          "UV": [
+            0.36,
+            1.674
+          ]
+        },
+        "sharedTopSE": {
+          "uva": [
+            451,
+            404,
+            0.603
+          ],
+          "UV": [
+            0.286,
+            -0.765
+          ]
+        },
+        "sharedTopNW": {
+          "uva": [
+            706,
+            430,
+            0.603
+          ],
+          "UV": [
+            -0.005,
+            -2.997
+          ]
+        },
+        "benchBaseS": {
+          "uva": [
+            478,
+            502,
+            -0.17
+          ],
+          "UV": [
+            0.464,
+            -1.304
+          ]
+        },
+        "benchBaseN": {
+          "uva": [
+            596,
+            548,
+            -0.17
+          ],
+          "UV": [
+            0.597,
+            -2.566
+          ]
+        },
+        "curbWest": {
+          "uva": [
+            593,
+            579,
+            -0.17
+          ],
+          "UV": [
+            1.015,
+            -2.832
+          ]
+        },
+        "curbEast": {
+          "uva": [
+            389,
+            683,
+            -0.17
+          ],
+          "UV": [
+            2.478,
+            -2.863
+          ]
+        }
+      },
+      "caseSightAtV1_68": {
+        "lowerGlass": [
+          0.263,
+          0.827,
+          1.68
+        ],
+        "frameTop": [
+          0.389,
+          1.293,
+          1.68
+        ]
+      }
+    },
+    {
+      "label": "higherEye",
+      "parameters": [
+        3.6529,
+        -4.6159,
+        1.3943,
+        219.9829,
+        -5.4222,
+        -0.1609,
+        550.878,
+        0.0093
+      ],
+      "rmsPx": 7.19,
+      "levels": {
+        "westEndBase": {
+          "uva": [
+            319,
+            435,
+            0
+          ],
+          "UV": [
+            0.493,
+            1.441
+          ]
+        },
+        "sharedTopSE": {
+          "uva": [
+            451,
+            404,
+            0.603
+          ],
+          "UV": [
+            0.218,
+            -0.705
+          ]
+        },
+        "sharedTopNW": {
+          "uva": [
+            706,
+            430,
+            0.603
+          ],
+          "UV": [
+            -0.348,
+            -2.846
+          ]
+        },
+        "benchBaseS": {
+          "uva": [
+            478,
+            502,
+            -0.17
+          ],
+          "UV": [
+            0.407,
+            -1.273
+          ]
+        },
+        "benchBaseN": {
+          "uva": [
+            596,
+            548,
+            -0.17
+          ],
+          "UV": [
+            0.462,
+            -2.496
+          ]
+        },
+        "curbWest": {
+          "uva": [
+            593,
+            579,
+            -0.17
+          ],
+          "UV": [
+            0.869,
+            -2.751
+          ]
+        },
+        "curbEast": {
+          "uva": [
+            389,
+            683,
+            -0.17
+          ],
+          "UV": [
+            2.369,
+            -2.745
+          ]
+        }
+      },
+      "caseSightAtV1_68": {
+        "lowerGlass": [
+          0.276,
+          0.786,
+          1.68
+        ],
+        "frameTop": [
+          0.404,
+          1.258,
+          1.68
+        ]
+      }
+    },
+    {
+      "label": "lens650",
+      "parameters": [
+        4.2725,
+        -5.1774,
+        1.191,
+        220.9982,
+        -2.8025,
+        -0.5752,
+        646.9193,
+        0.0122
+      ],
+      "rmsPx": 9.66,
+      "levels": {
+        "westEndBase": {
+          "uva": [
+            319,
+            435,
+            0
+          ],
+          "UV": [
+            -0.002,
+            2.101
+          ]
+        },
+        "sharedTopSE": {
+          "uva": [
+            451,
+            404,
+            0.603
+          ],
+          "UV": [
+            0.221,
+            -0.691
+          ]
+        },
+        "sharedTopNW": {
+          "uva": [
+            706,
+            430,
+            0.603
+          ],
+          "UV": [
+            0.252,
+            -3.172
+          ]
+        },
+        "benchBaseS": {
+          "uva": [
+            478,
+            502,
+            -0.17
+          ],
+          "UV": [
+            0.476,
+            -1.302
+          ]
+        },
+        "benchBaseN": {
+          "uva": [
+            596,
+            548,
+            -0.17
+          ],
+          "UV": [
+            0.763,
+            -2.693
+          ]
+        },
+        "curbWest": {
+          "uva": [
+            593,
+            579,
+            -0.17
+          ],
+          "UV": [
+            1.237,
+            -3.008
+          ]
+        },
+        "curbEast": {
+          "uva": [
+            389,
+            683,
+            -0.17
+          ],
+          "UV": [
+            2.773,
+            -3.132
+          ]
+        }
+      },
+      "caseSightAtV1_68": {
+        "lowerGlass": [
+          0.159,
+          0.868,
+          1.68
+        ],
+        "frameTop": [
+          0.287,
+          1.318,
+          1.68
+        ]
+      }
+    },
+    {
+      "label": "lens1000",
+      "parameters": [
+        6.479,
+        -7.2678,
+        0.8884,
+        223.0065,
+        0.1988,
+        -0.174,
+        991.5645,
+        0.0071
+      ],
+      "rmsPx": 16.83,
+      "levels": {
+        "westEndBase": {
+          "uva": [
+            319,
+            435,
+            0
+          ],
+          "UV": [
+            -2.513,
+            5.051
+          ]
+        },
+        "sharedTopSE": {
+          "uva": [
+            451,
+            404,
+            0.603
+          ],
+          "UV": [
+            -0.609,
+            0.144
+          ]
+        },
+        "sharedTopNW": {
+          "uva": [
+            706,
+            430,
+            0.603
+          ],
+          "UV": [
+            1.9,
+            -4.416
+          ]
+        },
+        "benchBaseS": {
+          "uva": [
+            478,
+            502,
+            -0.17
+          ],
+          "UV": [
+            0.539,
+            -1.383
+          ]
+        },
+        "benchBaseN": {
+          "uva": [
+            596,
+            548,
+            -0.17
+          ],
+          "UV": [
+            1.608,
+            -3.461
+          ]
+        },
+        "curbWest": {
+          "uva": [
+            593,
+            579,
+            -0.17
+          ],
+          "UV": [
+            2.362,
+            -4.03
+          ]
+        },
+        "curbEast": {
+          "uva": [
+            389,
+            683,
+            -0.17
+          ],
+          "UV": [
+            4.266,
+            -4.64
+          ]
+        }
+      },
+      "caseSightAtV1_68": {
+        "lowerGlass": [
+          -0.123,
+          0.975,
+          1.68
+        ],
+        "frameTop": [
+          0.012,
+          1.384,
+          1.68
+        ]
+      }
+    }
+  ],
+  "paths": [
+    {
+      "uv": [
+        [
+          1.292,
+          -3.12
+        ],
+        [
+          1.292,
+          -0.48
+        ],
+        [
+          1.213,
+          0.1
+        ],
+        [
+          1.213,
+          1.01
+        ],
+        [
+          3.14,
+          1.01
+        ]
+      ],
+      "clearanceM": 0.512,
+      "limitingFeature": "bench1"
+    },
+    {
+      "uv": [
+        [
+          -1.292,
+          -3.12
+        ],
+        [
+          -1.292,
+          -0.48
+        ],
+        [
+          -1.214,
+          0.1
+        ],
+        [
+          -1.214,
+          1.01
+        ],
+        [
+          -3.14,
+          1.01
+        ]
+      ],
+      "clearanceM": 0.512,
+      "limitingFeature": "bench-1"
+    },
+    {
+      "uv": [
+        [
+          -3.14,
+          1.01
+        ],
+        [
+          3.14,
+          1.01
+        ]
+      ],
+      "clearanceM": 0.638,
+      "limitingFeature": "counter"
+    },
+    {
+      "uv": [
+        [
+          -0.28,
+          1.02
+        ],
+        [
+          -0.28,
+          2.476
+        ],
+        [
+          -0.73,
+          2.58
+        ],
+        [
+          -2.77,
+          2.58
+        ]
+      ],
+      "clearanceM": 0.397,
+      "limitingFeature": "counter"
+    },
+    {
+      "uv": [
+        [
+          -0.18,
+          1.02
+        ],
+        [
+          -0.18,
+          2.215
+        ],
+        [
+          -0.061,
+          2.825
+        ],
+        [
+          0.052,
+          3.192
+        ],
+        [
+          0.34,
+          3.235
+        ],
+        [
+          3.11,
+          3.235
+        ]
+      ],
+      "clearanceM": 0.422,
+      "limitingFeature": "coverR"
+    }
+  ],
+  "diagnostic": "At a given uva input, the first two numbers are source pixels, a the assumed height. UV local ground coordinates. Width is twice the radius given for straight lines. This is a conservative box approximation.",
+  "vitrineCrossSection": {
+    "frontV": 1.67,
+    "glassFootVH": [
+      1.83,
+      0.965
+    ],
+    "glassHeadVH": [
+      2.255,
+      1.36
+    ],
+    "rearVH": [
+      2.725,
+      1.36
+    ],
+    "comparativeSource": "https://www.isaitaly.com/wp-content/uploads/2018/09/01.08.2024_ISA-Millennium-Brochure-PA.pdf#page=18"
+  }
+}

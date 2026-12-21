@@ -1,0 +1,382 @@
+{
+  "koCo_79": {
+    "pose": [
+      164.828514,
+      5.249889,
+      -321.313807,
+      66.958121,
+      7.537261,
+      -229.204617,
+      9.018191
+    ],
+    "referencePixels": [
+      960,
+      720
+    ],
+    "originalSize": [
+      4608,
+      3456
+    ],
+    "aspect": 1.3333333333333333,
+    "rollZ": 0.0,
+    "shiftPx": [
+      0.0,
+      0.0
+    ],
+    "focalMM": 82,
+    "accuracy": {
+      "n": 68,
+      "medianPx": 3.38,
+      "rmsPx": 4.61,
+      "p95Px": 7.39,
+      "maxPx": 15.04
+    },
+    "groups": {
+      "Fassade": {
+        "n": 16,
+        "medianPx": 2.62,
+        "rmsPx": 3.5,
+        "p95Px": 6.77,
+        "maxPx": 6.93
+      },
+      "Bögen": {
+        "n": 14,
+        "medianPx": 5.98,
+        "rmsPx": 5.96,
+        "p95Px": 8.57,
+        "maxPx": 8.62
+      },
+      "Fenster": {
+        "n": 24,
+        "medianPx": 3.3,
+        "rmsPx": 3.98,
+        "p95Px": 6.67,
+        "maxPx": 7.04
+      },
+      "Balkone": {
+        "n": 10,
+        "medianPx": 2.33,
+        "rmsPx": 2.86,
+        "p95Px": 4.42,
+        "maxPx": 4.56
+      },
+      "Dach": {
+        "n": 4,
+        "medianPx": 5.1,
+        "rmsPx": 8.55,
+        "p95Px": 13.66,
+        "maxPx": 15.04
+      },
+      "Nebenhaus": {
+        "n": 14,
+        "medianPx": 1.37,
+        "rmsPx": 3.06,
+        "p95Px": 7.08,
+        "maxPx": 8.12
+      }
+    },
+    "source": "https://commons.wikimedia.org/wiki/File:%CE%91%CF%81%CF%87%CE%BF%CE%BD%CF%84%CE%B9%CE%BA%CF%8C_%CE%A4%CE%B1%CF%81%CF%83%CE%BF%CF%8D%CE%BB%CE%B7%2C_%CE%9A%CE%BF%CF%81%CF%8E%CE%BD%CE%B7_2016.jpg",
+    "draftView": "79-0",
+    "note": "Nordseite vom Hafen mit Teleobjektiv. Eine Palme und eine Leuchte der virtuellen Promenade verdecken Teile der Fassade. Dachdetails in der Ferne und bewegliche Objekte sind angenähert.",
+    "photo": {
+      "author": "C messier",
+      "license": "CC BY-SA 4.0",
+      "taken": "2017-08-12 07:04",
+      "camera": "Olympus E-PL5"
+    },
+    "points": "vergleich-punkte.json",
+    "method": "Von Hand zugeordnete Passpunkte an den Fassaden. Robuste perspektivische Ausgleichung in Szenenmetern mit EXIF-Brennweite als Näherungswert, Weltvertikale +Y. Die Pose enthält Position XYZ, Blickziel XYZ und vertikalen Bildwinkel in Grad. Die Pixelresiduen beziehen sich auf die angegebene 960-Pixel-Ansicht und die ausgewählten Punkte am Haupthaus. Sie messen die Bilddeckung und erlauben keine Aussage zur Vermessungsgenauigkeit. Das Nebenhaus war vom Fit ausgenommen.",
+    "alternative": {
+      "pose": [
+        164.903823,
+        5.034541,
+        -321.125335,
+        66.947053,
+        7.484525,
+        -229.222668,
+        9.024071
+      ],
+      "rollZ": 0.00766275,
+      "shiftPx": [
+        0.4506,
+        2.76594
+      ],
+      "accuracy": {
+        "n": 68,
+        "medianPx": 3.53,
+        "rmsPx": 4.48,
+        "p95Px": 7.33,
+        "maxPx": 13.92
+      },
+      "draftView": "79-3",
+      "method": "Optionale Schätzung bei korrigierter Perspektive. Nach camera.lookAt folgt camera.rotateZ(rollZ) im Bogenmaß. Für die eigenen Bildabmessungen w, h und s=w/960 folgt camera.setViewOffset(w,h,-shiftPx[0]*s,-shiftPx[1]*s,w,h). Die Hauptpose benötigt beides nicht."
+    },
+    "alternativeFree": {
+      "pose": [
+        123.918017,
+        6.899497,
+        -273.412925,
+        66.956928,
+        7.502231,
+        -229.604019,
+        17.233902
+      ],
+      "rollZ": 0.0,
+      "shiftPx": [
+        0.0,
+        0.0
+      ],
+      "accuracy": {
+        "n": 68,
+        "medianPx": 6.28,
+        "rmsPx": 7.51,
+        "p95Px": 12.83,
+        "maxPx": 15.47
+      },
+      "draftView": "79-A28",
+      "method": "Kürzere Aufnahmeentfernung und entsprechend weiterer Bildwinkel. Die zusätzliche Palme der virtuellen Promenade rückt an den rechten Rand. Diese Variante verändert Teile der Perspektive."
+    },
+    "comparison": {
+      "draftView": "79-0-trim",
+      "poseKey": "pose",
+      "nearM": 4,
+      "omitLayers": [
+        "Promenade",
+        "Fischerhafen"
+      ],
+      "omitLayersContaining": [
+        "Φοίνικες"
+      ],
+      "instruction": "Im 3D-Vergleichsbild den simulierten Vordergrund mit Palmen, Mobiliar und Booten ausblenden und dies kennzeichnen. Die Bildperspektive bleibt gleich. Die nähere Schnittebene stabilisiert den Tiefenpuffer bei der Teleaufnahme. Nach der Aufnahme alle Ebenen und die nahen Schnittebenenwerte der Kamera und des Postprocessings wiederherstellen."
+    }
+  },
+  "koCo_80": {
+    "pose": [
+      83.806256,
+      3.509841,
+      -241.349952,
+      67.373466,
+      7.042417,
+      -229.29372,
+      48.037004
+    ],
+    "referencePixels": [
+      960,
+      720
+    ],
+    "originalSize": [
+      4582,
+      3436
+    ],
+    "aspect": 1.3335273573923165,
+    "rollZ": 0.0,
+    "shiftPx": [
+      0.0,
+      0.0
+    ],
+    "focalMM": 14,
+    "accuracy": {
+      "n": 61,
+      "medianPx": 6.89,
+      "rmsPx": 8.68,
+      "p95Px": 14.32,
+      "maxPx": 25.15
+    },
+    "groups": {
+      "Fassade": {
+        "n": 12,
+        "medianPx": 9.07,
+        "rmsPx": 9.58,
+        "p95Px": 14.89,
+        "maxPx": 15.65
+      },
+      "Bögen": {
+        "n": 18,
+        "medianPx": 7.67,
+        "rmsPx": 8.8,
+        "p95Px": 12.24,
+        "maxPx": 12.25
+      },
+      "Fenster": {
+        "n": 18,
+        "medianPx": 4.83,
+        "rmsPx": 5.75,
+        "p95Px": 8.98,
+        "maxPx": 9.29
+      },
+      "Balkone": {
+        "n": 10,
+        "medianPx": 6.61,
+        "rmsPx": 6.17,
+        "p95Px": 7.64,
+        "maxPx": 7.67
+      },
+      "Dach": {
+        "n": 3,
+        "medianPx": 16.86,
+        "rmsPx": 19.34,
+        "p95Px": 24.32,
+        "maxPx": 25.15
+      },
+      "Nebenhaus": {
+        "n": 12,
+        "medianPx": 4.38,
+        "rmsPx": 8.11,
+        "p95Px": 14.97,
+        "maxPx": 16.21
+      }
+    },
+    "source": "https://commons.wikimedia.org/wiki/File:%CE%91%CF%81%CF%87%CE%BF%CE%BD%CF%84%CE%B9%CE%BA%CF%8C_%CE%A4%CE%B1%CF%81%CF%83%CE%BF%CF%8D%CE%BB%CE%B7%2C_%CE%9A%CE%BF%CF%81%CF%8E%CE%BD%CE%B7_2105-HDR.jpg",
+    "draftView": "80-0",
+    "note": "Nordecke bei Dämmerung. Das Foto zeigt eine geöffnete Tür und Licht im Ausstellungsraum. Das Modell zeigt die Tagesfassung mit geschlossenen Türen zur Hafenseite.",
+    "photo": {
+      "author": "C messier",
+      "license": "CC BY-SA 4.0",
+      "taken": "2017-08-13 21:04",
+      "camera": "Olympus E-PL5"
+    },
+    "points": "vergleich-punkte.json",
+    "method": "Von Hand zugeordnete Passpunkte an den Fassaden. Robuste perspektivische Ausgleichung in Szenenmetern mit EXIF-Brennweite als Näherungswert, Weltvertikale +Y. Die Pose enthält Position XYZ, Blickziel XYZ und vertikalen Bildwinkel in Grad. Die Pixelresiduen beziehen sich auf die angegebene 960-Pixel-Ansicht und die ausgewählten Punkte am Haupthaus. Sie messen die Bilddeckung und erlauben keine Aussage zur Vermessungsgenauigkeit. Das Nebenhaus war vom Fit ausgenommen.",
+    "alternative": {
+      "pose": [
+        84.682558,
+        3.106019,
+        -242.525898,
+        66.731681,
+        3.759161,
+        -230.000041,
+        46.077672
+      ],
+      "rollZ": 0.00380306,
+      "shiftPx": [
+        38.37254,
+        131.03431
+      ],
+      "accuracy": {
+        "n": 61,
+        "medianPx": 5.45,
+        "rmsPx": 6.84,
+        "p95Px": 12.86,
+        "maxPx": 18.76
+      },
+      "draftView": "80-3",
+      "method": "Optionale Schätzung bei korrigierter Perspektive. Nach camera.lookAt folgt camera.rotateZ(rollZ) im Bogenmaß. Für die eigenen Bildabmessungen w, h und s=w/960 folgt camera.setViewOffset(w,h,-shiftPx[0]*s,-shiftPx[1]*s,w,h). Die Hauptpose benötigt beides nicht."
+    },
+    "comparison": {
+      "draftView": "80-3",
+      "poseKey": "alternative.pose",
+      "instruction": "Im direkten Schiebevergleich ist die Variante mit geschätztem Bildversatz und Kamerarollwinkel genauer. Auch die einfache Pose erzielt eine vergleichbare Ausrichtung."
+    }
+  },
+  "koCo_81": {
+    "pose": [
+      82.249348,
+      4.884153,
+      -208.142712,
+      66.786374,
+      7.541815,
+      -225.493569,
+      48.635878
+    ],
+    "referencePixels": [
+      960,
+      696
+    ],
+    "originalSize": [
+      4472,
+      3244
+    ],
+    "aspect": 1.378545006165228,
+    "rollZ": 0.0,
+    "shiftPx": [
+      0.0,
+      0.0
+    ],
+    "focalMM": 14,
+    "accuracy": {
+      "n": 68,
+      "medianPx": 8.76,
+      "rmsPx": 13.09,
+      "p95Px": 23.91,
+      "maxPx": 41.53
+    },
+    "groups": {
+      "Fassade": {
+        "n": 14,
+        "medianPx": 11.68,
+        "rmsPx": 13.77,
+        "p95Px": 22.16,
+        "maxPx": 24.64
+      },
+      "Bögen": {
+        "n": 21,
+        "medianPx": 7.6,
+        "rmsPx": 11.85,
+        "p95Px": 22.55,
+        "maxPx": 27.55
+      },
+      "Fenster": {
+        "n": 20,
+        "medianPx": 8.34,
+        "rmsPx": 9.9,
+        "p95Px": 16.24,
+        "maxPx": 17.77
+      },
+      "Balkone": {
+        "n": 10,
+        "medianPx": 6.09,
+        "rmsPx": 8.63,
+        "p95Px": 14.82,
+        "maxPx": 15.66
+      },
+      "Dach": {
+        "n": 3,
+        "medianPx": 37.76,
+        "rmsPx": 33.4,
+        "p95Px": 41.16,
+        "maxPx": 41.53
+      }
+    },
+    "source": "https://commons.wikimedia.org/wiki/File:%CE%91%CF%81%CF%87%CE%BF%CE%BD%CF%84%CE%B9%CE%BA%CF%8C_%CE%A4%CE%B1%CF%81%CF%83%CE%BF%CF%8D%CE%BB%CE%B7-%CE%91%CE%BE%CE%B5%CE%BB%CE%BF%CF%8D_1270.jpg",
+    "draftView": "81-0",
+    "note": "Ostarkade bei Nacht. Der virtuelle Standpunkt liegt über dem ansteigenden Platz. Nahe der linken Dachkante ist der Versatz am größten. Die Palme im fotografischen Vordergrund verdeckt einen Teil der Nordseite.",
+    "photo": {
+      "author": "C messier",
+      "license": "CC BY-SA 4.0",
+      "taken": "2017-08-05 00:43",
+      "camera": "Olympus E-PL5"
+    },
+    "points": "vergleich-punkte.json",
+    "method": "Von Hand zugeordnete Passpunkte an den Fassaden. Robuste perspektivische Ausgleichung in Szenenmetern mit EXIF-Brennweite als Näherungswert, Weltvertikale +Y. Die Pose enthält Position XYZ, Blickziel XYZ und vertikalen Bildwinkel in Grad. Die Pixelresiduen beziehen sich auf die angegebene 960-Pixel-Ansicht und die ausgewählten Punkte am Haupthaus. Sie messen die Bilddeckung und erlauben keine Aussage zur Vermessungsgenauigkeit. Das Nebenhaus war vom Fit ausgenommen.",
+    "alternative": {
+      "pose": [
+        84.935835,
+        5.162942,
+        -206.990164,
+        70.384559,
+        3.598755,
+        -228.29573,
+        44.996062
+      ],
+      "rollZ": 0.0298807,
+      "shiftPx": [
+        164.61528,
+        130.37727
+      ],
+      "accuracy": {
+        "n": 68,
+        "medianPx": 4.68,
+        "rmsPx": 8.82,
+        "p95Px": 18.81,
+        "maxPx": 33.12
+      },
+      "draftView": "81-3",
+      "method": "Optionale Schätzung bei korrigierter Perspektive. Nach camera.lookAt folgt camera.rotateZ(rollZ) im Bogenmaß. Für die eigenen Bildabmessungen w, h und s=w/960 folgt camera.setViewOffset(w,h,-shiftPx[0]*s,-shiftPx[1]*s,w,h). Die Hauptpose benötigt beides nicht."
+    },
+    "comparison": {
+      "draftView": "81-3",
+      "poseKey": "alternative.pose",
+      "instruction": "Im direkten Schiebevergleich ist die Variante mit geschätztem Bildversatz und Kamerarollwinkel genauer. Auch die einfache Pose erzielt eine vergleichbare Ausrichtung."
+    }
+  }
+}

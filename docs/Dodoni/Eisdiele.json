@@ -1,0 +1,1064 @@
+{
+  "site": "Δωδώνη",
+  "recordDE": "Geometrische Annäherung an die Aufnahme von Mai 2019. Annahmen, Maße und Unsicherheit siehe Eisdiele.md. Die Fußbodenhöhe gilt nur für die Vorderfront.",
+  "recordEL": "Γεωμετρική προσέγγιση της λήψης του Μαΐου 2019. Παραδοχές, διαστάσεις και αβεβαιότητα στο Eisdiele.md. Η στάθμη δαπέδου αφορά μόνο την πρόσοψη.",
+  "axis": "X east, Z south, Y project height. All dimensions in metres unless noted. Camera in project units. Heights of rails measured from pavement, opening heights and sign from common threshold.",
+  "pavingY": 1.24,
+  "photo": {
+    "author": "Jean Housen",
+    "year": "2019",
+    "title": "20190508 238 koroni.jpg",
+    "license": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:20190508_238_koroni.jpg",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "id": "koCo_23",
+    "exifLocal": "2019-05-08 13:41:47",
+    "size": [
+      6000,
+      4000
+    ]
+  },
+  "comparison": {
+    "title": "Καφέ – Παγωτά ΔΩΔΩΝΗ - Σύλλογος Επαγγελματιών Κορώνης",
+    "url": "https://koroni-guide.gr/καφέ-παγωτά-δωδωνη/",
+    "published": "2020-06-30",
+    "terms": "Reference only. Unlicensed for onward distribution. Photograph dates unknown.",
+    "urlChecks": {
+      "dshop10": {
+        "url": "https://koroni-guide.gr/wp-content/uploads/2020/06/dodoni-pagota-koroni-messinias-825x510-1.jpg",
+        "size": [
+          825,
+          510
+        ],
+        "sha256": "47b866462b60c7767e4a32d29ac538c8eb9de9bde7bedff83a810c77bf4d191a",
+        "timestamp": ""
+      },
+      "dshop11": {
+        "url": "https://koroni-guide.gr/wp-content/uploads/2020/06/115702935_323357965702597_9211333449206381060_n.jpg",
+        "size": [
+          878,
+          747
+        ],
+        "sha256": "6e7caa6e2a1ee0c3a87cb2537a47af620959a7fdd3792ae7629a848fdd8dbfa7",
+        "timestamp": ""
+      },
+      "dshop12": {
+        "url": "https://koroni-guide.gr/wp-content/uploads/2020/06/111798314_632419990813483_2236314028702805325_n.jpg",
+        "size": [
+          1152,
+          1121
+        ],
+        "sha256": "580de3fbed31fde41e7738d173f70af6a91caf24055dc0a51ce20b56e22dff3d",
+        "timestamp": ""
+      },
+      "dshop13": {
+        "url": "https://koroni-guide.gr/wp-content/uploads/2020/06/107765847_600132840640646_3915504061260650745_n.jpg",
+        "size": [
+          1134,
+          850
+        ],
+        "sha256": "bb218fd9cb8ca84991bd4a345d6276f4a05ad33f21c4938b6481bce9f019cec2",
+        "timestamp": ""
+      },
+      "dshop14": {
+        "url": "https://koroni-guide.gr/wp-content/uploads/2020/06/107602447_670279693525625_7753519267056800873_n.jpg",
+        "size": [
+          1008,
+          756
+        ],
+        "sha256": "d1342467716f990732e483ae001a4ca2bcbdcaac0cc23fc24ba7fc40ae777deb",
+        "timestamp": ""
+      }
+    }
+  },
+  "osm": {
+    "node": 1649079855,
+    "xz": [
+      -39.42,
+      -236.64
+    ],
+    "credit": "© OpenStreetMap contributors, ODbL 1.0, https://www.openstreetmap.org/copyright"
+  },
+  "ms": {
+    "part": "east of m98263",
+    "alternative": "crossing toward m110321",
+    "credit": "Microsoft Global ML Building Footprints, CDLA-Permissive 2.0, https://github.com/microsoft/GlobalMLBuildingFootprints"
+  },
+  "weights": {
+    "alignMS": [
+      [
+        13,
+        -41.8,
+        0.22
+      ],
+      [
+        14,
+        -243.55,
+        0.4
+      ],
+      [
+        18,
+        0.34,
+        0.06
+      ],
+      [
+        2,
+        1.56,
+        0.075
+      ]
+    ],
+    "alignOSM": [
+      [
+        13,
+        -40.0,
+        0.22
+      ],
+      [
+        14,
+        -243.5,
+        0.4
+      ],
+      [
+        18,
+        0.34,
+        0.06
+      ]
+    ],
+    "eastLimit": [
+      [
+        13,
+        -38.5,
+        0.22
+      ],
+      [
+        14,
+        -243.3,
+        0.4
+      ]
+    ],
+    "softPriors": [],
+    "lowDoor": [
+      [
+        13,
+        -41.8,
+        0.22
+      ],
+      [
+        14,
+        -243.55,
+        0.4
+      ],
+      [
+        18,
+        0.3,
+        0.05
+      ],
+      [
+        17,
+        0.01,
+        0.0001
+      ]
+    ],
+    "highDoor": [
+      [
+        13,
+        -41.8,
+        0.22
+      ],
+      [
+        14,
+        -243.55,
+        0.4
+      ],
+      [
+        18,
+        0.35,
+        0.05
+      ],
+      [
+        17,
+        0.0115,
+        0.0001
+      ]
+    ]
+  },
+  "variants": [
+    {
+      "case": "alignMS",
+      "cost": 19.501,
+      "camera2019": {
+        "size": [
+          6000,
+          4000
+        ],
+        "pose": [
+          -70.756519,
+          2.7253813,
+          -262.8103771,
+          -69.7775491,
+          2.6735014,
+          -262.6063726,
+          47.405473
+        ],
+        "rollZ": -0.01192044
+      },
+      "panelRmsPx": 7.0,
+      "facadeRmsPx": 6.2,
+      "glassFrameEndXZ": [
+        [
+          -58.976,
+          -263.322
+        ],
+        [
+          -58.596,
+          -255.729
+        ]
+      ],
+      "glassFrameSpan": 7.602,
+      "glassDivisions": 6,
+      "glassRailLower": 1.065,
+      "glassRailUpper": 1.789,
+      "facadeCenterXYZ": [
+        -41.786,
+        1.639,
+        -243.536
+      ],
+      "facadeAngleDeg": -1.178,
+      "eastWestCornerXYZ": [
+        [
+          -37.643,
+          1.639,
+          -243.621
+        ],
+        [
+          -45.951,
+          1.639,
+          -243.45
+        ]
+      ],
+      "assumedWidth": 8.31,
+      "measuredSpacing": 2.451,
+      "heightAboveStreet": 0.399,
+      "axisMillimeterPerPixelHV": [
+        10.388,
+        10.978
+      ],
+      "entrances": [
+        {
+          "side": "east",
+          "axisXYZ": [
+            -40.566,
+            1.639,
+            -243.561
+          ],
+          "clear": 1.215,
+          "spring": 2.064,
+          "archCrown": 2.536
+        },
+        {
+          "side": "west",
+          "axisXYZ": [
+            -43.007,
+            1.639,
+            -243.511
+          ],
+          "clear": 1.174,
+          "spring": 2.086,
+          "archCrown": 2.558
+        }
+      ],
+      "signAboveSill": {
+        "width": 2.607,
+        "height": 0.549,
+        "top": 3.293
+      },
+      "controls": [
+        {
+          "note": "sign NE",
+          "HousenUV": [
+            4712,
+            1451
+          ],
+          "frontalUV": [
+            273,
+            84
+          ],
+          "error": [
+            8.024,
+            -6.687
+          ],
+          "xyz": [
+            -40.478,
+            4.91,
+            -243.563
+          ]
+        },
+        {
+          "note": "sign NW",
+          "HousenUV": [
+            4944,
+            1417
+          ],
+          "frontalUV": [
+            524,
+            81
+          ],
+          "error": [
+            3.93,
+            -4.809
+          ],
+          "xyz": [
+            -43.085,
+            4.943,
+            -243.509
+          ]
+        },
+        {
+          "note": "sign SE",
+          "HousenUV": [
+            4712,
+            1519
+          ],
+          "frontalUV": [
+            273,
+            133
+          ],
+          "error": [
+            7.462,
+            -1.045
+          ],
+          "xyz": [
+            -40.478,
+            4.372,
+            -243.563
+          ]
+        },
+        {
+          "note": "sign SW",
+          "HousenUV": [
+            4944,
+            1495
+          ],
+          "frontalUV": [
+            524,
+            131
+          ],
+          "error": [
+            3.1,
+            -1.46
+          ],
+          "xyz": [
+            -43.085,
+            4.394,
+            -243.509
+          ]
+        },
+        {
+          "note": "east arch crown",
+          "HousenUV": [
+            4733,
+            1540
+          ],
+          "frontalUV": [
+            281,
+            151
+          ],
+          "error": [
+            -7.026,
+            4.417
+          ],
+          "xyz": [
+            -40.561,
+            4.175,
+            -243.561
+          ]
+        },
+        {
+          "note": "west arch crown",
+          "HousenUV": [
+            4942,
+            1518
+          ],
+          "frontalUV": [
+            517,
+            149
+          ],
+          "error": [
+            -2.049,
+            5.366
+          ],
+          "xyz": [
+            -43.012,
+            4.197,
+            -243.511
+          ]
+        },
+        {
+          "note": "east transom",
+          "HousenUV": [
+            4733,
+            1606
+          ],
+          "frontalUV": [
+            281,
+            194
+          ],
+          "error": [
+            -7.524,
+            3.058
+          ],
+          "xyz": [
+            -40.561,
+            3.703,
+            -243.561
+          ]
+        },
+        {
+          "note": "west transom",
+          "HousenUV": [
+            4940,
+            1591
+          ],
+          "frontalUV": [
+            517,
+            192
+          ],
+          "error": [
+            -0.754,
+            2.0
+          ],
+          "xyz": [
+            -43.012,
+            3.725,
+            -243.511
+          ]
+        },
+        {
+          "note": "east opening right",
+          "HousenUV": [
+            4780,
+            1601
+          ],
+          "frontalUV": [
+            340,
+            193
+          ],
+          "error": [
+            -3.993,
+            3.498
+          ],
+          "xyz": [
+            -41.174,
+            3.714,
+            -243.548
+          ]
+        },
+        {
+          "note": "west opening left",
+          "HousenUV": [
+            4884,
+            1598
+          ],
+          "frontalUV": [
+            460,
+            192
+          ],
+          "error": [
+            0.663,
+            -1.666
+          ],
+          "xyz": [
+            -42.42,
+            3.725,
+            -243.523
+          ]
+        },
+        {
+          "note": "west opening right",
+          "HousenUV": [
+            4996,
+            1587
+          ],
+          "frontalUV": [
+            573,
+            192
+          ],
+          "error": [
+            -1.115,
+            2.602
+          ],
+          "xyz": [
+            -43.593,
+            3.725,
+            -243.499
+          ]
+        },
+        {
+          "note": "wall joint west edge",
+          "HousenUV": [
+            5186,
+            1432
+          ],
+          "frontalUV": [
+            752,
+            105
+          ],
+          "error": [
+            3.465,
+            -6.909
+          ],
+          "xyz": [
+            -45.452,
+            4.68,
+            -243.46
+          ]
+        },
+        {
+          "note": "outer west edge",
+          "HousenUV": [
+            5271,
+            1355
+          ],
+          "frontalUV": [
+            804,
+            90
+          ],
+          "error": [
+            -20.423,
+            36.635
+          ],
+          "xyz": [
+            -45.992,
+            4.844,
+            -243.449
+          ]
+        }
+      ],
+      "panelStationsXYZ": [
+        [
+          -58.976,
+          1.24,
+          -263.322
+        ],
+        [
+          -58.913,
+          1.24,
+          -262.056
+        ],
+        [
+          -58.849,
+          1.24,
+          -260.791
+        ],
+        [
+          -58.786,
+          1.24,
+          -259.525
+        ],
+        [
+          -58.723,
+          1.24,
+          -258.26
+        ],
+        [
+          -58.659,
+          1.24,
+          -256.994
+        ],
+        [
+          -58.596,
+          1.24,
+          -255.729
+        ]
+      ],
+      "terrainAtCenter": [
+        {
+          "z": -249,
+          "y": 1.24
+        },
+        {
+          "z": -246,
+          "y": 1.24
+        },
+        {
+          "z": -244,
+          "y": 1.28
+        },
+        {
+          "z": -243,
+          "y": 1.33
+        },
+        {
+          "z": -241,
+          "y": 1.47
+        },
+        {
+          "z": -239,
+          "y": 1.69
+        },
+        {
+          "z": -236,
+          "y": 2.16
+        },
+        {
+          "z": -232,
+          "y": 3.12
+        },
+        {
+          "z": -228,
+          "y": 4.26
+        }
+      ]
+    },
+    {
+      "case": "alignOSM",
+      "cost": 18.187,
+      "camera2019": {
+        "size": [
+          6000,
+          4000
+        ],
+        "pose": [
+          -68.8882216,
+          2.6150195,
+          -262.7668806,
+          -67.9094381,
+          2.5658429,
+          -262.5619832,
+          47.4242344
+        ],
+        "rollZ": -0.01228955
+      },
+      "panelRmsPx": 6.9,
+      "facadeRmsPx": 6.1,
+      "glassFrameEndXZ": [
+        [
+          -57.737,
+          -263.242
+        ],
+        [
+          -57.378,
+          -256.049
+        ]
+      ],
+      "glassFrameSpan": 7.202,
+      "glassDivisions": 6,
+      "glassRailLower": 1.009,
+      "glassRailUpper": 1.695,
+      "facadeCenterXYZ": [
+        -39.993,
+        1.622,
+        -243.494
+      ],
+      "facadeAngleDeg": -1.233,
+      "eastWestCornerXYZ": [
+        [
+          -35.868,
+          1.622,
+          -243.583
+        ],
+        [
+          -44.138,
+          1.622,
+          -243.405
+        ]
+      ],
+      "assumedWidth": 8.272,
+      "measuredSpacing": 2.44,
+      "heightAboveStreet": 0.382,
+      "axisMillimeterPerPixelHV": [
+        10.34,
+        10.921
+      ],
+      "entrances": [
+        {
+          "side": "east",
+          "axisXYZ": [
+            -38.778,
+            1.622,
+            -243.52
+          ],
+          "clear": 1.21,
+          "spring": 2.053,
+          "archCrown": 2.523
+        },
+        {
+          "side": "west",
+          "axisXYZ": [
+            -41.207,
+            1.622,
+            -243.468
+          ],
+          "clear": 1.168,
+          "spring": 2.075,
+          "archCrown": 2.545
+        }
+      ],
+      "signAboveSill": {
+        "width": 2.595,
+        "height": 0.546,
+        "top": 3.276
+      }
+    },
+    {
+      "case": "eastLimit",
+      "cost": 17.086,
+      "camera2019": {
+        "size": [
+          6000,
+          4000
+        ],
+        "pose": [
+          -67.1866281,
+          2.6857986,
+          -262.5129839,
+          -66.2083598,
+          2.6378048,
+          -262.3056407,
+          47.409293
+        ],
+        "rollZ": -0.01193943
+      },
+      "panelRmsPx": 6.9,
+      "facadeRmsPx": 5.8,
+      "glassFrameEndXZ": [
+        [
+          -55.341,
+          -262.987
+        ],
+        [
+          -54.972,
+          -255.346
+        ]
+      ],
+      "glassFrameSpan": 7.651,
+      "glassDivisions": 6,
+      "glassRailLower": 1.072,
+      "glassRailUpper": 1.8,
+      "facadeCenterXYZ": [
+        -38.498,
+        1.77,
+        -243.28
+      ],
+      "facadeAngleDeg": -1.206,
+      "eastWestCornerXYZ": [
+        [
+          -34.406,
+          1.77,
+          -243.366
+        ],
+        [
+          -42.609,
+          1.77,
+          -243.193
+        ]
+      ],
+      "assumedWidth": 8.205,
+      "measuredSpacing": 2.42,
+      "heightAboveStreet": 0.53,
+      "axisMillimeterPerPixelHV": [
+        10.256,
+        10.728
+      ],
+      "entrances": [
+        {
+          "side": "east",
+          "axisXYZ": [
+            -37.293,
+            1.77,
+            -243.305
+          ],
+          "clear": 1.2,
+          "spring": 2.017,
+          "archCrown": 2.478
+        },
+        {
+          "side": "west",
+          "axisXYZ": [
+            -39.702,
+            1.77,
+            -243.255
+          ],
+          "clear": 1.159,
+          "spring": 2.038,
+          "archCrown": 2.5
+        }
+      ],
+      "signAboveSill": {
+        "width": 2.574,
+        "height": 0.536,
+        "top": 3.218
+      }
+    },
+    {
+      "case": "softPriors",
+      "cost": 17.053,
+      "camera2019": {
+        "size": [
+          6000,
+          4000
+        ],
+        "pose": [
+          -66.3366156,
+          2.6868179,
+          -262.4351242,
+          -65.3581887,
+          2.6388669,
+          -262.2285308,
+          47.4128717
+        ],
+        "rollZ": -0.01196287
+      },
+      "panelRmsPx": 6.9,
+      "facadeRmsPx": 5.8,
+      "glassFrameEndXZ": [
+        [
+          -54.479,
+          -262.919
+        ],
+        [
+          -54.105,
+          -255.27
+        ]
+      ],
+      "glassFrameSpan": 7.659,
+      "glassDivisions": 6,
+      "glassRailLower": 1.073,
+      "glassRailUpper": 1.802,
+      "facadeCenterXYZ": [
+        -37.511,
+        1.773,
+        -243.141
+      ],
+      "facadeAngleDeg": -1.245,
+      "eastWestCornerXYZ": [
+        [
+          -33.403,
+          1.773,
+          -243.231
+        ],
+        [
+          -41.64,
+          1.773,
+          -243.052
+        ]
+      ],
+      "assumedWidth": 8.239,
+      "measuredSpacing": 2.431,
+      "heightAboveStreet": 0.533,
+      "axisMillimeterPerPixelHV": [
+        10.299,
+        10.757
+      ],
+      "entrances": [
+        {
+          "side": "east",
+          "axisXYZ": [
+            -36.302,
+            1.773,
+            -243.168
+          ],
+          "clear": 1.205,
+          "spring": 2.022,
+          "archCrown": 2.485
+        },
+        {
+          "side": "west",
+          "axisXYZ": [
+            -38.721,
+            1.773,
+            -243.115
+          ],
+          "clear": 1.164,
+          "spring": 2.044,
+          "archCrown": 2.506
+        }
+      ],
+      "signAboveSill": {
+        "width": 2.585,
+        "height": 0.538,
+        "top": 3.227
+      }
+    },
+    {
+      "case": "lowDoor",
+      "cost": 22.753,
+      "camera2019": {
+        "size": [
+          6000,
+          4000
+        ],
+        "pose": [
+          -69.2897333,
+          2.5300808,
+          -261.4107881,
+          -68.3073143,
+          2.4818544,
+          -261.2240989,
+          47.4314194
+        ],
+        "rollZ": -0.01324859
+      },
+      "panelRmsPx": 7.1,
+      "facadeRmsPx": 5.8,
+      "glassFrameEndXZ": [
+        [
+          -58.748,
+          -262.055
+        ],
+        [
+          -58.297,
+          -255.263
+        ]
+      ],
+      "glassFrameSpan": 6.807,
+      "glassDivisions": 6,
+      "glassRailLower": 0.954,
+      "glassRailUpper": 1.603,
+      "facadeCenterXYZ": [
+        -41.787,
+        1.651,
+        -243.791
+      ],
+      "facadeAngleDeg": -1.087,
+      "eastWestCornerXYZ": [
+        [
+          -37.789,
+          1.651,
+          -243.867
+        ],
+        [
+          -45.805,
+          1.651,
+          -243.714
+        ]
+      ],
+      "assumedWidth": 8.017,
+      "measuredSpacing": 2.365,
+      "heightAboveStreet": 0.411,
+      "axisMillimeterPerPixelHV": [
+        10.022,
+        10.091
+      ],
+      "entrances": [
+        {
+          "side": "east",
+          "axisXYZ": [
+            -40.61,
+            1.651,
+            -243.813
+          ],
+          "clear": 1.173,
+          "spring": 1.897,
+          "archCrown": 2.331
+        },
+        {
+          "side": "west",
+          "axisXYZ": [
+            -42.965,
+            1.651,
+            -243.768
+          ],
+          "clear": 1.132,
+          "spring": 1.917,
+          "archCrown": 2.351
+        }
+      ],
+      "signAboveSill": {
+        "width": 2.515,
+        "height": 0.505,
+        "top": 3.027
+      }
+    },
+    {
+      "case": "highDoor",
+      "cost": 19.746,
+      "camera2019": {
+        "size": [
+          6000,
+          4000
+        ],
+        "pose": [
+          -71.324394,
+          2.6599856,
+          -263.5724165,
+          -70.348072,
+          2.6108289,
+          -263.356094,
+          47.4026218
+        ],
+        "rollZ": -0.01174841
+      },
+      "panelRmsPx": 6.9,
+      "facadeRmsPx": 6.7,
+      "glassFrameEndXZ": [
+        [
+          -59.803,
+          -263.928
+        ],
+        [
+          -59.506,
+          -256.492
+        ]
+      ],
+      "glassFrameSpan": 7.442,
+      "glassDivisions": 6,
+      "glassRailLower": 1.042,
+      "glassRailUpper": 1.75,
+      "facadeCenterXYZ": [
+        -41.786,
+        1.599,
+        -243.378
+      ],
+      "facadeAngleDeg": -1.302,
+      "eastWestCornerXYZ": [
+        [
+          -37.612,
+          1.599,
+          -243.473
+        ],
+        [
+          -45.982,
+          1.599,
+          -243.282
+        ]
+      ],
+      "assumedWidth": 8.372,
+      "measuredSpacing": 2.47,
+      "heightAboveStreet": 0.359,
+      "axisMillimeterPerPixelHV": [
+        10.465,
+        11.459
+      ],
+      "entrances": [
+        {
+          "side": "east",
+          "axisXYZ": [
+            -40.557,
+            1.599,
+            -243.406
+          ],
+          "clear": 1.224,
+          "spring": 2.154,
+          "archCrown": 2.647
+        },
+        {
+          "side": "west",
+          "axisXYZ": [
+            -43.016,
+            1.599,
+            -243.35
+          ],
+          "clear": 1.183,
+          "spring": 2.177,
+          "archCrown": 2.67
+        }
+      ],
+      "signAboveSill": {
+        "width": 2.627,
+        "height": 0.573,
+        "top": 3.438
+      }
+    }
+  ]
+}

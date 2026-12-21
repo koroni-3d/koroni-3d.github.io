@@ -1,0 +1,5569 @@
+{
+  "koCo_79": {
+    "referencePixels": [
+      960,
+      720
+    ],
+    "pose": [
+      164.828514,
+      5.249889,
+      -321.313807,
+      66.958121,
+      7.537261,
+      -229.204617,
+      9.018191
+    ],
+    "controls": [
+      {
+        "label": "A",
+        "houseXYZ": [
+          0.136,
+          9.341,
+          -0.296
+        ],
+        "worldXYZ": [
+          75.59143,
+          10.917,
+          -228.78033
+        ],
+        "photoXY": [
+          263.0,
+          235.0
+        ],
+        "modelXY": [
+          258.793,
+          236.307
+        ],
+        "errorPx": 4.406,
+        "fitWeight": 1.0,
+        "alternativeXY": [
+          259.824,
+          235.253
+        ],
+        "alternativeErrorPx": 3.186
+      },
+      {
+        "label": "B",
+        "houseXYZ": [
+          14.898,
+          9.341,
+          -0.296
+        ],
+        "worldXYZ": [
+          69.48471,
+          10.917,
+          -215.34066
+        ],
+        "photoXY": [
+          92.0,
+          243.0
+        ],
+        "modelXY": [
+          100.134,
+          255.656
+        ],
+        "errorPx": 15.044,
+        "fitWeight": 1.0,
+        "alternativeXY": [
+          100.378,
+          254.113
+        ],
+        "alternativeErrorPx": 13.917
+      },
+      {
+        "label": "D",
+        "houseXYZ": [
+          -0.268,
+          9.341,
+          11.364
+        ],
+        "worldXYZ": [
+          65.14301,
+          10.917,
+          -233.97163
+        ],
+        "photoXY": [
+          646.0,
+          242.0
+        ],
+        "modelXY": [
+          642.421,
+          242.462
+        ],
+        "errorPx": 3.609,
+        "fitWeight": 1.0,
+        "alternativeXY": [
+          643.138,
+          244.608
+        ],
+        "alternativeErrorPx": 3.872
+      },
+      {
+        "label": "G",
+        "houseXYZ": [
+          8.911,
+          12.041,
+          5.45
+        ],
+        "worldXYZ": [
+          66.73011,
+          13.617,
+          -223.16836
+        ],
+        "photoXY": [
+          335.0,
+          164.0
+        ],
+        "modelXY": [
+          340.593,
+          162.514
+        ],
+        "errorPx": 5.787,
+        "fitWeight": 0.55,
+        "alternativeXY": [
+          341.692,
+          162.683
+        ],
+        "alternativeErrorPx": 6.82
+      },
+      {
+        "label": "Ncorner1",
+        "houseXYZ": [
+          0.4026,
+          4.94,
+          0.0496
+        ],
+        "worldXYZ": [
+          75.16655,
+          6.516,
+          -228.6806
+        ],
+        "photoXY": [
+          264.0,
+          395.0
+        ],
+        "modelXY": [
+          267.06,
+          392.807
+        ],
+        "errorPx": 3.765,
+        "fitWeight": 1.0,
+        "alternativeXY": [
+          266.864,
+          391.82
+        ],
+        "alternativeErrorPx": 4.279
+      },
+      {
+        "label": "Ncorner2",
+        "houseXYZ": [
+          0.3796,
+          8.731,
+          0.0487
+        ],
+        "worldXYZ": [
+          75.17683,
+          10.307,
+          -228.70117
+        ],
+        "photoXY": [
+          264.0,
+          258.0
+        ],
+        "modelXY": [
+          267.412,
+          258.466
+        ],
+        "errorPx": 3.444,
+        "fitWeight": 1.0,
+        "alternativeXY": [
+          268.254,
+          257.496
+        ],
+        "alternativeErrorPx": 4.284
+      },
+      {
+        "label": "Ncorner3",
+        "houseXYZ": [
+          0.3316,
+          9.238,
+          0.0469
+        ],
+        "worldXYZ": [
+          75.19829,
+          10.814,
+          -228.74411
+        ],
+        "photoXY": [
+          263.0,
+          245.0
+        ],
+        "modelXY": [
+          267.939,
+          240.442
+        ],
+        "errorPx": 6.721,
+        "fitWeight": 0.72,
+        "alternativeXY": [
+          268.922,
+          239.476
+        ],
+        "alternativeErrorPx": 8.098
+      },
+      {
+        "label": "Wcorner1",
+        "houseXYZ": [
+          -0.0042,
+          4.94,
+          11.039
+        ],
+        "worldXYZ": [
+          65.32976,
+          6.516,
+          -233.59706
+        ],
+        "photoXY": [
+          629.0,
+          397.0
+        ],
+        "modelXY": [
+          628.566,
+          394.091
+        ],
+        "errorPx": 2.941,
+        "fitWeight": 1.0,
+        "alternativeXY": [
+          628.125,
+          396.098
+        ],
+        "alternativeErrorPx": 1.257
+      },
+      {
+        "label": "Wcorner2",
+        "houseXYZ": [
+          -0.0272,
+          8.731,
+          11.0382
+        ],
+        "worldXYZ": [
+          65.34004,
+          10.307,
+          -233.61763
+        ],
+        "photoXY": [
+          630.0,
+          262.0
+        ],
+        "modelXY": [
+          628.791,
+          263.593
+        ],
+        "errorPx": 2.0,
+        "fitWeight": 1.0,
+        "alternativeXY": [
+          629.346,
+          265.633
+        ],
+        "alternativeErrorPx": 3.692
+      },
+      {
+        "label": "Wcorner3",
+        "houseXYZ": [
+          -0.0752,
+          9.238,
+          11.0364
+        ],
+        "worldXYZ": [
+          65.3615,
+          10.814,
+          -233.66057
+        ],
+        "photoXY": [
+          630.0,
+          248.0
+        ],
+        "modelXY": [
+          629.402,
+          246.086
+        ],
+        "errorPx": 2.005,
+        "fitWeight": 0.73,
+        "alternativeXY": [
+          630.092,
+          248.133
+        ],
+        "alternativeErrorPx": 0.162
+      },
+      {
+        "label": "Ecorner2",
+        "houseXYZ": [
+          14.634,
+          8.731,
+          -0.047
+        ],
+        "worldXYZ": [
+          69.36723,
+          10.307,
+          -215.68402
+        ],
+        "photoXY": [
+          111.0,
+          272.0
+        ],
+        "modelXY": [
+          110.334,
+          275.067
+        ],
+        "errorPx": 3.138,
+        "fitWeight": 0.75,
+        "alternativeXY": [
+          110.434,
+          273.593
+        ],
+        "alternativeErrorPx": 1.69
+      },
+      {
+        "label": "Ecorner3",
+        "houseXYZ": [
+          14.634,
+          9.238,
+          -0.095
+        ],
+        "worldXYZ": [
+          69.41093,
+          10.814,
+          -215.66417
+        ],
+        "photoXY": [
+          110.0,
+          256.0
+        ],
+        "modelXY": [
+          108.881,
+          258.751
+        ],
+        "errorPx": 2.97,
+        "fitWeight": 0.75,
+        "alternativeXY": [
+          109.109,
+          257.267
+        ],
+        "alternativeErrorPx": 1.549
+      },
+      {
+        "label": "Ncap1",
+        "houseXYZ": [
+          0.3501,
+          8.481,
+          0.3848
+        ],
+        "worldXYZ": [
+          74.88298,
+          10.057,
+          -228.86704
+        ],
+        "photoXY": [
+          274.0,
+          268.0
+        ],
+        "modelXY": [
+          278.979,
+          267.454
+        ],
+        "errorPx": 5.009,
+        "fitWeight": 1.0,
+        "alternativeXY": [
+          279.746,
+          266.577
+        ],
+        "alternativeErrorPx": 5.919
+      },
+      {
+        "label": "Ncap2",
+        "houseXYZ": [
+          0.2219,
+          8.481,
+          3.8475
+        ],
+        "worldXYZ": [
+          71.78355,
+          10.057,
+          -230.41615
+        ],
+        "photoXY": [
+          397.0,
+          270.0
+        ],
+        "modelXY": [
+          394.927,
+          269.017
+        ],
+        "errorPx": 2.294,
+        "fitWeight": 1.0,
+        "alternativeXY": [
+          395.613,
+          269.107
+        ],
+        "alternativeErrorPx": 1.65
+      },
+      {
+        "label": "Ncap3",
+        "houseXYZ": [
+          0.1046,
+          8.481,
+          7.0183
+        ],
+        "worldXYZ": [
+          68.94531,
+          10.057,
+          -231.83471
+        ],
+        "photoXY": [
+          506.0,
+          272.0
+        ],
+        "modelXY": [
+          499.252,
+          270.424
+        ],
+        "errorPx": 6.93,
+        "fitWeight": 1.0,
+        "alternativeXY": [
+          499.855,
+          271.383
+        ],
+        "alternativeErrorPx": 6.175
+      },
+      {
+        "label": "Ecap6",
+        "houseXYZ": [
+          14.345,
+          8.481,
+          -0.064
+        ],
+        "worldXYZ": [
+          69.50226,
+          10.057,
+          -215.9401
+        ],
+        "photoXY": [
+          111.0,
+          283.0
+        ],
+        "modelXY": [
+          112.635,
+          282.803
+        ],
+        "errorPx": 1.647,
+        "fitWeight": 0.67,
+        "alternativeXY": [
+          112.687,
+          281.332
+        ],
+        "alternativeErrorPx": 2.372
+      },
+      {
+        "label": "Ecap5",
+        "houseXYZ": [
+          11.444,
+          8.481,
+          -0.064
+        ],
+        "worldXYZ": [
+          70.70234,
+          10.057,
+          -218.58124
+        ],
+        "photoXY": [
+          143.0,
+          281.0
+        ],
+        "modelXY": [
+          141.693,
+          279.813
+        ],
+        "errorPx": 1.766,
+        "fitWeight": 0.65,
+        "alternativeXY": [
+          141.884,
+          278.432
+        ],
+        "alternativeErrorPx": 2.8
+      },
+      {
+        "label": "Ecap4",
+        "houseXYZ": [
+          8.873,
+          8.481,
+          -0.064
+        ],
+        "worldXYZ": [
+          71.7659,
+          10.057,
+          -220.92194
+        ],
+        "photoXY": [
+          168.0,
+          277.0
+        ],
+        "modelXY": [
+          168.4,
+          277.065
+        ],
+        "errorPx": 0.405,
+        "fitWeight": 0.67,
+        "alternativeXY": [
+          168.719,
+          275.767
+        ],
+        "alternativeErrorPx": 1.428
+      },
+      {
+        "label": "Ecap3",
+        "houseXYZ": [
+          6.281,
+          8.481,
+          -0.064
+        ],
+        "worldXYZ": [
+          72.83816,
+          10.057,
+          -223.28176
+        ],
+        "photoXY": [
+          198.0,
+          273.0
+        ],
+        "modelXY": [
+          196.282,
+          274.195
+        ],
+        "errorPx": 2.093,
+        "fitWeight": 0.63,
+        "alternativeXY": [
+          196.735,
+          272.984
+        ],
+        "alternativeErrorPx": 1.265
+      },
+      {
+        "label": "Ecap2",
+        "houseXYZ": [
+          3.732,
+          8.481,
+          -0.064
+        ],
+        "worldXYZ": [
+          73.89262,
+          10.057,
+          -225.60242
+        ],
+        "photoXY": [
+          225.0,
+          271.0
+        ],
+        "modelXY": [
+          224.691,
+          271.272
+        ],
+        "errorPx": 0.412,
+        "fitWeight": 0.66,
+        "alternativeXY": [
+          225.281,
+          270.148
+        ],
+        "alternativeErrorPx": 0.897
+      },
+      {
+        "label": "NrailLt",
+        "houseXYZ": [
+          -0.667,
+          5.889,
+          4.2088
+        ],
+        "worldXYZ": [
+          71.82231,
+          7.465,
+          -231.37498
+        ],
+        "photoXY": [
+          418.0,
+          362.0
+        ],
+        "modelXY": [
+          418.145,
+          359.529
+        ],
+        "errorPx": 2.475,
+        "fitWeight": 0.8,
+        "alternativeXY": [
+          418.168,
+          359.742
+        ],
+        "alternativeErrorPx": 2.264
+      },
+      {
+        "label": "NrailRt",
+        "houseXYZ": [
+          -0.7559,
+          5.889,
+          6.6092
+        ],
+        "worldXYZ": [
+          69.67372,
+          7.465,
+          -232.44885
+        ],
+        "photoXY": [
+          500.0,
+          363.0
+        ],
+        "modelXY": [
+          497.576,
+          360.027
+        ],
+        "errorPx": 3.836,
+        "fitWeight": 0.86,
+        "alternativeXY": [
+          497.543,
+          360.899
+        ],
+        "alternativeErrorPx": 3.233
+      },
+      {
+        "label": "NslabL",
+        "houseXYZ": [
+          -0.7002,
+          4.827,
+          4.1586
+        ],
+        "worldXYZ": [
+          71.88178,
+          6.403,
+          -231.38438
+        ],
+        "photoXY": [
+          417.0,
+          398.0
+        ],
+        "modelXY": [
+          416.916,
+          396.982
+        ],
+        "errorPx": 1.021,
+        "fitWeight": 0.78,
+        "alternativeXY": [
+          416.654,
+          397.178
+        ],
+        "alternativeErrorPx": 0.892
+      },
+      {
+        "label": "NslabR",
+        "houseXYZ": [
+          -0.7927,
+          4.827,
+          6.6569
+        ],
+        "worldXYZ": [
+          69.64554,
+          6.403,
+          -232.50206
+        ],
+        "photoXY": [
+          500.0,
+          399.0
+        ],
+        "modelXY": [
+          499.617,
+          397.252
+        ],
+        "errorPx": 1.789,
+        "fitWeight": 0.8,
+        "alternativeXY": [
+          499.299,
+          398.133
+        ],
+        "alternativeErrorPx": 1.115
+      },
+      {
+        "label": "NbackLt",
+        "houseXYZ": [
+          0.2733,
+          5.889,
+          4.2437
+        ],
+        "worldXYZ": [
+          71.40161,
+          7.465,
+          -230.53326
+        ],
+        "photoXY": [
+          406.0,
+          362.0
+        ],
+        "modelXY": [
+          407.189,
+          360.059
+        ],
+        "errorPx": 2.276,
+        "fitWeight": 1.0,
+        "alternativeXY": [
+          407.163,
+          360.239
+        ],
+        "alternativeErrorPx": 2.11
+      },
+      {
+        "label": "NbackLb",
+        "houseXYZ": [
+          0.2733,
+          4.98,
+          4.2437
+        ],
+        "worldXYZ": [
+          71.40161,
+          6.556,
+          -230.53326
+        ],
+        "photoXY": [
+          406.0,
+          393.0
+        ],
+        "modelXY": [
+          407.18,
+          391.912
+        ],
+        "errorPx": 1.605,
+        "fitWeight": 1.0,
+        "alternativeXY": [
+          406.91,
+          392.088
+        ],
+        "alternativeErrorPx": 1.289
+      },
+      {
+        "label": "NbackRt",
+        "houseXYZ": [
+          0.1845,
+          5.889,
+          6.644
+        ],
+        "worldXYZ": [
+          69.25303,
+          7.465,
+          -231.60713
+        ],
+        "photoXY": [
+          490.0,
+          363.0
+        ],
+        "modelXY": [
+          486.154,
+          360.55
+        ],
+        "errorPx": 4.56,
+        "fitWeight": 0.5,
+        "alternativeXY": [
+          486.073,
+          361.385
+        ],
+        "alternativeErrorPx": 4.246
+      },
+      {
+        "label": "NbackRb",
+        "houseXYZ": [
+          0.1845,
+          4.98,
+          6.644
+        ],
+        "worldXYZ": [
+          69.25303,
+          6.556,
+          -231.60713
+        ],
+        "photoXY": [
+          490.0,
+          394.0
+        ],
+        "modelXY": [
+          486.155,
+          392.201
+        ],
+        "errorPx": 4.245,
+        "fitWeight": 0.5,
+        "alternativeXY": [
+          485.831,
+          393.031
+        ],
+        "alternativeErrorPx": 4.28
+      },
+      {
+        "label": "NbracketL",
+        "houseXYZ": [
+          0.208,
+          4.291,
+          4.3603
+        ],
+        "worldXYZ": [
+          71.32244,
+          5.867,
+          -230.64102
+        ],
+        "photoXY": [
+          414.0,
+          417.0
+        ],
+        "modelXY": [
+          411.818,
+          416.058
+        ],
+        "errorPx": 2.377,
+        "fitWeight": 0.65,
+        "alternativeXY": [
+          411.362,
+          416.265
+        ],
+        "alternativeErrorPx": 2.738
+      },
+      {
+        "label": "NbracketR",
+        "houseXYZ": [
+          0.1279,
+          4.291,
+          6.5228
+        ],
+        "worldXYZ": [
+          69.38674,
+          5.867,
+          -231.60849
+        ],
+        "photoXY": [
+          485.0,
+          417.0
+        ],
+        "modelXY": [
+          483.0,
+          416.181
+        ],
+        "errorPx": 2.161,
+        "fitWeight": 0.63,
+        "alternativeXY": [
+          482.498,
+          416.977
+        ],
+        "alternativeErrorPx": 2.502
+      },
+      {
+        "label": "Nwin1Lt",
+        "houseXYZ": [
+          0.3963,
+          8.16,
+          1.5974
+        ],
+        "worldXYZ": [
+          73.75996,
+          9.736,
+          -229.3266
+        ],
+        "photoXY": [
+          318.0,
+          281.0
+        ],
+        "modelXY": [
+          318.704,
+          279.432
+        ],
+        "errorPx": 1.719,
+        "fitWeight": 1.0,
+        "alternativeXY": [
+          319.351,
+          278.891
+        ],
+        "alternativeErrorPx": 2.505
+      },
+      {
+        "label": "Nwin1Rt",
+        "houseXYZ": [
+          0.3458,
+          8.16,
+          2.9625
+        ],
+        "worldXYZ": [
+          72.53807,
+          9.736,
+          -229.9373
+        ],
+        "photoXY": [
+          364.0,
+          282.0
+        ],
+        "modelXY": [
+          364.35,
+          280.006
+        ],
+        "errorPx": 2.024,
+        "fitWeight": 1.0,
+        "alternativeXY": [
+          364.965,
+          279.845
+        ],
+        "alternativeErrorPx": 2.362
+      },
+      {
+        "label": "Nwin1Rb",
+        "houseXYZ": [
+          0.3458,
+          5.976,
+          2.9625
+        ],
+        "worldXYZ": [
+          72.53807,
+          7.552,
+          -229.9373
+        ],
+        "photoXY": [
+          364.0,
+          356.0
+        ],
+        "modelXY": [
+          364.317,
+          356.751
+        ],
+        "errorPx": 0.815,
+        "fitWeight": 1.0,
+        "alternativeXY": [
+          364.341,
+          356.577
+        ],
+        "alternativeErrorPx": 0.671
+      },
+      {
+        "label": "Nwin1Lb",
+        "houseXYZ": [
+          0.3963,
+          5.976,
+          1.5974
+        ],
+        "worldXYZ": [
+          73.75996,
+          7.552,
+          -229.3266
+        ],
+        "photoXY": [
+          318.0,
+          356.0
+        ],
+        "modelXY": [
+          318.658,
+          356.456
+        ],
+        "errorPx": 0.8,
+        "fitWeight": 1.0,
+        "alternativeXY": [
+          318.711,
+          355.904
+        ],
+        "alternativeErrorPx": 0.717
+      },
+      {
+        "label": "Nwin2Lt",
+        "houseXYZ": [
+          0.2792,
+          8.16,
+          4.7622
+        ],
+        "worldXYZ": [
+          70.92708,
+          9.736,
+          -230.74248
+        ],
+        "photoXY": [
+          427.0,
+          285.0
+        ],
+        "modelXY": [
+          424.028,
+          280.757
+        ],
+        "errorPx": 5.181,
+        "fitWeight": 1.0,
+        "alternativeXY": [
+          424.599,
+          281.092
+        ],
+        "alternativeErrorPx": 4.587
+      },
+      {
+        "label": "Nwin2Rt",
+        "houseXYZ": [
+          0.2286,
+          8.16,
+          6.1273
+        ],
+        "worldXYZ": [
+          69.7052,
+          9.736,
+          -231.35318
+        ],
+        "photoXY": [
+          473.0,
+          285.0
+        ],
+        "modelXY": [
+          468.914,
+          281.321
+        ],
+        "errorPx": 5.498,
+        "fitWeight": 1.0,
+        "alternativeXY": [
+          469.451,
+          282.03
+        ],
+        "alternativeErrorPx": 4.628
+      },
+      {
+        "label": "Nwin3Lt",
+        "houseXYZ": [
+          0.1564,
+          8.16,
+          8.077
+        ],
+        "worldXYZ": [
+          67.96004,
+          9.736,
+          -232.22542
+        ],
+        "photoXY": [
+          535.0,
+          286.0
+        ],
+        "modelXY": [
+          532.466,
+          282.121
+        ],
+        "errorPx": 4.634,
+        "fitWeight": 1.0,
+        "alternativeXY": [
+          532.951,
+          283.358
+        ],
+        "alternativeErrorPx": 3.343
+      },
+      {
+        "label": "Nwin3Rt",
+        "houseXYZ": [
+          0.1059,
+          8.16,
+          9.442
+        ],
+        "worldXYZ": [
+          66.73815,
+          9.736,
+          -232.83612
+        ],
+        "photoXY": [
+          579.0,
+          287.0
+        ],
+        "modelXY": [
+          576.577,
+          282.675
+        ],
+        "errorPx": 4.957,
+        "fitWeight": 1.0,
+        "alternativeXY": [
+          577.024,
+          284.28
+        ],
+        "alternativeErrorPx": 3.362
+      },
+      {
+        "label": "Nwin3Rb",
+        "houseXYZ": [
+          0.1059,
+          5.976,
+          9.442
+        ],
+        "worldXYZ": [
+          66.73815,
+          7.552,
+          -232.83612
+        ],
+        "photoXY": [
+          579.0,
+          361.0
+        ],
+        "modelXY": [
+          576.604,
+          358.121
+        ],
+        "errorPx": 3.745,
+        "fitWeight": 1.0,
+        "alternativeXY": [
+          576.475,
+          359.708
+        ],
+        "alternativeErrorPx": 2.836
+      },
+      {
+        "label": "Nwin3Lb",
+        "houseXYZ": [
+          0.1564,
+          5.976,
+          8.077
+        ],
+        "worldXYZ": [
+          67.96004,
+          7.552,
+          -232.22542
+        ],
+        "photoXY": [
+          535.0,
+          360.0
+        ],
+        "modelXY": [
+          532.481,
+          357.836
+        ],
+        "errorPx": 3.321,
+        "fitWeight": 1.0,
+        "alternativeXY": [
+          532.386,
+          359.058
+        ],
+        "alternativeErrorPx": 2.778
+      },
+      {
+        "label": "Ewin1Lt",
+        "houseXYZ": [
+          3.156,
+          8.16,
+          0.027
+        ],
+        "worldXYZ": [
+          74.04805,
+          9.736,
+          -226.16447
+        ],
+        "photoXY": [
+          241.0,
+          283.0
+        ],
+        "modelXY": [
+          234.233,
+          281.79
+        ],
+        "errorPx": 6.875,
+        "fitWeight": 0.74,
+        "alternativeXY": [
+          234.765,
+          280.71
+        ],
+        "alternativeErrorPx": 6.642
+      },
+      {
+        "label": "Ewin1Rt",
+        "houseXYZ": [
+          1.792,
+          8.16,
+          0.027
+        ],
+        "worldXYZ": [
+          74.61231,
+          9.736,
+          -227.40629
+        ],
+        "photoXY": [
+          253.0,
+          282.0
+        ],
+        "modelXY": [
+          250.009,
+          280.278
+        ],
+        "errorPx": 3.452,
+        "fitWeight": 0.74,
+        "alternativeXY": [
+          250.616,
+          279.247
+        ],
+        "alternativeErrorPx": 3.642
+      },
+      {
+        "label": "Ewin1Rb",
+        "houseXYZ": [
+          1.792,
+          5.976,
+          0.027
+        ],
+        "worldXYZ": [
+          74.61231,
+          7.552,
+          -227.40629
+        ],
+        "photoXY": [
+          253.0,
+          356.0
+        ],
+        "modelXY": [
+          249.943,
+          356.89
+        ],
+        "errorPx": 3.184,
+        "fitWeight": 0.74,
+        "alternativeXY": [
+          249.959,
+          355.85
+        ],
+        "alternativeErrorPx": 3.045
+      },
+      {
+        "label": "Ewin1Lb",
+        "houseXYZ": [
+          3.156,
+          5.976,
+          0.027
+        ],
+        "worldXYZ": [
+          74.04805,
+          7.552,
+          -226.16447
+        ],
+        "photoXY": [
+          241.0,
+          356.0
+        ],
+        "modelXY": [
+          234.163,
+          357.666
+        ],
+        "errorPx": 7.037,
+        "fitWeight": 0.74,
+        "alternativeXY": [
+          234.109,
+          356.577
+        ],
+        "alternativeErrorPx": 6.915
+      },
+      {
+        "label": "Ewin2Lt",
+        "houseXYZ": [
+          5.7325,
+          8.16,
+          0.027
+        ],
+        "worldXYZ": [
+          72.98221,
+          9.736,
+          -223.81877
+        ],
+        "photoXY": [
+          208.0,
+          288.0
+        ],
+        "modelXY": [
+          205.244,
+          284.568
+        ],
+        "errorPx": 4.402,
+        "fitWeight": 0.67,
+        "alternativeXY": [
+          205.64,
+          283.398
+        ],
+        "alternativeErrorPx": 5.172
+      },
+      {
+        "label": "Ewin2Rt",
+        "houseXYZ": [
+          4.3675,
+          8.16,
+          0.027
+        ],
+        "worldXYZ": [
+          73.54688,
+          9.736,
+          -225.0615
+        ],
+        "photoXY": [
+          225.0,
+          286.0
+        ],
+        "modelXY": [
+          220.472,
+          283.108
+        ],
+        "errorPx": 5.372,
+        "fitWeight": 0.67,
+        "alternativeXY": [
+          220.94,
+          281.986
+        ],
+        "alternativeErrorPx": 5.71
+      },
+      {
+        "label": "Ewin2Rb",
+        "houseXYZ": [
+          4.3675,
+          5.976,
+          0.027
+        ],
+        "worldXYZ": [
+          73.54688,
+          7.552,
+          -225.0615
+        ],
+        "photoXY": [
+          225.0,
+          359.0
+        ],
+        "modelXY": [
+          220.399,
+          358.344
+        ],
+        "errorPx": 4.647,
+        "fitWeight": 0.67,
+        "alternativeXY": [
+          220.285,
+          357.212
+        ],
+        "alternativeErrorPx": 5.043
+      },
+      {
+        "label": "Ewin2Lb",
+        "houseXYZ": [
+          5.7325,
+          5.976,
+          0.027
+        ],
+        "worldXYZ": [
+          72.98221,
+          7.552,
+          -223.81877
+        ],
+        "photoXY": [
+          208.0,
+          358.0
+        ],
+        "modelXY": [
+          205.168,
+          359.093
+        ],
+        "errorPx": 3.035,
+        "fitWeight": 0.67,
+        "alternativeXY": [
+          204.987,
+          357.914
+        ],
+        "alternativeErrorPx": 3.014
+      },
+      {
+        "label": "Ewin3Lt",
+        "houseXYZ": [
+          8.262,
+          8.16,
+          0.027
+        ],
+        "worldXYZ": [
+          71.93581,
+          9.736,
+          -221.51585
+        ],
+        "photoXY": [
+          178.0,
+          289.0
+        ],
+        "modelXY": [
+          177.773,
+          287.2
+        ],
+        "errorPx": 1.814,
+        "fitWeight": 0.65,
+        "alternativeXY": [
+          178.038,
+          285.945
+        ],
+        "alternativeErrorPx": 3.055
+      },
+      {
+        "label": "Ewin3Rt",
+        "houseXYZ": [
+          6.89,
+          8.16,
+          0.027
+        ],
+        "worldXYZ": [
+          72.50338,
+          9.736,
+          -222.76495
+        ],
+        "photoXY": [
+          193.0,
+          288.0
+        ],
+        "modelXY": [
+          192.555,
+          285.784
+        ],
+        "errorPx": 2.261,
+        "fitWeight": 0.65,
+        "alternativeXY": [
+          192.89,
+          284.574
+        ],
+        "alternativeErrorPx": 3.427
+      },
+      {
+        "label": "Ewin4Lt",
+        "houseXYZ": [
+          10.845,
+          8.16,
+          0.027
+        ],
+        "worldXYZ": [
+          70.86728,
+          9.736,
+          -219.16423
+        ],
+        "photoXY": [
+          150.0,
+          293.0
+        ],
+        "modelXY": [
+          150.678,
+          289.797
+        ],
+        "errorPx": 3.274,
+        "fitWeight": 0.56,
+        "alternativeXY": [
+          150.815,
+          288.457
+        ],
+        "alternativeErrorPx": 4.615
+      },
+      {
+        "label": "Ewin4Rt",
+        "houseXYZ": [
+          9.441,
+          8.16,
+          0.027
+        ],
+        "worldXYZ": [
+          71.44809,
+          9.736,
+          -220.44246
+        ],
+        "photoXY": [
+          165.0,
+          291.0
+        ],
+        "modelXY": [
+          165.288,
+          288.397
+        ],
+        "errorPx": 2.619,
+        "fitWeight": 0.56,
+        "alternativeXY": [
+          165.495,
+          287.103
+        ],
+        "alternativeErrorPx": 3.929
+      },
+      {
+        "label": "Ewin5Lt",
+        "houseXYZ": [
+          13.3585,
+          8.16,
+          0.027
+        ],
+        "worldXYZ": [
+          69.8275,
+          9.736,
+          -216.87588
+        ],
+        "photoXY": [
+          124.0,
+          295.0
+        ],
+        "modelXY": [
+          125.195,
+          292.239
+        ],
+        "errorPx": 3.009,
+        "fitWeight": 0.59,
+        "alternativeXY": [
+          125.211,
+          290.82
+        ],
+        "alternativeErrorPx": 4.352
+      },
+      {
+        "label": "Ewin5Rt",
+        "houseXYZ": [
+          12.0115,
+          8.16,
+          0.027
+        ],
+        "worldXYZ": [
+          70.38473,
+          9.736,
+          -218.10222
+        ],
+        "photoXY": [
+          138.0,
+          294.0
+        ],
+        "modelXY": [
+          138.746,
+          290.94
+        ],
+        "errorPx": 3.149,
+        "fitWeight": 0.59,
+        "alternativeXY": [
+          138.826,
+          289.564
+        ],
+        "alternativeErrorPx": 4.512
+      },
+      {
+        "label": "Narch1L",
+        "houseXYZ": [
+          0.3336,
+          2.991,
+          1.1659
+        ],
+        "worldXYZ": [
+          74.17872,
+          4.567,
+          -229.2052
+        ],
+        "photoXY": [
+          298.0,
+          457.0
+        ],
+        "modelXY": [
+          305.044,
+          461.842
+        ],
+        "errorPx": 8.547,
+        "fitWeight": 1.0,
+        "alternativeXY": [
+          304.296,
+          461.163
+        ],
+        "alternativeErrorPx": 7.548
+      },
+      {
+        "label": "Narch1T",
+        "houseXYZ": [
+          0.3002,
+          3.842,
+          2.0693
+        ],
+        "worldXYZ": [
+          73.3701,
+          5.418,
+          -229.60935
+        ],
+        "photoXY": [
+          329.0,
+          426.0
+        ],
+        "modelXY": [
+          335.41,
+          431.763
+        ],
+        "errorPx": 8.62,
+        "fitWeight": 1.0,
+        "alternativeXY": [
+          334.878,
+          431.337
+        ],
+        "alternativeErrorPx": 7.94
+      },
+      {
+        "label": "Narch1R",
+        "houseXYZ": [
+          0.2667,
+          2.991,
+          2.9727
+        ],
+        "worldXYZ": [
+          72.56147,
+          4.567,
+          -230.01351
+        ],
+        "photoXY": [
+          360.0,
+          457.0
+        ],
+        "modelXY": [
+          365.598,
+          461.726
+        ],
+        "errorPx": 7.326,
+        "fitWeight": 1.0,
+        "alternativeXY": [
+          364.818,
+          461.547
+        ],
+        "alternativeErrorPx": 6.625
+      },
+      {
+        "label": "Narch2L",
+        "houseXYZ": [
+          0.2101,
+          2.991,
+          4.5016
+        ],
+        "worldXYZ": [
+          71.19289,
+          4.567,
+          -230.69753
+        ],
+        "photoXY": [
+          415.0,
+          459.0
+        ],
+        "modelXY": [
+          416.389,
+          461.629
+        ],
+        "errorPx": 2.973,
+        "fitWeight": 1.0,
+        "alternativeXY": [
+          415.58,
+          461.869
+        ],
+        "alternativeErrorPx": 2.927
+      },
+      {
+        "label": "Narch2T",
+        "houseXYZ": [
+          0.1755,
+          3.842,
+          5.438
+        ],
+        "worldXYZ": [
+          70.35475,
+          5.418,
+          -231.11643
+        ],
+        "photoXY": [
+          445.0,
+          427.0
+        ],
+        "modelXY": [
+          447.295,
+          431.816
+        ],
+        "errorPx": 5.335,
+        "fitWeight": 1.0,
+        "alternativeXY": [
+          446.696,
+          432.315
+        ],
+        "alternativeErrorPx": 5.579
+      },
+      {
+        "label": "Narch2R",
+        "houseXYZ": [
+          0.1408,
+          2.991,
+          6.3743
+        ],
+        "worldXYZ": [
+          69.5166,
+          4.567,
+          -231.53534
+        ],
+        "photoXY": [
+          476.0,
+          458.0
+        ],
+        "modelXY": [
+          478.041,
+          461.51
+        ],
+        "errorPx": 4.06,
+        "fitWeight": 1.0,
+        "alternativeXY": [
+          477.194,
+          462.26
+        ],
+        "alternativeErrorPx": 4.424
+      },
+      {
+        "label": "Narch3L",
+        "houseXYZ": [
+          0.0816,
+          2.991,
+          7.9733
+        ],
+        "worldXYZ": [
+          68.08541,
+          4.567,
+          -232.25066
+        ],
+        "photoXY": [
+          530.0,
+          460.0
+        ],
+        "modelXY": [
+          530.199,
+          461.41
+        ],
+        "errorPx": 1.424,
+        "fitWeight": 1.0,
+        "alternativeXY": [
+          529.318,
+          462.591
+        ],
+        "alternativeErrorPx": 2.679
+      },
+      {
+        "label": "Narch3T",
+        "houseXYZ": [
+          0.0465,
+          3.842,
+          8.9216
+        ],
+        "worldXYZ": [
+          67.23653,
+          5.418,
+          -232.67493
+        ],
+        "photoXY": [
+          560.0,
+          428.0
+        ],
+        "modelXY": [
+          560.92,
+          431.87
+        ],
+        "errorPx": 3.978,
+        "fitWeight": 1.0,
+        "alternativeXY": [
+          560.243,
+          433.308
+        ],
+        "alternativeErrorPx": 5.314
+      },
+      {
+        "label": "Narch3R",
+        "houseXYZ": [
+          0.0114,
+          2.991,
+          9.87
+        ],
+        "worldXYZ": [
+          66.38765,
+          4.567,
+          -233.0992
+        ],
+        "photoXY": [
+          589.0,
+          460.0
+        ],
+        "modelXY": [
+          591.506,
+          461.293
+        ],
+        "errorPx": 2.82,
+        "fitWeight": 1.0,
+        "alternativeXY": [
+          590.582,
+          462.979
+        ],
+        "alternativeErrorPx": 3.373
+      },
+      {
+        "label": "Earch1L",
+        "houseXYZ": [
+          3.3845,
+          2.986,
+          0.075
+        ],
+        "worldXYZ": [
+          73.90983,
+          4.562,
+          -225.9763
+        ],
+        "photoXY": [
+          229.0,
+          456.0
+        ],
+        "modelXY": [
+          233.029,
+          461.573
+        ],
+        "errorPx": 6.877,
+        "fitWeight": 0.79,
+        "alternativeXY": [
+          232.16,
+          460.481
+        ],
+        "alternativeErrorPx": 5.484
+      },
+      {
+        "label": "Earch1T",
+        "houseXYZ": [
+          2.45,
+          3.869,
+          0.075
+        ],
+        "worldXYZ": [
+          74.29641,
+          5.445,
+          -226.82709
+        ],
+        "photoXY": [
+          241.0,
+          424.0
+        ],
+        "modelXY": [
+          243.812,
+          430.876
+        ],
+        "errorPx": 7.429,
+        "fitWeight": 0.79,
+        "alternativeXY": [
+          243.224,
+          429.819
+        ],
+        "alternativeErrorPx": 6.23
+      },
+      {
+        "label": "Earch1R",
+        "houseXYZ": [
+          1.5155,
+          2.986,
+          0.075
+        ],
+        "worldXYZ": [
+          74.68299,
+          4.562,
+          -227.67788
+        ],
+        "photoXY": [
+          252.0,
+          457.0
+        ],
+        "modelXY": [
+          254.684,
+          461.891
+        ],
+        "errorPx": 5.58,
+        "fitWeight": 0.79,
+        "alternativeXY": [
+          253.901,
+          460.867
+        ],
+        "alternativeErrorPx": 4.308
+      },
+      {
+        "label": "Earch2T",
+        "houseXYZ": [
+          4.967,
+          3.869,
+          0.075
+        ],
+        "worldXYZ": [
+          73.25518,
+          5.445,
+          -224.53555
+        ],
+        "photoXY": [
+          213.0,
+          425.0
+        ],
+        "modelXY": [
+          215.163,
+          430.995
+        ],
+        "errorPx": 6.374,
+        "fitWeight": 0.6,
+        "alternativeXY": [
+          214.459,
+          429.85
+        ],
+        "alternativeErrorPx": 5.064
+      },
+      {
+        "label": "Earch2R",
+        "houseXYZ": [
+          4.0325,
+          2.986,
+          0.075
+        ],
+        "worldXYZ": [
+          73.64176,
+          4.562,
+          -225.38634
+        ],
+        "photoXY": [
+          222.0,
+          456.0
+        ],
+        "modelXY": [
+          225.653,
+          461.465
+        ],
+        "errorPx": 6.574,
+        "fitWeight": 0.6,
+        "alternativeXY": [
+          224.756,
+          460.35
+        ],
+        "alternativeErrorPx": 5.15
+      }
+    ]
+  },
+  "koCo_80": {
+    "referencePixels": [
+      960,
+      720
+    ],
+    "pose": [
+      83.806256,
+      3.509841,
+      -241.349952,
+      67.373466,
+      7.042417,
+      -229.29372,
+      48.037004
+    ],
+    "controls": [
+      {
+        "label": "A",
+        "houseXYZ": [
+          0.136,
+          9.341,
+          -0.296
+        ],
+        "worldXYZ": [
+          75.59143,
+          10.917,
+          -228.78033
+        ],
+        "photoXY": [
+          179.0,
+          82.0
+        ],
+        "modelXY": [
+          198.135,
+          98.322
+        ],
+        "errorPx": 25.15,
+        "fitWeight": 1.0,
+        "alternativeXY": [
+          189.442,
+          89.624
+        ],
+        "alternativeErrorPx": 12.929
+      },
+      {
+        "label": "B",
+        "houseXYZ": [
+          14.898,
+          9.341,
+          -0.296
+        ],
+        "worldXYZ": [
+          69.48471,
+          10.917,
+          -215.34066
+        ],
+        "photoXY": [
+          100.0,
+          282.0
+        ],
+        "modelXY": [
+          116.859,
+          281.59
+        ],
+        "errorPx": 16.864,
+        "fitWeight": 1.0,
+        "alternativeXY": [
+          111.65,
+          280.537
+        ],
+        "alternativeErrorPx": 11.741
+      },
+      {
+        "label": "D",
+        "houseXYZ": [
+          -0.268,
+          9.341,
+          11.364
+        ],
+        "worldXYZ": [
+          65.14301,
+          10.917,
+          -233.97163
+        ],
+        "photoXY": [
+          695.0,
+          197.0
+        ],
+        "modelXY": [
+          681.663,
+          202.224
+        ],
+        "errorPx": 14.323,
+        "fitWeight": 1.0,
+        "alternativeXY": [
+          686.243,
+          204.098
+        ],
+        "alternativeErrorPx": 11.272
+      },
+      {
+        "label": "Ncorner1",
+        "houseXYZ": [
+          0.4026,
+          4.94,
+          0.0496
+        ],
+        "worldXYZ": [
+          75.16655,
+          6.516,
+          -228.6806
+        ],
+        "photoXY": [
+          199.0,
+          338.0
+        ],
+        "modelXY": [
+          200.691,
+          333.053
+        ],
+        "errorPx": 5.228,
+        "fitWeight": 1.0,
+        "alternativeXY": [
+          202.873,
+          332.587
+        ],
+        "alternativeErrorPx": 6.656
+      },
+      {
+        "label": "Ncorner2",
+        "houseXYZ": [
+          0.3796,
+          8.731,
+          0.0487
+        ],
+        "worldXYZ": [
+          75.17683,
+          10.307,
+          -228.70117
+        ],
+        "photoXY": [
+          203.0,
+          136.0
+        ],
+        "modelXY": [
+          212.627,
+          137.901
+        ],
+        "errorPx": 9.813,
+        "fitWeight": 1.0,
+        "alternativeXY": [
+          206.065,
+          131.953
+        ],
+        "alternativeErrorPx": 5.077
+      },
+      {
+        "label": "Ncorner3",
+        "houseXYZ": [
+          0.3316,
+          9.238,
+          0.0469
+        ],
+        "worldXYZ": [
+          75.19829,
+          10.814,
+          -228.74411
+        ],
+        "photoXY": [
+          203.0,
+          106.0
+        ],
+        "modelXY": [
+          214.546,
+          112.013
+        ],
+        "errorPx": 13.018,
+        "fitWeight": 0.74,
+        "alternativeXY": [
+          206.858,
+          104.282
+        ],
+        "alternativeErrorPx": 4.224
+      },
+      {
+        "label": "Wcorner1",
+        "houseXYZ": [
+          -0.0042,
+          4.94,
+          11.039
+        ],
+        "worldXYZ": [
+          65.32976,
+          6.516,
+          -233.59706
+        ],
+        "photoXY": [
+          671.0,
+          382.0
+        ],
+        "modelXY": [
+          671.734,
+          374.973
+        ],
+        "errorPx": 7.066,
+        "fitWeight": 1.0,
+        "alternativeXY": [
+          669.5,
+          379.84
+        ],
+        "alternativeErrorPx": 2.63
+      },
+      {
+        "label": "Wcorner2",
+        "houseXYZ": [
+          -0.0272,
+          8.731,
+          11.0382
+        ],
+        "worldXYZ": [
+          65.34004,
+          10.307,
+          -233.61763
+        ],
+        "photoXY": [
+          669.0,
+          227.0
+        ],
+        "modelXY": [
+          666.238,
+          226.017
+        ],
+        "errorPx": 2.932,
+        "fitWeight": 1.0,
+        "alternativeXY": [
+          669.852,
+          228.777
+        ],
+        "alternativeErrorPx": 1.971
+      },
+      {
+        "label": "Wcorner3",
+        "houseXYZ": [
+          -0.0752,
+          9.238,
+          11.0364
+        ],
+        "worldXYZ": [
+          65.3615,
+          10.814,
+          -233.66057
+        ],
+        "photoXY": [
+          669.0,
+          208.0
+        ],
+        "modelXY": [
+          666.7,
+          206.223
+        ],
+        "errorPx": 2.907,
+        "fitWeight": 0.71,
+        "alternativeXY": [
+          671.041,
+          208.104
+        ],
+        "alternativeErrorPx": 2.044
+      },
+      {
+        "label": "Ecorner1",
+        "houseXYZ": [
+          14.634,
+          4.94,
+          -0.024
+        ],
+        "worldXYZ": [
+          69.34629,
+          6.516,
+          -215.69354
+        ],
+        "photoXY": [
+          118.0,
+          393.0
+        ],
+        "modelXY": [
+          116.424,
+          408.576
+        ],
+        "errorPx": 15.655,
+        "fitWeight": 0.56,
+        "alternativeXY": [
+          119.09,
+          411.724
+        ],
+        "alternativeErrorPx": 18.756
+      },
+      {
+        "label": "Ecorner2",
+        "houseXYZ": [
+          14.634,
+          8.731,
+          -0.047
+        ],
+        "worldXYZ": [
+          69.36723,
+          10.307,
+          -215.68402
+        ],
+        "photoXY": [
+          118.0,
+          307.0
+        ],
+        "modelXY": [
+          124.222,
+          298.044
+        ],
+        "errorPx": 10.905,
+        "fitWeight": 0.62,
+        "alternativeXY": [
+          120.367,
+          297.952
+        ],
+        "alternativeErrorPx": 9.352
+      },
+      {
+        "label": "Ecorner3",
+        "houseXYZ": [
+          14.634,
+          9.238,
+          -0.095
+        ],
+        "worldXYZ": [
+          69.41093,
+          10.814,
+          -215.66417
+        ],
+        "photoXY": [
+          117.0,
+          296.0
+        ],
+        "modelXY": [
+          123.815,
+          283.478
+        ],
+        "errorPx": 14.257,
+        "fitWeight": 0.54,
+        "alternativeXY": [
+          119.05,
+          282.604
+        ],
+        "alternativeErrorPx": 13.552
+      },
+      {
+        "label": "Ncap1",
+        "houseXYZ": [
+          0.3501,
+          8.481,
+          0.3848
+        ],
+        "worldXYZ": [
+          74.88298,
+          10.057,
+          -228.86704
+        ],
+        "photoXY": [
+          222.0,
+          150.0
+        ],
+        "modelXY": [
+          230.298,
+          153.338
+        ],
+        "errorPx": 8.944,
+        "fitWeight": 1.0,
+        "alternativeXY": [
+          224.747,
+          148.518
+        ],
+        "alternativeErrorPx": 3.122
+      },
+      {
+        "label": "Ncap2",
+        "houseXYZ": [
+          0.2219,
+          8.481,
+          3.8475
+        ],
+        "worldXYZ": [
+          71.78355,
+          10.057,
+          -230.41615
+        ],
+        "photoXY": [
+          399.0,
+          182.0
+        ],
+        "modelXY": [
+          399.246,
+          185.059
+        ],
+        "errorPx": 3.069,
+        "fitWeight": 1.0,
+        "alternativeXY": [
+          397.673,
+          183.436
+        ],
+        "alternativeErrorPx": 1.955
+      },
+      {
+        "label": "Ncap3",
+        "houseXYZ": [
+          0.1046,
+          8.481,
+          7.0183
+        ],
+        "worldXYZ": [
+          68.94531,
+          10.057,
+          -231.83471
+        ],
+        "photoXY": [
+          538.0,
+          211.0
+        ],
+        "modelXY": [
+          528.934,
+          209.408
+        ],
+        "errorPx": 9.204,
+        "fitWeight": 1.0,
+        "alternativeXY": [
+          529.914,
+          210.139
+        ],
+        "alternativeErrorPx": 8.132
+      },
+      {
+        "label": "NrailLt",
+        "houseXYZ": [
+          -0.667,
+          5.889,
+          4.2088
+        ],
+        "worldXYZ": [
+          71.82231,
+          7.465,
+          -231.37498
+        ],
+        "photoXY": [
+          433.0,
+          305.0
+        ],
+        "modelXY": [
+          431.888,
+          297.477
+        ],
+        "errorPx": 7.605,
+        "fitWeight": 0.89,
+        "alternativeXY": [
+          430.465,
+          299.471
+        ],
+        "alternativeErrorPx": 6.082
+      },
+      {
+        "label": "NrailRt",
+        "houseXYZ": [
+          -0.7559,
+          5.889,
+          6.6092
+        ],
+        "worldXYZ": [
+          69.67372,
+          7.465,
+          -232.44885
+        ],
+        "photoXY": [
+          539.0,
+          316.0
+        ],
+        "modelXY": [
+          535.921,
+          310.287
+        ],
+        "errorPx": 6.49,
+        "fitWeight": 0.86,
+        "alternativeXY": [
+          534.149,
+          313.511
+        ],
+        "alternativeErrorPx": 5.453
+      },
+      {
+        "label": "NslabL",
+        "houseXYZ": [
+          -0.7002,
+          4.827,
+          4.1586
+        ],
+        "worldXYZ": [
+          71.88178,
+          6.403,
+          -231.38438
+        ],
+        "photoXY": [
+          432.0,
+          357.0
+        ],
+        "modelXY": [
+          429.76,
+          349.659
+        ],
+        "errorPx": 7.675,
+        "fitWeight": 1.0,
+        "alternativeXY": [
+          428.506,
+          351.378
+        ],
+        "alternativeErrorPx": 6.619
+      },
+      {
+        "label": "NslabR",
+        "houseXYZ": [
+          -0.7927,
+          4.827,
+          6.6569
+        ],
+        "worldXYZ": [
+          69.64554,
+          6.403,
+          -232.50206
+        ],
+        "photoXY": [
+          538.0,
+          367.0
+        ],
+        "modelXY": [
+          539.398,
+          359.668
+        ],
+        "errorPx": 7.464,
+        "fitWeight": 1.0,
+        "alternativeXY": [
+          536.781,
+          362.61
+        ],
+        "alternativeErrorPx": 4.556
+      },
+      {
+        "label": "NbackLt",
+        "houseXYZ": [
+          0.2733,
+          5.889,
+          4.2437
+        ],
+        "worldXYZ": [
+          71.40161,
+          7.465,
+          -230.53326
+        ],
+        "photoXY": [
+          412.0,
+          312.0
+        ],
+        "modelXY": [
+          413.622,
+          307.4
+        ],
+        "errorPx": 4.878,
+        "fitWeight": 1.0,
+        "alternativeXY": [
+          413.24,
+          309.412
+        ],
+        "alternativeErrorPx": 2.869
+      },
+      {
+        "label": "NbackLb",
+        "houseXYZ": [
+          0.2733,
+          4.98,
+          4.2437
+        ],
+        "worldXYZ": [
+          71.40161,
+          6.556,
+          -230.53326
+        ],
+        "photoXY": [
+          412.0,
+          351.0
+        ],
+        "modelXY": [
+          413.004,
+          350.285
+        ],
+        "errorPx": 1.233,
+        "fitWeight": 1.0,
+        "alternativeXY": [
+          412.916,
+          352.221
+        ],
+        "alternativeErrorPx": 1.526
+      },
+      {
+        "label": "NbackRt",
+        "houseXYZ": [
+          0.1845,
+          5.889,
+          6.644
+        ],
+        "worldXYZ": [
+          69.25303,
+          7.465,
+          -231.60713
+        ],
+        "photoXY": [
+          520.0,
+          322.0
+        ],
+        "modelXY": [
+          513.969,
+          319.021
+        ],
+        "errorPx": 6.727,
+        "fitWeight": 0.41,
+        "alternativeXY": [
+          513.458,
+          322.243
+        ],
+        "alternativeErrorPx": 6.546
+      },
+      {
+        "label": "NbackRb",
+        "houseXYZ": [
+          0.1845,
+          4.98,
+          6.644
+        ],
+        "worldXYZ": [
+          69.25303,
+          6.556,
+          -231.60713
+        ],
+        "photoXY": [
+          521.0,
+          359.0
+        ],
+        "modelXY": [
+          514.266,
+          359.398
+        ],
+        "errorPx": 6.746,
+        "fitWeight": 0.38,
+        "alternativeXY": [
+          513.297,
+          362.485
+        ],
+        "alternativeErrorPx": 8.454
+      },
+      {
+        "label": "NbracketL",
+        "houseXYZ": [
+          0.208,
+          4.291,
+          4.3603
+        ],
+        "worldXYZ": [
+          71.32244,
+          5.867,
+          -230.64102
+        ],
+        "photoXY": [
+          423.0,
+          385.0
+        ],
+        "modelXY": [
+          419.051,
+          383.327
+        ],
+        "errorPx": 4.289,
+        "fitWeight": 0.72,
+        "alternativeXY": [
+          419.035,
+          384.803
+        ],
+        "alternativeErrorPx": 3.97
+      },
+      {
+        "label": "NbracketR",
+        "houseXYZ": [
+          0.1279,
+          4.291,
+          6.5228
+        ],
+        "worldXYZ": [
+          69.38674,
+          5.867,
+          -231.60849
+        ],
+        "photoXY": [
+          516.0,
+          387.0
+        ],
+        "modelXY": [
+          511.112,
+          389.807
+        ],
+        "errorPx": 5.637,
+        "fitWeight": 0.58,
+        "alternativeXY": [
+          509.762,
+          392.33
+        ],
+        "alternativeErrorPx": 8.204
+      },
+      {
+        "label": "Nwin1Lt",
+        "houseXYZ": [
+          0.3963,
+          8.16,
+          1.5974
+        ],
+        "worldXYZ": [
+          73.75996,
+          9.736,
+          -229.3266
+        ],
+        "photoXY": [
+          288.0,
+          182.0
+        ],
+        "modelXY": [
+          291.23,
+          182.03
+        ],
+        "errorPx": 3.23,
+        "fitWeight": 1.0,
+        "alternativeXY": [
+          287.744,
+          179.262
+        ],
+        "alternativeErrorPx": 2.75
+      },
+      {
+        "label": "Nwin1Rt",
+        "houseXYZ": [
+          0.3458,
+          8.16,
+          2.9625
+        ],
+        "worldXYZ": [
+          72.53807,
+          9.736,
+          -229.9373
+        ],
+        "photoXY": [
+          354.0,
+          194.0
+        ],
+        "modelXY": [
+          357.086,
+          193.759
+        ],
+        "errorPx": 3.096,
+        "fitWeight": 1.0,
+        "alternativeXY": [
+          354.94,
+          192.153
+        ],
+        "alternativeErrorPx": 2.073
+      },
+      {
+        "label": "Nwin1Rb",
+        "houseXYZ": [
+          0.3458,
+          5.976,
+          2.9625
+        ],
+        "worldXYZ": [
+          72.53807,
+          7.552,
+          -229.9373
+        ],
+        "photoXY": [
+          353.0,
+          297.0
+        ],
+        "modelXY": [
+          354.273,
+          296.632
+        ],
+        "errorPx": 1.325,
+        "fitWeight": 1.0,
+        "alternativeXY": [
+          353.917,
+          297.901
+        ],
+        "alternativeErrorPx": 1.286
+      },
+      {
+        "label": "Nwin1Lb",
+        "houseXYZ": [
+          0.3963,
+          5.976,
+          1.5974
+        ],
+        "worldXYZ": [
+          73.75996,
+          7.552,
+          -229.3266
+        ],
+        "photoXY": [
+          286.0,
+          291.0
+        ],
+        "modelXY": [
+          286.74,
+          288.658
+        ],
+        "errorPx": 2.456,
+        "fitWeight": 1.0,
+        "alternativeXY": [
+          286.419,
+          289.106
+        ],
+        "alternativeErrorPx": 1.939
+      },
+      {
+        "label": "Nwin2Lt",
+        "houseXYZ": [
+          0.2792,
+          8.16,
+          4.7622
+        ],
+        "worldXYZ": [
+          70.92708,
+          9.736,
+          -230.74248
+        ],
+        "photoXY": [
+          439.0,
+          210.0
+        ],
+        "modelXY": [
+          436.833,
+          207.961
+        ],
+        "errorPx": 2.975,
+        "fitWeight": 1.0,
+        "alternativeXY": [
+          436.177,
+          207.737
+        ],
+        "alternativeErrorPx": 3.618
+      },
+      {
+        "label": "Nwin2Rt",
+        "houseXYZ": [
+          0.2286,
+          8.16,
+          6.1273
+        ],
+        "worldXYZ": [
+          69.7052,
+          9.736,
+          -231.35318
+        ],
+        "photoXY": [
+          496.0,
+          220.0
+        ],
+        "modelXY": [
+          492.554,
+          217.884
+        ],
+        "errorPx": 4.044,
+        "fitWeight": 1.0,
+        "alternativeXY": [
+          492.854,
+          218.611
+        ],
+        "alternativeErrorPx": 3.439
+      },
+      {
+        "label": "Nwin3Lt",
+        "houseXYZ": [
+          0.1564,
+          8.16,
+          8.077
+        ],
+        "worldXYZ": [
+          67.96004,
+          9.736,
+          -232.22542
+        ],
+        "photoXY": [
+          569.0,
+          235.0
+        ],
+        "modelXY": [
+          565.874,
+          230.942
+        ],
+        "errorPx": 5.122,
+        "fitWeight": 1.0,
+        "alternativeXY": [
+          567.327,
+          232.898
+        ],
+        "alternativeErrorPx": 2.687
+      },
+      {
+        "label": "Nwin3Rt",
+        "houseXYZ": [
+          0.1059,
+          8.16,
+          9.442
+        ],
+        "worldXYZ": [
+          66.73815,
+          9.736,
+          -232.83612
+        ],
+        "photoXY": [
+          617.0,
+          243.0
+        ],
+        "modelXY": [
+          613.297,
+          239.388
+        ],
+        "errorPx": 5.173,
+        "fitWeight": 1.0,
+        "alternativeXY": [
+          615.43,
+          242.126
+        ],
+        "alternativeErrorPx": 1.797
+      },
+      {
+        "label": "Nwin3Rb",
+        "houseXYZ": [
+          0.1059,
+          5.976,
+          9.442
+        ],
+        "worldXYZ": [
+          66.73815,
+          7.552,
+          -232.83612
+        ],
+        "photoXY": [
+          616.0,
+          335.0
+        ],
+        "modelXY": [
+          615.885,
+          327.522
+        ],
+        "errorPx": 7.479,
+        "fitWeight": 1.0,
+        "alternativeXY": [
+          615.396,
+          331.972
+        ],
+        "alternativeErrorPx": 3.088
+      },
+      {
+        "label": "Nwin3Lb",
+        "houseXYZ": [
+          0.1564,
+          5.976,
+          8.077
+        ],
+        "worldXYZ": [
+          67.96004,
+          7.552,
+          -232.22542
+        ],
+        "photoXY": [
+          569.0,
+          331.0
+        ],
+        "modelXY": [
+          567.597,
+          321.82
+        ],
+        "errorPx": 9.287,
+        "fitWeight": 1.0,
+        "alternativeXY": [
+          567.132,
+          325.683
+        ],
+        "alternativeErrorPx": 5.635
+      },
+      {
+        "label": "Narch1L",
+        "houseXYZ": [
+          0.3336,
+          2.991,
+          1.1659
+        ],
+        "worldXYZ": [
+          74.17872,
+          4.567,
+          -229.2052
+        ],
+        "photoXY": [
+          261.0,
+          430.0
+        ],
+        "modelXY": [
+          258.009,
+          441.869
+        ],
+        "errorPx": 12.24,
+        "fitWeight": 1.0,
+        "alternativeXY": [
+          263.016,
+          439.296
+        ],
+        "alternativeErrorPx": 9.512
+      },
+      {
+        "label": "Narch1T",
+        "houseXYZ": [
+          0.3002,
+          3.842,
+          2.0693
+        ],
+        "worldXYZ": [
+          73.3701,
+          5.418,
+          -229.60935
+        ],
+        "photoXY": [
+          307.0,
+          392.0
+        ],
+        "modelXY": [
+          307.956,
+          398.819
+        ],
+        "errorPx": 6.886,
+        "fitWeight": 1.0,
+        "alternativeXY": [
+          310.331,
+          398.481
+        ],
+        "alternativeErrorPx": 7.287
+      },
+      {
+        "label": "Narch1R",
+        "houseXYZ": [
+          0.2667,
+          2.991,
+          2.9727
+        ],
+        "worldXYZ": [
+          72.56147,
+          4.567,
+          -230.01351
+        ],
+        "photoXY": [
+          352.0,
+          437.0
+        ],
+        "modelXY": [
+          352.138,
+          444.878
+        ],
+        "errorPx": 7.879,
+        "fitWeight": 1.0,
+        "alternativeXY": [
+          354.326,
+          443.473
+        ],
+        "alternativeErrorPx": 6.879
+      },
+      {
+        "label": "Narch2L",
+        "houseXYZ": [
+          0.2101,
+          2.991,
+          4.5016
+        ],
+        "worldXYZ": [
+          71.19289,
+          4.567,
+          -230.69753
+        ],
+        "photoXY": [
+          424.0,
+          443.0
+        ],
+        "modelXY": [
+          424.501,
+          447.191
+        ],
+        "errorPx": 4.221,
+        "fitWeight": 1.0,
+        "alternativeXY": [
+          424.702,
+          446.693
+        ],
+        "alternativeErrorPx": 3.759
+      },
+      {
+        "label": "Narch2T",
+        "houseXYZ": [
+          0.1755,
+          3.842,
+          5.438
+        ],
+        "worldXYZ": [
+          70.35475,
+          5.418,
+          -231.11643
+        ],
+        "photoXY": [
+          464.0,
+          404.0
+        ],
+        "modelXY": [
+          466.015,
+          407.861
+        ],
+        "errorPx": 4.355,
+        "fitWeight": 1.0,
+        "alternativeXY": [
+          465.253,
+          409.341
+        ],
+        "alternativeErrorPx": 5.486
+      },
+      {
+        "label": "Narch2R",
+        "houseXYZ": [
+          0.1408,
+          2.991,
+          6.3743
+        ],
+        "worldXYZ": [
+          69.5166,
+          4.567,
+          -231.53534
+        ],
+        "photoXY": [
+          503.0,
+          447.0
+        ],
+        "modelXY": [
+          505.264,
+          449.773
+        ],
+        "errorPx": 3.579,
+        "fitWeight": 1.0,
+        "alternativeXY": [
+          503.434,
+          450.295
+        ],
+        "alternativeErrorPx": 3.323
+      },
+      {
+        "label": "Narch3L",
+        "houseXYZ": [
+          0.0816,
+          2.991,
+          7.9733
+        ],
+        "worldXYZ": [
+          68.08541,
+          4.567,
+          -232.25066
+        ],
+        "photoXY": [
+          562.0,
+          452.0
+        ],
+        "modelXY": [
+          568.22,
+          451.785
+        ],
+        "errorPx": 6.224,
+        "fitWeight": 1.0,
+        "alternativeXY": [
+          564.943,
+          453.109
+        ],
+        "alternativeErrorPx": 3.145
+      },
+      {
+        "label": "Narch3T",
+        "houseXYZ": [
+          0.0465,
+          3.842,
+          8.9216
+        ],
+        "worldXYZ": [
+          67.23653,
+          5.418,
+          -232.67493
+        ],
+        "photoXY": [
+          595.0,
+          414.0
+        ],
+        "modelXY": [
+          602.267,
+          415.656
+        ],
+        "errorPx": 7.453,
+        "fitWeight": 1.0,
+        "alternativeXY": [
+          599.238,
+          418.733
+        ],
+        "alternativeErrorPx": 6.353
+      },
+      {
+        "label": "Narch3R",
+        "houseXYZ": [
+          0.0114,
+          2.991,
+          9.87
+        ],
+        "worldXYZ": [
+          66.38765,
+          4.567,
+          -233.0992
+        ],
+        "photoXY": [
+          631.0,
+          455.0
+        ],
+        "modelXY": [
+          636.657,
+          453.973
+        ],
+        "errorPx": 5.75,
+        "fitWeight": 1.0,
+        "alternativeXY": [
+          631.944,
+          456.174
+        ],
+        "alternativeErrorPx": 1.506
+      },
+      {
+        "label": "Ewin1Lt",
+        "houseXYZ": [
+          3.156,
+          8.16,
+          0.027
+        ],
+        "worldXYZ": [
+          74.04805,
+          9.736,
+          -226.16447
+        ],
+        "photoXY": [
+          180.0,
+          213.0
+        ],
+        "modelXY": [
+          184.114,
+          211.084
+        ],
+        "errorPx": 4.538,
+        "fitWeight": 0.71,
+        "alternativeXY": [
+          179.837,
+          207.779
+        ],
+        "alternativeErrorPx": 5.224
+      },
+      {
+        "label": "Ewin1Rt",
+        "houseXYZ": [
+          1.792,
+          8.16,
+          0.027
+        ],
+        "worldXYZ": [
+          74.61231,
+          9.736,
+          -227.40629
+        ],
+        "photoXY": [
+          196.0,
+          192.0
+        ],
+        "modelXY": [
+          195.776,
+          190.554
+        ],
+        "errorPx": 1.464,
+        "fitWeight": 0.71,
+        "alternativeXY": [
+          191.048,
+          186.751
+        ],
+        "alternativeErrorPx": 7.216
+      },
+      {
+        "label": "Ewin1Rb",
+        "houseXYZ": [
+          1.792,
+          5.976,
+          0.027
+        ],
+        "worldXYZ": [
+          74.61231,
+          7.552,
+          -227.40629
+        ],
+        "photoXY": [
+          196.0,
+          297.0
+        ],
+        "modelXY": [
+          189.2,
+          294.454
+        ],
+        "errorPx": 7.261,
+        "fitWeight": 0.71,
+        "alternativeXY": [
+          189.384,
+          294.047
+        ],
+        "alternativeErrorPx": 7.245
+      },
+      {
+        "label": "Ewin1Lb",
+        "houseXYZ": [
+          3.156,
+          5.976,
+          0.027
+        ],
+        "worldXYZ": [
+          74.04805,
+          7.552,
+          -226.16447
+        ],
+        "photoXY": [
+          180.0,
+          307.0
+        ],
+        "modelXY": [
+          177.732,
+          308.385
+        ],
+        "errorPx": 2.657,
+        "fitWeight": 0.71,
+        "alternativeXY": [
+          178.24,
+          308.239
+        ],
+        "alternativeErrorPx": 2.153
+      },
+      {
+        "label": "Ewin2Lt",
+        "houseXYZ": [
+          5.7325,
+          8.16,
+          0.027
+        ],
+        "worldXYZ": [
+          72.98221,
+          9.736,
+          -223.81877
+        ],
+        "photoXY": [
+          159.0,
+          249.0
+        ],
+        "modelXY": [
+          165.838,
+          243.259
+        ],
+        "errorPx": 8.928,
+        "fitWeight": 0.52,
+        "alternativeXY": [
+          162.161,
+          240.931
+        ],
+        "alternativeErrorPx": 8.666
+      },
+      {
+        "label": "Ewin2Rt",
+        "houseXYZ": [
+          4.3675,
+          8.16,
+          0.027
+        ],
+        "worldXYZ": [
+          73.54688,
+          9.736,
+          -225.0615
+        ],
+        "photoXY": [
+          173.0,
+          232.0
+        ],
+        "modelXY": [
+          174.981,
+          227.161
+        ],
+        "errorPx": 5.229,
+        "fitWeight": 0.52,
+        "alternativeXY": [
+          171.02,
+          224.314
+        ],
+        "alternativeErrorPx": 7.936
+      },
+      {
+        "label": "Ewin2Rb",
+        "houseXYZ": [
+          4.3675,
+          5.976,
+          0.027
+        ],
+        "worldXYZ": [
+          73.54688,
+          7.552,
+          -225.0615
+        ],
+        "photoXY": [
+          173.0,
+          327.0
+        ],
+        "modelXY": [
+          168.776,
+          319.265
+        ],
+        "errorPx": 8.813,
+        "fitWeight": 0.52,
+        "alternativeXY": [
+          169.48,
+          319.394
+        ],
+        "alternativeErrorPx": 8.381
+      },
+      {
+        "label": "Ewin2Lb",
+        "houseXYZ": [
+          5.7325,
+          5.976,
+          0.027
+        ],
+        "worldXYZ": [
+          72.98221,
+          7.552,
+          -223.81877
+        ],
+        "photoXY": [
+          159.0,
+          339.0
+        ],
+        "modelXY": [
+          159.831,
+          330.133
+        ],
+        "errorPx": 8.906,
+        "fitWeight": 0.52,
+        "alternativeXY": [
+          160.681,
+          330.599
+        ],
+        "alternativeErrorPx": 8.567
+      },
+      {
+        "label": "Earch1L",
+        "houseXYZ": [
+          3.3845,
+          2.986,
+          0.075
+        ],
+        "worldXYZ": [
+          73.90983,
+          4.562,
+          -225.9763
+        ],
+        "photoXY": [
+          176.0,
+          441.0
+        ],
+        "modelXY": [
+          169.233,
+          449.273
+        ],
+        "errorPx": 10.688,
+        "fitWeight": 0.76,
+        "alternativeXY": [
+          176.686,
+          447.767
+        ],
+        "alternativeErrorPx": 6.802
+      },
+      {
+        "label": "Earch1T",
+        "houseXYZ": [
+          2.45,
+          3.869,
+          0.075
+        ],
+        "worldXYZ": [
+          74.29641,
+          5.445,
+          -226.82709
+        ],
+        "photoXY": [
+          187.0,
+          395.0
+        ],
+        "modelXY": [
+          179.429,
+          402.975
+        ],
+        "errorPx": 10.997,
+        "fitWeight": 0.76,
+        "alternativeXY": [
+          184.695,
+          402.251
+        ],
+        "alternativeErrorPx": 7.608
+      },
+      {
+        "label": "Earch1R",
+        "houseXYZ": [
+          1.5155,
+          2.986,
+          0.075
+        ],
+        "worldXYZ": [
+          74.68299,
+          4.562,
+          -227.67788
+        ],
+        "photoXY": [
+          194.0,
+          439.0
+        ],
+        "modelXY": [
+          184.8,
+          443.981
+        ],
+        "errorPx": 10.462,
+        "fitWeight": 0.76,
+        "alternativeXY": [
+          192.084,
+          441.37
+        ],
+        "alternativeErrorPx": 3.048
+      },
+      {
+        "label": "Earch2L",
+        "houseXYZ": [
+          5.9015,
+          2.986,
+          0.075
+        ],
+        "worldXYZ": [
+          72.8686,
+          4.562,
+          -223.68476
+        ],
+        "photoXY": [
+          159.0,
+          446.0
+        ],
+        "modelXY": [
+          152.392,
+          454.998
+        ],
+        "errorPx": 11.164,
+        "fitWeight": 0.65,
+        "alternativeXY": [
+          159.764,
+          454.798
+        ],
+        "alternativeErrorPx": 8.831
+      },
+      {
+        "label": "Earch2T",
+        "houseXYZ": [
+          4.967,
+          3.869,
+          0.075
+        ],
+        "worldXYZ": [
+          73.25518,
+          5.445,
+          -224.53555
+        ],
+        "photoXY": [
+          167.0,
+          414.0
+        ],
+        "modelXY": [
+          160.803,
+          414.311
+        ],
+        "errorPx": 6.205,
+        "fitWeight": 0.65,
+        "alternativeXY": [
+          166.228,
+          414.552
+        ],
+        "alternativeErrorPx": 0.949
+      },
+      {
+        "label": "Earch2R",
+        "houseXYZ": [
+          4.0325,
+          2.986,
+          0.075
+        ],
+        "worldXYZ": [
+          73.64176,
+          4.562,
+          -225.38634
+        ],
+        "photoXY": [
+          174.0,
+          445.0
+        ],
+        "modelXY": [
+          164.501,
+          450.882
+        ],
+        "errorPx": 11.173,
+        "fitWeight": 0.65,
+        "alternativeXY": [
+          171.959,
+          449.731
+        ],
+        "alternativeErrorPx": 5.153
+      },
+      {
+        "label": "Earch3L",
+        "houseXYZ": [
+          8.4205,
+          2.986,
+          0.075
+        ],
+        "worldXYZ": [
+          71.82654,
+          4.562,
+          -221.39141
+        ],
+        "photoXY": [
+          143.0,
+          448.0
+        ],
+        "modelXY": [
+          138.956,
+          459.565
+        ],
+        "errorPx": 12.252,
+        "fitWeight": 0.61,
+        "alternativeXY": [
+          146.064,
+          460.491
+        ],
+        "alternativeErrorPx": 12.861
+      },
+      {
+        "label": "Earch3T",
+        "houseXYZ": [
+          7.486,
+          3.869,
+          0.075
+        ],
+        "worldXYZ": [
+          72.21313,
+          5.445,
+          -222.2422
+        ],
+        "photoXY": [
+          150.0,
+          428.0
+        ],
+        "modelXY": [
+          146.063,
+          423.281
+        ],
+        "errorPx": 6.145,
+        "fitWeight": 0.61,
+        "alternativeXY": [
+          151.401,
+          424.429
+        ],
+        "alternativeErrorPx": 3.837
+      },
+      {
+        "label": "Earch3R",
+        "houseXYZ": [
+          6.5515,
+          2.986,
+          0.075
+        ],
+        "worldXYZ": [
+          72.59971,
+          4.562,
+          -223.09299
+        ],
+        "photoXY": [
+          157.0,
+          448.0
+        ],
+        "modelXY": [
+          148.642,
+          456.272
+        ],
+        "errorPx": 11.759,
+        "fitWeight": 0.61,
+        "alternativeXY": [
+          155.959,
+          456.379
+        ],
+        "alternativeErrorPx": 8.444
+      }
+    ]
+  },
+  "koCo_81": {
+    "referencePixels": [
+      960,
+      696
+    ],
+    "pose": [
+      82.249348,
+      4.884153,
+      -208.142712,
+      66.786374,
+      7.541815,
+      -225.493569,
+      48.635878
+    ],
+    "controls": [
+      {
+        "label": "B",
+        "houseXYZ": [
+          14.898,
+          9.341,
+          -0.296
+        ],
+        "worldXYZ": [
+          69.48471,
+          10.917,
+          -215.34066
+        ],
+        "photoXY": [
+          203.0,
+          79.0
+        ],
+        "modelXY": [
+          227.429,
+          112.59
+        ],
+        "errorPx": 41.533,
+        "fitWeight": 1.0,
+        "alternativeXY": [
+          211.595,
+          96.161
+        ],
+        "alternativeErrorPx": 19.193
+      },
+      {
+        "label": "A",
+        "houseXYZ": [
+          0.136,
+          9.341,
+          -0.296
+        ],
+        "worldXYZ": [
+          75.59143,
+          10.917,
+          -228.78033
+        ],
+        "photoXY": [
+          825.0,
+          207.0
+        ],
+        "modelXY": [
+          810.98,
+          206.69
+        ],
+        "errorPx": 14.024,
+        "fitWeight": 0.87,
+        "alternativeXY": [
+          820.473,
+          220.672
+        ],
+        "alternativeErrorPx": 14.402
+      },
+      {
+        "label": "K",
+        "houseXYZ": [
+          16.682,
+          9.381,
+          5.324
+        ],
+        "worldXYZ": [
+          63.63013,
+          10.957,
+          -216.04134
+        ],
+        "photoXY": [
+          89.0,
+          185.0
+        ],
+        "modelXY": [
+          126.734,
+          186.337
+        ],
+        "errorPx": 37.758,
+        "fitWeight": 0.42,
+        "alternativeXY": [
+          104.424,
+          155.686
+        ],
+        "alternativeErrorPx": 33.124
+      },
+      {
+        "label": "Ecorner0",
+        "houseXYZ": [
+          14.547,
+          0.0,
+          0.04
+        ],
+        "worldXYZ": [
+          69.32401,
+          1.576,
+          -215.79922
+        ],
+        "photoXY": [
+          230.0,
+          597.0
+        ],
+        "modelXY": [
+          226.514,
+          621.392
+        ],
+        "errorPx": 24.64,
+        "fitWeight": 0.96,
+        "alternativeXY": [
+          231.264,
+          600.833
+        ],
+        "alternativeErrorPx": 4.036
+      },
+      {
+        "label": "Ecorner1",
+        "houseXYZ": [
+          14.634,
+          4.94,
+          -0.024
+        ],
+        "worldXYZ": [
+          69.34629,
+          6.516,
+          -215.69354
+        ],
+        "photoXY": [
+          228.0,
+          345.0
+        ],
+        "modelXY": [
+          231.914,
+          347.702
+        ],
+        "errorPx": 4.756,
+        "fitWeight": 1.0,
+        "alternativeXY": [
+          226.494,
+          343.041
+        ],
+        "alternativeErrorPx": 2.471
+      },
+      {
+        "label": "Ecorner2",
+        "houseXYZ": [
+          14.634,
+          8.731,
+          -0.047
+        ],
+        "worldXYZ": [
+          69.36723,
+          10.307,
+          -215.68402
+        ],
+        "photoXY": [
+          228.0,
+          133.0
+        ],
+        "modelXY": [
+          239.305,
+          150.496
+        ],
+        "errorPx": 20.831,
+        "fitWeight": 1.0,
+        "alternativeXY": [
+          226.552,
+          137.383
+        ],
+        "alternativeErrorPx": 4.616
+      },
+      {
+        "label": "Ecorner3",
+        "houseXYZ": [
+          14.634,
+          9.238,
+          -0.095
+        ],
+        "worldXYZ": [
+          69.41093,
+          10.814,
+          -215.66417
+        ],
+        "photoXY": [
+          229.0,
+          108.0
+        ],
+        "modelXY": [
+          240.548,
+          124.09
+        ],
+        "errorPx": 19.805,
+        "fitWeight": 0.68,
+        "alternativeXY": [
+          226.784,
+          108.634
+        ],
+        "alternativeErrorPx": 2.305
+      },
+      {
+        "label": "Ncorner1",
+        "houseXYZ": [
+          0.4026,
+          4.94,
+          0.0496
+        ],
+        "worldXYZ": [
+          75.16655,
+          6.516,
+          -228.6806
+        ],
+        "photoXY": [
+          803.0,
+          385.0
+        ],
+        "modelXY": [
+          801.104,
+          373.148
+        ],
+        "errorPx": 12.002,
+        "fitWeight": 0.82,
+        "alternativeXY": [
+          797.867,
+          383.028
+        ],
+        "alternativeErrorPx": 5.499
+      },
+      {
+        "label": "Ncorner2",
+        "houseXYZ": [
+          0.3796,
+          8.731,
+          0.0487
+        ],
+        "worldXYZ": [
+          75.17683,
+          10.307,
+          -228.70117
+        ],
+        "photoXY": [
+          803.0,
+          241.0
+        ],
+        "modelXY": [
+          795.039,
+          231.354
+        ],
+        "errorPx": 12.507,
+        "fitWeight": 0.74,
+        "alternativeXY": [
+          804.167,
+          244.34
+        ],
+        "alternativeErrorPx": 3.538
+      },
+      {
+        "label": "Ncorner3",
+        "houseXYZ": [
+          0.3316,
+          9.238,
+          0.0469
+        ],
+        "worldXYZ": [
+          75.19829,
+          10.814,
+          -228.74411
+        ],
+        "photoXY": [
+          804.0,
+          218.0
+        ],
+        "modelXY": [
+          795.556,
+          213.028
+        ],
+        "errorPx": 9.799,
+        "fitWeight": 0.68,
+        "alternativeXY": [
+          806.298,
+          225.827
+        ],
+        "alternativeErrorPx": 8.157
+      },
+      {
+        "label": "Ecap6",
+        "houseXYZ": [
+          14.345,
+          8.481,
+          -0.064
+        ],
+        "worldXYZ": [
+          69.50226,
+          10.057,
+          -215.9401
+        ],
+        "photoXY": [
+          250.0,
+          151.0
+        ],
+        "modelXY": [
+          254.602,
+          164.994
+        ],
+        "errorPx": 14.731,
+        "fitWeight": 1.0,
+        "alternativeXY": [
+          243.788,
+          153.9
+        ],
+        "alternativeErrorPx": 6.856
+      },
+      {
+        "label": "Ecap5",
+        "houseXYZ": [
+          11.444,
+          8.481,
+          -0.064
+        ],
+        "worldXYZ": [
+          70.70234,
+          10.057,
+          -218.58124
+        ],
+        "photoXY": [
+          397.0,
+          181.0
+        ],
+        "modelXY": [
+          399.127,
+          184.793
+        ],
+        "errorPx": 4.348,
+        "fitWeight": 1.0,
+        "alternativeXY": [
+          399.459,
+          181.286
+        ],
+        "alternativeErrorPx": 2.476
+      },
+      {
+        "label": "Ecap4",
+        "houseXYZ": [
+          8.873,
+          8.481,
+          -0.064
+        ],
+        "worldXYZ": [
+          71.7659,
+          10.057,
+          -220.92194
+        ],
+        "photoXY": [
+          513.0,
+          203.0
+        ],
+        "modelXY": [
+          510.641,
+          200.069
+        ],
+        "errorPx": 3.762,
+        "fitWeight": 1.0,
+        "alternativeXY": [
+          516.417,
+          201.862
+        ],
+        "alternativeErrorPx": 3.602
+      },
+      {
+        "label": "Ecap3",
+        "houseXYZ": [
+          6.281,
+          8.481,
+          -0.064
+        ],
+        "worldXYZ": [
+          72.83816,
+          10.057,
+          -223.28176
+        ],
+        "photoXY": [
+          614.0,
+          221.0
+        ],
+        "modelXY": [
+          610.135,
+          213.699
+        ],
+        "errorPx": 8.261,
+        "fitWeight": 1.0,
+        "alternativeXY": [
+          618.532,
+          219.827
+        ],
+        "alternativeErrorPx": 4.682
+      },
+      {
+        "label": "Ecap2",
+        "houseXYZ": [
+          3.732,
+          8.481,
+          -0.064
+        ],
+        "worldXYZ": [
+          73.89262,
+          10.057,
+          -225.60242
+        ],
+        "photoXY": [
+          697.0,
+          237.0
+        ],
+        "modelXY": [
+          697.375,
+          225.65
+        ],
+        "errorPx": 11.356,
+        "fitWeight": 1.0,
+        "alternativeXY": [
+          706.387,
+          235.283
+        ],
+        "alternativeErrorPx": 9.542
+      },
+      {
+        "label": "ErailLt",
+        "houseXYZ": [
+          8.777,
+          5.889,
+          -0.939
+        ],
+        "worldXYZ": [
+          72.60224,
+          7.465,
+          -220.64737
+        ],
+        "photoXY": [
+          534.0,
+          316.0
+        ],
+        "modelXY": [
+          534.004,
+          310.582
+        ],
+        "errorPx": 5.418,
+        "fitWeight": 1.0,
+        "alternativeXY": [
+          533.853,
+          316.677
+        ],
+        "alternativeErrorPx": 0.693
+      },
+      {
+        "label": "ErailRt",
+        "houseXYZ": [
+          6.375,
+          5.889,
+          -0.939
+        ],
+        "worldXYZ": [
+          73.59589,
+          7.465,
+          -222.83421
+        ],
+        "photoXY": [
+          635.0,
+          325.0
+        ],
+        "modelXY": [
+          631.018,
+          317.747
+        ],
+        "errorPx": 8.274,
+        "fitWeight": 1.0,
+        "alternativeXY": [
+          630.491,
+          326.482
+        ],
+        "alternativeErrorPx": 4.747
+      },
+      {
+        "label": "ErailLb",
+        "houseXYZ": [
+          8.777,
+          4.98,
+          -0.939
+        ],
+        "worldXYZ": [
+          72.60224,
+          6.556,
+          -220.64737
+        ],
+        "photoXY": [
+          534.0,
+          359.0
+        ],
+        "modelXY": [
+          534.356,
+          354.264
+        ],
+        "errorPx": 4.749,
+        "fitWeight": 1.0,
+        "alternativeXY": [
+          532.932,
+          359.255
+        ],
+        "alternativeErrorPx": 1.098
+      },
+      {
+        "label": "ErailRb",
+        "houseXYZ": [
+          6.375,
+          4.98,
+          -0.939
+        ],
+        "worldXYZ": [
+          73.59589,
+          6.556,
+          -222.83421
+        ],
+        "photoXY": [
+          635.0,
+          365.0
+        ],
+        "modelXY": [
+          631.946,
+          358.964
+        ],
+        "errorPx": 6.764,
+        "fitWeight": 1.0,
+        "alternativeXY": [
+          629.354,
+          366.297
+        ],
+        "alternativeErrorPx": 5.794
+      },
+      {
+        "label": "EbackLt",
+        "houseXYZ": [
+          8.777,
+          5.889,
+          0.002
+        ],
+        "worldXYZ": [
+          71.74553,
+          7.465,
+          -221.03664
+        ],
+        "photoXY": [
+          501.0,
+          326.0
+        ],
+        "modelXY": [
+          513.801,
+          316.97
+        ],
+        "errorPx": 15.665,
+        "fitWeight": 1.0,
+        "alternativeXY": [
+          516.9,
+          320.743
+        ],
+        "alternativeErrorPx": 16.746
+      },
+      {
+        "label": "EbackLb",
+        "houseXYZ": [
+          8.777,
+          4.98,
+          0.002
+        ],
+        "worldXYZ": [
+          71.74553,
+          6.556,
+          -221.03664
+        ],
+        "photoXY": [
+          501.0,
+          363.0
+        ],
+        "modelXY": [
+          514.01,
+          358.455
+        ],
+        "errorPx": 13.781,
+        "fitWeight": 1.0,
+        "alternativeXY": [
+          516.067,
+          361.501
+        ],
+        "alternativeErrorPx": 15.141
+      },
+      {
+        "label": "EslabL",
+        "houseXYZ": [
+          8.826,
+          4.827,
+          -0.974
+        ],
+        "worldXYZ": [
+          72.61383,
+          6.403,
+          -220.58828
+        ],
+        "photoXY": [
+          533.0,
+          364.0
+        ],
+        "modelXY": [
+          533.096,
+          361.429
+        ],
+        "errorPx": 2.572,
+        "fitWeight": 1.0,
+        "alternativeXY": [
+          531.326,
+          366.176
+        ],
+        "alternativeErrorPx": 2.746
+      },
+      {
+        "label": "EslabR",
+        "houseXYZ": [
+          6.326,
+          4.827,
+          -0.974
+        ],
+        "worldXYZ": [
+          73.64803,
+          6.403,
+          -222.86434
+        ],
+        "photoXY": [
+          635.0,
+          371.0
+        ],
+        "modelXY": [
+          634.921,
+          365.901
+        ],
+        "errorPx": 5.1,
+        "fitWeight": 1.0,
+        "alternativeXY": [
+          631.765,
+          373.042
+        ],
+        "alternativeErrorPx": 3.826
+      },
+      {
+        "label": "EbracketL",
+        "houseXYZ": [
+          8.658,
+          4.291,
+          -0.059
+        ],
+        "worldXYZ": [
+          71.85029,
+          5.867,
+          -221.11975
+        ],
+        "photoXY": [
+          511.0,
+          391.0
+        ],
+        "modelXY": [
+          520.378,
+          390.222
+        ],
+        "errorPx": 9.41,
+        "fitWeight": 0.65,
+        "alternativeXY": [
+          521.412,
+          392.432
+        ],
+        "alternativeErrorPx": 10.51
+      },
+      {
+        "label": "EbracketR",
+        "houseXYZ": [
+          6.494,
+          4.291,
+          -0.059
+        ],
+        "worldXYZ": [
+          72.74549,
+          5.867,
+          -223.0899
+        ],
+        "photoXY": [
+          607.0,
+          397.0
+        ],
+        "modelXY": [
+          605.606,
+          392.505
+        ],
+        "errorPx": 4.706,
+        "fitWeight": 0.68,
+        "alternativeXY": [
+          605.761,
+          396.696
+        ],
+        "alternativeErrorPx": 1.276
+      },
+      {
+        "label": "EtieLt",
+        "houseXYZ": [
+          14.237,
+          4.534,
+          0.02
+        ],
+        "worldXYZ": [
+          69.47046,
+          6.11,
+          -216.07318
+        ],
+        "photoXY": [
+          251.0,
+          354.0
+        ],
+        "modelXY": [
+          252.932,
+          370.402
+        ],
+        "errorPx": 16.515,
+        "fitWeight": 0.26,
+        "alternativeXY": [
+          249.311,
+          366.116
+        ],
+        "alternativeErrorPx": 12.233
+      },
+      {
+        "label": "EtieRt",
+        "houseXYZ": [
+          0.649,
+          4.534,
+          0.02
+        ],
+        "worldXYZ": [
+          75.09151,
+          6.11,
+          -228.44401
+        ],
+        "photoXY": [
+          804.0,
+          392.0
+        ],
+        "modelXY": [
+          795.623,
+          388.405
+        ],
+        "errorPx": 9.116,
+        "fitWeight": 0.39,
+        "alternativeXY": [
+          791.179,
+          397.323
+        ],
+        "alternativeErrorPx": 13.882
+      },
+      {
+        "label": "Ewin5Lt",
+        "houseXYZ": [
+          13.3585,
+          8.16,
+          0.027
+        ],
+        "worldXYZ": [
+          69.8275,
+          9.736,
+          -216.87588
+        ],
+        "photoXY": [
+          300.0,
+          183.0
+        ],
+        "modelXY": [
+          304.903,
+          189.204
+        ],
+        "errorPx": 7.907,
+        "fitWeight": 1.0,
+        "alternativeXY": [
+          299.085,
+          181.771
+        ],
+        "alternativeErrorPx": 1.532
+      },
+      {
+        "label": "Ewin5Rt",
+        "houseXYZ": [
+          12.0115,
+          8.16,
+          0.027
+        ],
+        "worldXYZ": [
+          70.38473,
+          9.736,
+          -218.10222
+        ],
+        "photoXY": [
+          371.0,
+          196.0
+        ],
+        "modelXY": [
+          371.057,
+          197.672
+        ],
+        "errorPx": 1.673,
+        "fitWeight": 1.0,
+        "alternativeXY": [
+          369.941,
+          193.496
+        ],
+        "alternativeErrorPx": 2.719
+      },
+      {
+        "label": "Ewin5Rb",
+        "houseXYZ": [
+          12.0115,
+          5.976,
+          0.027
+        ],
+        "worldXYZ": [
+          70.38473,
+          7.552,
+          -218.10222
+        ],
+        "photoXY": [
+          371.0,
+          304.0
+        ],
+        "modelXY": [
+          369.317,
+          302.908
+        ],
+        "errorPx": 2.007,
+        "fitWeight": 1.0,
+        "alternativeXY": [
+          368.868,
+          302.15
+        ],
+        "alternativeErrorPx": 2.822
+      },
+      {
+        "label": "Ewin5Lb",
+        "houseXYZ": [
+          13.3585,
+          5.976,
+          0.027
+        ],
+        "worldXYZ": [
+          69.8275,
+          7.552,
+          -216.87588
+        ],
+        "photoXY": [
+          300.0,
+          296.0
+        ],
+        "modelXY": [
+          302.005,
+          298.099
+        ],
+        "errorPx": 2.902,
+        "fitWeight": 1.0,
+        "alternativeXY": [
+          298.534,
+          295.107
+        ],
+        "alternativeErrorPx": 1.716
+      },
+      {
+        "label": "Ewin4Lt",
+        "houseXYZ": [
+          10.845,
+          8.16,
+          0.027
+        ],
+        "worldXYZ": [
+          70.86728,
+          9.736,
+          -219.16423
+        ],
+        "photoXY": [
+          428.0,
+          207.0
+        ],
+        "modelXY": [
+          424.785,
+          204.55
+        ],
+        "errorPx": 4.042,
+        "fitWeight": 1.0,
+        "alternativeXY": [
+          426.787,
+          202.902
+        ],
+        "alternativeErrorPx": 4.274
+      },
+      {
+        "label": "Ewin4Rt",
+        "houseXYZ": [
+          9.441,
+          8.16,
+          0.027
+        ],
+        "worldXYZ": [
+          71.44809,
+          9.736,
+          -220.44246
+        ],
+        "photoXY": [
+          488.0,
+          216.0
+        ],
+        "modelXY": [
+          485.481,
+          212.32
+        ],
+        "errorPx": 4.46,
+        "fitWeight": 1.0,
+        "alternativeXY": [
+          490.261,
+          213.405
+        ],
+        "alternativeErrorPx": 3.442
+      },
+      {
+        "label": "Ewin4Rb",
+        "houseXYZ": [
+          9.441,
+          5.976,
+          0.027
+        ],
+        "worldXYZ": [
+          71.44809,
+          7.552,
+          -220.44246
+        ],
+        "photoXY": [
+          488.0,
+          316.0
+        ],
+        "modelXY": [
+          485.563,
+          311.213
+        ],
+        "errorPx": 5.372,
+        "fitWeight": 1.0,
+        "alternativeXY": [
+          488.408,
+          314.119
+        ],
+        "alternativeErrorPx": 1.924
+      },
+      {
+        "label": "Ewin4Lb",
+        "houseXYZ": [
+          10.845,
+          5.976,
+          0.027
+        ],
+        "worldXYZ": [
+          70.86728,
+          7.552,
+          -219.16423
+        ],
+        "photoXY": [
+          429.0,
+          311.0
+        ],
+        "modelXY": [
+          423.929,
+          306.81
+        ],
+        "errorPx": 6.578,
+        "fitWeight": 1.0,
+        "alternativeXY": [
+          425.329,
+          307.803
+        ],
+        "alternativeErrorPx": 4.868
+      },
+      {
+        "label": "Ewin3Lt",
+        "houseXYZ": [
+          8.262,
+          8.16,
+          0.027
+        ],
+        "worldXYZ": [
+          71.93581,
+          9.736,
+          -221.51585
+        ],
+        "photoXY": [
+          537.0,
+          227.0
+        ],
+        "modelXY": [
+          533.389,
+          218.453
+        ],
+        "errorPx": 9.279,
+        "fitWeight": 1.0,
+        "alternativeXY": [
+          539.816,
+          221.605
+        ],
+        "alternativeErrorPx": 6.086
+      },
+      {
+        "label": "Ewin3Rt",
+        "houseXYZ": [
+          6.89,
+          8.16,
+          0.027
+        ],
+        "worldXYZ": [
+          72.50338,
+          9.736,
+          -222.76495
+        ],
+        "photoXY": [
+          590.0,
+          235.0
+        ],
+        "modelXY": [
+          585.936,
+          225.179
+        ],
+        "errorPx": 10.628,
+        "fitWeight": 1.0,
+        "alternativeXY": [
+          593.623,
+          230.509
+        ],
+        "alternativeErrorPx": 5.77
+      },
+      {
+        "label": "Ewin2Lt",
+        "houseXYZ": [
+          5.7325,
+          8.16,
+          0.027
+        ],
+        "worldXYZ": [
+          72.98221,
+          9.736,
+          -223.81877
+        ],
+        "photoXY": [
+          631.0,
+          244.0
+        ],
+        "modelXY": [
+          627.806,
+          230.539
+        ],
+        "errorPx": 13.834,
+        "fitWeight": 0.79,
+        "alternativeXY": [
+          636.093,
+          237.536
+        ],
+        "alternativeErrorPx": 8.229
+      },
+      {
+        "label": "Ewin2Rt",
+        "houseXYZ": [
+          4.3675,
+          8.16,
+          0.027
+        ],
+        "worldXYZ": [
+          73.54688,
+          9.736,
+          -225.0615
+        ],
+        "photoXY": [
+          680.0,
+          250.0
+        ],
+        "modelXY": [
+          674.528,
+          236.52
+        ],
+        "errorPx": 14.548,
+        "fitWeight": 0.79,
+        "alternativeXY": [
+          683.068,
+          245.309
+        ],
+        "alternativeErrorPx": 5.605
+      },
+      {
+        "label": "Ewin2Rb",
+        "houseXYZ": [
+          4.3675,
+          5.976,
+          0.027
+        ],
+        "worldXYZ": [
+          73.54688,
+          7.552,
+          -225.0615
+        ],
+        "photoXY": [
+          680.0,
+          338.0
+        ],
+        "modelXY": [
+          677.122,
+          324.899
+        ],
+        "errorPx": 13.413,
+        "fitWeight": 0.79,
+        "alternativeXY": [
+          680.241,
+          333.328
+        ],
+        "alternativeErrorPx": 4.678
+      },
+      {
+        "label": "Ewin2Lb",
+        "houseXYZ": [
+          5.7325,
+          5.976,
+          0.027
+        ],
+        "worldXYZ": [
+          72.98221,
+          7.552,
+          -223.81877
+        ],
+        "photoXY": [
+          631.0,
+          334.0
+        ],
+        "modelXY": [
+          629.838,
+          321.521
+        ],
+        "errorPx": 12.533,
+        "fitWeight": 0.79,
+        "alternativeXY": [
+          633.472,
+          328.645
+        ],
+        "alternativeErrorPx": 5.898
+      },
+      {
+        "label": "Ewin1Lt",
+        "houseXYZ": [
+          3.156,
+          8.16,
+          0.027
+        ],
+        "worldXYZ": [
+          74.04805,
+          9.736,
+          -226.16447
+        ],
+        "photoXY": [
+          721.0,
+          256.0
+        ],
+        "modelXY": [
+          713.775,
+          241.544
+        ],
+        "errorPx": 16.161,
+        "fitWeight": 0.59,
+        "alternativeXY": [
+          722.194,
+          251.783
+        ],
+        "alternativeErrorPx": 4.382
+      },
+      {
+        "label": "Ewin1Lb",
+        "houseXYZ": [
+          3.156,
+          5.976,
+          0.027
+        ],
+        "worldXYZ": [
+          74.04805,
+          7.552,
+          -226.16447
+        ],
+        "photoXY": [
+          721.0,
+          345.0
+        ],
+        "modelXY": [
+          716.814,
+          327.735
+        ],
+        "errorPx": 17.765,
+        "fitWeight": 0.59,
+        "alternativeXY": [
+          719.21,
+          337.23
+        ],
+        "alternativeErrorPx": 7.974
+      },
+      {
+        "label": "Earch5L",
+        "houseXYZ": [
+          13.4535,
+          2.986,
+          0.075
+        ],
+        "worldXYZ": [
+          69.7445,
+          4.562,
+          -216.80925
+        ],
+        "photoXY": [
+          290.0,
+          439.0
+        ],
+        "modelXY": [
+          292.358,
+          453.155
+        ],
+        "errorPx": 14.35,
+        "fitWeight": 1.0,
+        "alternativeXY": [
+          292.278,
+          447.209
+        ],
+        "alternativeErrorPx": 8.519
+      },
+      {
+        "label": "Earch5T",
+        "houseXYZ": [
+          12.519,
+          3.869,
+          0.075
+        ],
+        "worldXYZ": [
+          70.13109,
+          5.445,
+          -217.66004
+        ],
+        "photoXY": [
+          339.0,
+          398.0
+        ],
+        "modelXY": [
+          341.773,
+          407.368
+        ],
+        "errorPx": 9.77,
+        "fitWeight": 1.0,
+        "alternativeXY": [
+          341.712,
+          404.444
+        ],
+        "alternativeErrorPx": 6.992
+      },
+      {
+        "label": "Earch5R",
+        "houseXYZ": [
+          11.5845,
+          2.986,
+          0.075
+        ],
+        "worldXYZ": [
+          70.51767,
+          4.562,
+          -218.51083
+        ],
+        "photoXY": [
+          389.0,
+          444.0
+        ],
+        "modelXY": [
+          386.98,
+          452.324
+        ],
+        "errorPx": 8.566,
+        "fitWeight": 1.0,
+        "alternativeXY": [
+          387.763,
+          448.399
+        ],
+        "alternativeErrorPx": 4.57
+      },
+      {
+        "label": "Earch5L0",
+        "houseXYZ": [
+          13.4535,
+          -0.094,
+          0.075
+        ],
+        "worldXYZ": [
+          69.7445,
+          1.482,
+          -216.80925
+        ],
+        "photoXY": [
+          289.0,
+          593.0
+        ],
+        "modelXY": [
+          287.769,
+          620.524
+        ],
+        "errorPx": 27.551,
+        "fitWeight": 1.0,
+        "alternativeXY": [
+          291.593,
+          600.706
+        ],
+        "alternativeErrorPx": 8.131
+      },
+      {
+        "label": "Earch5R0",
+        "houseXYZ": [
+          11.5845,
+          -0.094,
+          0.075
+        ],
+        "worldXYZ": [
+          70.51767,
+          1.482,
+          -218.51083
+        ],
+        "photoXY": [
+          388.0,
+          589.0
+        ],
+        "modelXY": [
+          384.818,
+          611.326
+        ],
+        "errorPx": 22.552,
+        "fitWeight": 1.0,
+        "alternativeXY": [
+          386.117,
+          593.559
+        ],
+        "alternativeErrorPx": 4.933
+      },
+      {
+        "label": "Earch4L",
+        "houseXYZ": [
+          10.9405,
+          2.986,
+          0.075
+        ],
+        "worldXYZ": [
+          70.78408,
+          4.562,
+          -219.09714
+        ],
+        "photoXY": [
+          419.0,
+          445.0
+        ],
+        "modelXY": [
+          417.482,
+          452.057
+        ],
+        "errorPx": 7.218,
+        "fitWeight": 1.0,
+        "alternativeXY": [
+          418.284,
+          448.78
+        ],
+        "alternativeErrorPx": 3.847
+      },
+      {
+        "label": "Earch4T",
+        "houseXYZ": [
+          10.006,
+          3.869,
+          0.075
+        ],
+        "worldXYZ": [
+          71.17066,
+          5.445,
+          -219.94793
+        ],
+        "photoXY": [
+          459.0,
+          405.0
+        ],
+        "modelXY": [
+          460.118,
+          409.166
+        ],
+        "errorPx": 4.313,
+        "fitWeight": 1.0,
+        "alternativeXY": [
+          461.282,
+          408.999
+        ],
+        "alternativeErrorPx": 4.605
+      },
+      {
+        "label": "Earch4R",
+        "houseXYZ": [
+          9.0715,
+          2.986,
+          0.075
+        ],
+        "worldXYZ": [
+          71.55724,
+          4.562,
+          -220.79872
+        ],
+        "photoXY": [
+          502.0,
+          447.0
+        ],
+        "modelXY": [
+          500.561,
+          451.327
+        ],
+        "errorPx": 4.56,
+        "fitWeight": 1.0,
+        "alternativeXY": [
+          500.783,
+          449.808
+        ],
+        "alternativeErrorPx": 3.061
+      },
+      {
+        "label": "Earch4L0",
+        "houseXYZ": [
+          10.9405,
+          -0.094,
+          0.075
+        ],
+        "worldXYZ": [
+          70.78408,
+          1.482,
+          -219.09714
+        ],
+        "photoXY": [
+          417.0,
+          587.0
+        ],
+        "modelXY": [
+          416.054,
+          608.366
+        ],
+        "errorPx": 21.387,
+        "fitWeight": 1.0,
+        "alternativeXY": [
+          416.356,
+          591.273
+        ],
+        "alternativeErrorPx": 4.321
+      },
+      {
+        "label": "Earch4R0",
+        "houseXYZ": [
+          9.0715,
+          -0.094,
+          0.075
+        ],
+        "worldXYZ": [
+          71.55724,
+          1.482,
+          -220.79872
+        ],
+        "photoXY": [
+          502.0,
+          586.0
+        ],
+        "modelXY": [
+          501.009,
+          600.315
+        ],
+        "errorPx": 14.349,
+        "fitWeight": 1.0,
+        "alternativeXY": [
+          498.149,
+          585.089
+        ],
+        "alternativeErrorPx": 3.957
+      },
+      {
+        "label": "Earch3L",
+        "houseXYZ": [
+          8.4205,
+          2.986,
+          0.075
+        ],
+        "worldXYZ": [
+          71.82654,
+          4.562,
+          -221.39141
+        ],
+        "photoXY": [
+          528.0,
+          449.0
+        ],
+        "modelXY": [
+          527.742,
+          451.088
+        ],
+        "errorPx": 2.104,
+        "fitWeight": 1.0,
+        "alternativeXY": [
+          527.576,
+          450.142
+        ],
+        "alternativeErrorPx": 1.219
+      },
+      {
+        "label": "Earch3T",
+        "houseXYZ": [
+          7.486,
+          3.869,
+          0.075
+        ],
+        "worldXYZ": [
+          72.21313,
+          5.445,
+          -222.2422
+        ],
+        "photoXY": [
+          565.0,
+          410.0
+        ],
+        "modelXY": [
+          564.803,
+          410.756
+        ],
+        "errorPx": 0.781,
+        "fitWeight": 1.0,
+        "alternativeXY": [
+          565.345,
+          412.963
+        ],
+        "alternativeErrorPx": 2.983
+      },
+      {
+        "label": "Earch3R",
+        "houseXYZ": [
+          6.5515,
+          2.986,
+          0.075
+        ],
+        "worldXYZ": [
+          72.59971,
+          4.562,
+          -223.09299
+        ],
+        "photoXY": [
+          602.0,
+          451.0
+        ],
+        "modelXY": [
+          601.243,
+          450.443
+        ],
+        "errorPx": 0.939,
+        "fitWeight": 1.0,
+        "alternativeXY": [
+          599.543,
+          451.04
+        ],
+        "alternativeErrorPx": 2.457
+      },
+      {
+        "label": "Earch3L0",
+        "houseXYZ": [
+          8.4205,
+          -0.094,
+          0.075
+        ],
+        "worldXYZ": [
+          71.82654,
+          1.482,
+          -221.39141
+        ],
+        "photoXY": [
+          528.0,
+          583.0
+        ],
+        "modelXY": [
+          528.765,
+          597.684
+        ],
+        "errorPx": 14.704,
+        "fitWeight": 1.0,
+        "alternativeXY": [
+          524.731,
+          583.079
+        ],
+        "alternativeErrorPx": 3.27
+      },
+      {
+        "label": "Earch3R0",
+        "houseXYZ": [
+          6.5515,
+          -0.094,
+          0.075
+        ],
+        "worldXYZ": [
+          72.59971,
+          1.482,
+          -223.09299
+        ],
+        "photoXY": [
+          602.0,
+          582.0
+        ],
+        "modelXY": [
+          603.727,
+          590.58
+        ],
+        "errorPx": 8.752,
+        "fitWeight": 1.0,
+        "alternativeXY": [
+          596.176,
+          577.677
+        ],
+        "alternativeErrorPx": 7.253
+      },
+      {
+        "label": "Earch2L",
+        "houseXYZ": [
+          5.9015,
+          2.986,
+          0.075
+        ],
+        "worldXYZ": [
+          72.8686,
+          4.562,
+          -223.68476
+        ],
+        "photoXY": [
+          626.0,
+          453.0
+        ],
+        "modelXY": [
+          625.343,
+          450.231
+        ],
+        "errorPx": 2.845,
+        "fitWeight": 1.0,
+        "alternativeXY": [
+          622.987,
+          451.332
+        ],
+        "alternativeErrorPx": 3.444
+      },
+      {
+        "label": "Earch2T",
+        "houseXYZ": [
+          4.967,
+          3.869,
+          0.075
+        ],
+        "worldXYZ": [
+          73.25518,
+          5.445,
+          -224.53555
+        ],
+        "photoXY": [
+          657.0,
+          416.0
+        ],
+        "modelXY": [
+          657.784,
+          412.169
+        ],
+        "errorPx": 3.911,
+        "fitWeight": 1.0,
+        "alternativeXY": [
+          656.461,
+          416.434
+        ],
+        "alternativeErrorPx": 0.692
+      },
+      {
+        "label": "Earch2R",
+        "houseXYZ": [
+          4.0325,
+          2.986,
+          0.075
+        ],
+        "worldXYZ": [
+          73.64176,
+          4.562,
+          -225.38634
+        ],
+        "photoXY": [
+          691.0,
+          454.0
+        ],
+        "modelXY": [
+          690.837,
+          449.656
+        ],
+        "errorPx": 4.347,
+        "fitWeight": 1.0,
+        "alternativeXY": [
+          686.321,
+          452.122
+        ],
+        "alternativeErrorPx": 5.042
+      },
+      {
+        "label": "Earch2L0",
+        "houseXYZ": [
+          5.9015,
+          -0.094,
+          0.075
+        ],
+        "worldXYZ": [
+          72.8686,
+          1.482,
+          -223.68476
+        ],
+        "photoXY": [
+          626.0,
+          581.0
+        ],
+        "modelXY": [
+          628.276,
+          588.254
+        ],
+        "errorPx": 7.602,
+        "fitWeight": 1.0,
+        "alternativeXY": [
+          619.465,
+          575.916
+        ],
+        "alternativeErrorPx": 8.28
+      },
+      {
+        "label": "Earch1L",
+        "houseXYZ": [
+          3.3845,
+          2.986,
+          0.075
+        ],
+        "worldXYZ": [
+          73.90983,
+          4.562,
+          -225.9763
+        ],
+        "photoXY": [
+          711.0,
+          455.0
+        ],
+        "modelXY": [
+          712.316,
+          449.468
+        ],
+        "errorPx": 5.687,
+        "fitWeight": 0.69,
+        "alternativeXY": [
+          706.973,
+          452.379
+        ],
+        "alternativeErrorPx": 4.805
+      },
+      {
+        "label": "Earch1T",
+        "houseXYZ": [
+          2.45,
+          3.869,
+          0.075
+        ],
+        "worldXYZ": [
+          74.29641,
+          5.445,
+          -226.82709
+        ],
+        "photoXY": [
+          733.0,
+          421.0
+        ],
+        "modelXY": [
+          740.888,
+          413.431
+        ],
+        "errorPx": 10.932,
+        "fitWeight": 0.69,
+        "alternativeXY": [
+          736.875,
+          419.498
+        ],
+        "alternativeErrorPx": 4.156
+      },
+      {
+        "label": "Edoor5Rt",
+        "houseXYZ": [
+          11.6485,
+          2.954,
+          2.988
+        ],
+        "worldXYZ": [
+          67.83913,
+          4.53,
+          -219.6576
+        ],
+        "photoXY": [
+          340.0,
+          447.0
+        ],
+        "modelXY": [
+          347.625,
+          451.347
+        ],
+        "errorPx": 8.776,
+        "fitWeight": 0.44,
+        "alternativeXY": [
+          353.856,
+          445.224
+        ],
+        "alternativeErrorPx": 13.97
+      },
+      {
+        "label": "Edoor5Rb",
+        "houseXYZ": [
+          11.6485,
+          0.0,
+          2.988
+        ],
+        "worldXYZ": [
+          67.83913,
+          1.576,
+          -219.6576
+        ],
+        "photoXY": [
+          338.0,
+          581.0
+        ],
+        "modelXY": [
+          345.113,
+          581.138
+        ],
+        "errorPx": 7.115,
+        "fitWeight": 0.44,
+        "alternativeXY": [
+          352.768,
+          567.674
+        ],
+        "alternativeErrorPx": 19.891
+      },
+      {
+        "label": "Edoor4Rt",
+        "houseXYZ": [
+          9.1775,
+          3.12,
+          2.988
+        ],
+        "worldXYZ": [
+          68.86133,
+          4.696,
+          -221.90726
+        ],
+        "photoXY": [
+          440.0,
+          451.0
+        ],
+        "modelXY": [
+          446.124,
+          443.774
+        ],
+        "errorPx": 9.472,
+        "fitWeight": 0.42,
+        "alternativeXY": [
+          454.475,
+          440.112
+        ],
+        "alternativeErrorPx": 18.113
+      },
+      {
+        "label": "Edoor4Rb",
+        "houseXYZ": [
+          9.1775,
+          0.0,
+          2.988
+        ],
+        "worldXYZ": [
+          68.86133,
+          1.576,
+          -221.90726
+        ],
+        "photoXY": [
+          440.0,
+          577.0
+        ],
+        "modelXY": [
+          445.481,
+          573.43
+        ],
+        "errorPx": 6.541,
+        "fitWeight": 0.42,
+        "alternativeXY": [
+          452.512,
+          561.817
+        ],
+        "alternativeErrorPx": 19.674
+      }
+    ]
+  }
+}

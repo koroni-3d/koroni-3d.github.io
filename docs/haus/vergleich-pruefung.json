@@ -1,0 +1,74 @@
+{
+  "79-0": {
+    "renderedSize": [
+      960,
+      720
+    ],
+    "n": 68,
+    "medianPx": 3.383,
+    "rmsPx": 4.613,
+    "p95Px": 7.393,
+    "maxPx": 15.044,
+    "projectionDifferencePx": 0.001
+  },
+  "79-3": {
+    "renderedSize": [
+      960,
+      720
+    ],
+    "n": 68,
+    "medianPx": 3.535,
+    "rmsPx": 4.479,
+    "p95Px": 7.327,
+    "maxPx": 13.917,
+    "projectionDifferencePx": 0.001
+  },
+  "80-0": {
+    "renderedSize": [
+      960,
+      720
+    ],
+    "n": 61,
+    "medianPx": 6.888,
+    "rmsPx": 8.678,
+    "p95Px": 14.288,
+    "maxPx": 25.094,
+    "projectionDifferencePx": 0.057
+  },
+  "80-3": {
+    "renderedSize": [
+      960,
+      720
+    ],
+    "n": 61,
+    "medianPx": 5.462,
+    "rmsPx": 6.846,
+    "p95Px": 12.844,
+    "maxPx": 18.741,
+    "projectionDifferencePx": 0.076
+  },
+  "81-0": {
+    "renderedSize": [
+      960,
+      696
+    ],
+    "n": 68,
+    "medianPx": 8.71,
+    "rmsPx": 13.102,
+    "p95Px": 23.745,
+    "maxPx": 41.721,
+    "projectionDifferencePx": 0.216
+  },
+  "81-3": {
+    "renderedSize": [
+      960,
+      696
+    ],
+    "n": 68,
+    "medianPx": 4.701,
+    "rmsPx": 8.84,
+    "p95Px": 19.034,
+    "maxPx": 33.107,
+    "projectionDifferencePx": 0.349
+  }
+}

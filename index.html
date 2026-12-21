@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="el">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="description" content="Τρισδιάστατη περιήγηση στην Κορώνη Μεσσηνίας. Πέντε στάσεις, φωτογραφίες και μαρτυρίες από την αρχαιότητα μέχρι σήμερα.">
+<meta name="theme-color" content="#0b2932">
+<meta name="referrer" content="no-referrer">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%230e343f'/%3E%3Cpath d='M6 22V10l4-1V5h4v3l5-1V4h4v3l3-1v16m-14-1v-5q4-6 8 0v5M5 26h22' fill='none' stroke='%23f8dca6' stroke-width='2'/%3E%3C/svg%3E">
+<title>Κορώνη Μεσσηνίας · Ταξίδι στον χρόνο</title>
+<link rel="stylesheet" href="main.css"><link rel="preload" href="assets/ui/koroni.webp" as="image"><meta name="referrer" content="no-referrer">
+</head><body><noscript>Ενεργοποιήστε τη JavaScript στο πρόγραμμα περιήγησης. Η τρισδιάστατη περιήγηση χρησιμοποιεί WebGL 2 ή WebAssembly.<br>Bitte aktiviere JavaScript in einem aktuellen Browser. Die 3D-Ansicht verwendet WebGL 2 oder WebAssembly.</noscript><div id="mount" style="height:100%">
+ <div id="opening" style="display:grid;min-height:100vh;min-height:100dvh;background:#092d38;color:#faf7ec;place-items:center;text-align:center;padding:1.6rem;box-sizing:border-box;font:500 16px/1.6 Manrope,system-ui,sans-serif">
+  <div style="max-width:31rem">
+   <svg viewBox="0 0 56 48" width="60" height="50" aria-hidden="true" fill="none" stroke="#f8ce90" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M7 33V17l6-1V9h5v5l8-2V6h6v5l7-1V4h6v5l4-1v25M5 31h15v-6a7 7 0 0 1 14 0v6h17M13 21v3m29-7v4M4 37q4 2 8 0t8 0t8 0t8 0t8 0t8 0M12 43q4-2 8 0t8 0t8 0t8 0"/>
+   </svg>
+   <div id="openingName" style="font:600 clamp(2.4rem,5vw,4.2rem)/1.3 Serif,Georgia,serif">Κορώνη</div>
+   <div role="status" id="openingInfo" style="margin:.8rem auto 1.15rem;line-height:1.55">Φόρτωση της περιήγησης…</div>
+   <div id="openingWait"><progress style="width:12.5rem;height:6px;max-width:80%;accent-color:#f8ce90"></progress></div>
+   <div id="openingError" hidden><div style="display:flex;flex-direction:column;align-items:center;gap:14px">
+    <button id="openingRetry" type="button" style="color:#092d38;background:#f8ce90;border:0;border-radius:10px;padding:.9em 1.35em;font:inherit;font-weight:720;cursor:pointer">Επανάληψη</button>
+    <a id="openReader" href="Koroni-Lesebuch.html?lang=el" style="color:#ffdc95">Βιβλίο περιήγησης</a>
+    <a id="openAtlas" href="Koroni-Wege.html?lang=el" style="color:#ffdc95">Χάρτης περιπάτων</a>
+   </div></div>
+  </div>
+ </div>
+ </div>
+ <script>
+ (function(){
+  var id=function(k){return document.getElementById(k)};
+  var de=/(?:[?&])lang=de(?:&|$)/.test(location.search);
+  if(de){
+   document.documentElement.lang='de';
+   id('openingName').textContent='Koroni';
+   id('openingInfo').textContent='Der Rundgang wird geladen …';
+   id('openingRetry').textContent='Erneut versuchen';
+   if(id('openAtlas')){id('openAtlas').textContent='Wegekarte öffnen';id('openAtlas').href='Koroni-Wege.html?lang=de'}
+   if(id('openReader')){id('openReader').textContent='Lesebuch öffnen';id('openReader').href='Koroni-Lesebuch.html?lang=de'}
+  }
+  id('openingRetry').onclick=function(){location.reload()};
+  document.addEventListener('DOMContentLoaded',function(){
+   if(!id('opening'))return;
+   id('openingWait').hidden=true;
+   id('openingError').hidden=false;
+   id('openingInfo').textContent=de?
+   'Der Rundgang konnte nicht vollständig geladen werden. Öffne den Link in einem eigenen Tab und lade die Seite erneut. · START':
+   'Η περιήγηση δεν φορτώθηκε πλήρως. Άνοιξε τον σύνδεσμο σε ξεχωριστή καρτέλα και φόρτωσε ξανά τη σελίδα. · START';
+  },{once:true});
+ })();
+ </script><script>globalThis.KoroniEditions={"book":true,"mini":33280569,"walks":7665520,"panorama":1749943}</script><script src="edition/offline.js"></script><script src="koroni.js"></script></body></html>

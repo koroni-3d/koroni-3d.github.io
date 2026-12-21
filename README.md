@@ -1,0 +1,44 @@
+# Κορώνη Μεσσηνίας · Koroni
+
+[Περιήγηση στα ελληνικά](https://koroni-3d.github.io/?lang=el) · [Rundgang auf Deutsch](https://koroni-3d.github.io/?lang=de)
+
+## Η εικονική πόλη
+
+Περπάτησε από την προκυμαία έως την Παναγία Ελεήστρια. Δοκίμασε το πλήκτρο M για τον χάρτη ή επίλεξε μια από τις πέντε στάσεις. Με W, A, S, D κινείσαι. Σύρε με το ποντίκι ή ενεργοποίησε την ελεύθερη θέαση με Q. Το Esc απελευθερώνει τον δείκτη.
+
+- [Άμεση εκκίνηση με ελαφρύτερα γραφικά](https://koroni-3d.github.io/?lang=el&safe=1)
+- [Βόλτα χωρίς WebGL](https://koroni-3d.github.io/?lang=el&cpu=1)
+- [Πανοράματα από το Blender](https://koroni-3d.github.io/?lang=el&pano=start)
+- [Χάρτης περιπάτων](https://koroni-3d.github.io/Koroni-Wege.html?lang=el)
+- [Από το λιμάνι στο παγωτατζίδικο](https://koroni-3d.github.io/?lang=el&safe=1&era=now&place=gelatoin&walk=1)
+- [Βιβλίο περιήγησης](Koroni-Lesebuch.html?lang=el)
+- [Μικρή έκδοση σε ένα αρχείο](Koroni-Mini.html)
+- [Πηγές και δικαιώματα](docs/PIGES.md)
+
+Οι δεκαπέντε εποχές είναι τεκμηριωμένες μελέτες με υποθετικές συμπληρώσεις. Για αρκετά κτίρια γνωρίζουμε μόνο το περίγραμμα. Οι αποστάσεις αφορούν το μοντέλο. Ο χάρτης και οι ιστορικές διαδρομές δεν προορίζονται για πλοήγηση στην πραγματική πόλη. Οι προσωπικές σου φωτογραφίες παραμένουν στη συσκευή σου.
+
+## Die virtuelle Stadt
+
+- [360°-Rundblicke aus Blender](https://koroni-3d.github.io/?lang=de&pano=start)
+- [Wegekarte](https://koroni-3d.github.io/Koroni-Wege.html?lang=de)
+- [Vom Hafen zur Eisdiele](https://koroni-3d.github.io/?lang=de&safe=1&era=now&place=gelatoin&walk=1)
+
+Wähle einen von fünf Einstiegen oder gehe vom Hafen bis zur Wallfahrtskirche Panagia Eleistria. Mit W, A, S, D bewegst du dich. Ziehe das Bild zum Umsehen. Q schaltet die freie Maussteuerung ein. Esc gibt den Mauszeiger frei. M öffnet die Karte.
+
+- [Direkt zum Hafen mit geringeren Grafikanforderungen](https://koroni-3d.github.io/?lang=de&safe=1)
+- [Rundgang ohne WebGL](https://koroni-3d.github.io/?lang=de&cpu=1)
+- [Lesebuch](Koroni-Lesebuch.html?lang=de)
+- [Kleine Ausgabe in einer Datei](Koroni-Mini.html)
+- [Quellen und Rechte](docs/QUELLEN.md)
+
+Die fünfzehn Zeitschnitte enthalten dokumentierte Befunde und gekennzeichnete Annahmen. Für viele Gebäude kennen wir nur den Umriss. Weglängen sind Modellwerte. Der historische Stadtplan und die Modellwege eignen sich ausschließlich für den virtuellen Besuch. Eigene Fotos bleiben auf deinem Gerät.
+
+## Απόδοση πηγών · Namensnennung
+
+© [OpenStreetMap contributors](https://www.openstreetmap.org/copyright) · [ODbL](https://opendatacommons.org/licenses/odbl/) · [Δεδομένα · Daten](docs/Koroni-ODbL.json)
+
+[Φωτογραφίες · Bildnachweise](docs/credits.csv) · [Πηγές](docs/PIGES.md) · [Quellen](docs/QUELLEN.md)
+
+Τα αρχεία τρίτων διατηρούν τις άδειες και τους όρους χρήσης τους. Τα έξι έργα του Machiel Kiel εμφανίζονται μόνο εντός της έκδοσης με ονομαστική αναφορά στην πηγή. Φωτογραφίες και δικαιώματα © Machiel Kiel, Netherlands Institute in Turkey.
+
+Für Bilder, Karten, Schriften und Bibliotheken gelten ihre jeweiligen Lizenzen und Quellenangaben. Sechs Fotos von Machiel Kiel sind ausschließlich als Teil der Publikation eingebettet. Fotos und Rechte © Machiel Kiel, Netherlands Institute in Turkey. GitHub Pages stellt die Dateien statisch bereit.
