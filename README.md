@@ -6,6 +6,10 @@
 
 Περπάτησε από την προκυμαία έως την Παναγία Ελεήστρια. Δοκίμασε το πλήκτρο M για τον χάρτη ή επίλεξε μια από τις πέντε στάσεις. Με W, A, S, D κινείσαι. Σύρε με το ποντίκι ή ενεργοποίησε την ελεύθερη θέαση με Q. Το Esc απελευθερώνει τον δείκτη.
 
+- [Ξεκίνα με HDR και έμμεσο φωτισμό](https://koroni-3d.github.io/?lang=el&hdr=1)
+- [Με τα πόδια στον Καγγελάριο](https://koroni-3d.github.io/?lang=el&hdr=1&place=kaggein&walk=1)
+- [Οι δύο χώροι των ζαχαροπλαστείων](docs/Konditoreien.md)
+- [Πώς λειτουργεί το φως και το πλήκτρο Ν](docs/LICHT.md)
 - [Άμεση εκκίνηση με ελαφρύτερα γραφικά](https://koroni-3d.github.io/?lang=el&safe=1)
 - [Βόλτα χωρίς WebGL](https://koroni-3d.github.io/?lang=el&cpu=1)
 - [Πανοράματα από το Blender](https://koroni-3d.github.io/?lang=el&pano=start)
@@ -19,6 +23,10 @@
 
 ## Die virtuelle Stadt
 
+- [Mit HDR und indirektem Licht starten](https://koroni-3d.github.io/?lang=de&hdr=1)
+- [Zu Fuß zum Kaggelarios](https://koroni-3d.github.io/?lang=de&hdr=1&place=kaggein&walk=1)
+- [Die beiden Konditoreien](docs/Konditoreien.md)
+- [Die Beleuchtung mit N vergleichen](docs/LICHT.md)
 - [360°-Rundblicke aus Blender](https://koroni-3d.github.io/?lang=de&pano=start)
 - [Wegekarte](https://koroni-3d.github.io/Koroni-Wege.html?lang=de)
 - [Vom Hafen zur Eisdiele](https://koroni-3d.github.io/?lang=de&safe=1&era=now&place=gelatoin&walk=1)

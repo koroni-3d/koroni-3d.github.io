@@ -2,6 +2,10 @@
 
 **Ξεκίνα από το λιμάνι.** Άνοιξε το `Koroni.html` σε σύγχρονο πρόγραμμα περιήγησης και επίλεξε «Ξεκίνα τη βόλτα». Αν έχεις λάβει ZIP, αποσυμπίεσέ το πρώτα. Άνοιξε το αρχείο από τον φάκελο του υπολογιστή και όχι μέσα στην προεπισκόπηση αλληλογραφίας. Άλλαξε γλώσσα από την αρχική σελίδα ή με το πλήκτρο H.
 
+## Άμεση εκκίνηση σε πρώτο πρόσωπο
+
+Πάτησε **HDR** ή άνοιξε την [περιήγηση με έμμεσο φωτισμό](https://koroni-3d.github.io/?lang=el&hdr=1). Με το Q κοιτάζεις ελεύθερα με το ποντίκι. Το Esc απελευθερώνει τον δείκτη. Με το N συγκρίνεις το έμμεσο φως στα ίδια υλικά. Με το H ελέγχεις αν είναι ενεργά τα HDR και GI. Αν αργεί, η [ελαφρά λειτουργία](https://koroni-3d.github.io/?lang=el&safe=1) κρατά τη δυνατότητα ελεύθερης κίνησης. [Περισσότερα για το φως](LICHT.md).
+
 ## Μια βόλτα ως την εκκλησία
 
 1. Από τα καΐκια κοίτα προς τα τραπεζάκια. Σύρε με το ποντίκι ή με το δάχτυλο. Κινήσου με W, A, S, D ή τα χειριστήρια αφής.
@@ -73,6 +77,10 @@
 # Koroni in Messenien · Bedienung
 
 **Am Hafen beginnen.** Öffne `Koroni.html` direkt im Browser und wähle „Rundgang starten“. In der griechischen Fassung heißt der Knopf „Ξεκίνα τη βόλτα“. Ein ZIP zuerst entpacken. Viele Datei- und E-Mail-Vorschauen führen das Programm nicht aus. Auf der Startseite und im Menü H kannst du zwischen Ελληνικά und Deutsch wechseln.
+
+## Direkt in die Ego-Perspektive
+
+Wähle **HDR** oder öffne den [Rundgang mit indirektem Licht](https://koroni-3d.github.io/?lang=de&hdr=1). Drücke Q, um dich mit der Maus frei umzusehen. Esc gibt den Mauszeiger zurück. Mit N kannst du die Wirkung des indirekten Lichts auf dieselben Materialien vergleichen. Unter H siehst du, ob HDR und GI aktiv sind. Auf langsameren Geräten kannst du auch im [leichten Modus](https://koroni-3d.github.io/?lang=de&safe=1) frei laufen. [Mehr zur Beleuchtung](LICHT.md).
 
 ## Vom Fischerhafen in die Kirche
 

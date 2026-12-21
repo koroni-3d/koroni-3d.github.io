@@ -1176,6 +1176,33 @@ html:lang(el) .overline{letter-spacing:.118em}
 .clean #aimPoint,.shooting #aimPoint{display:none}
 
 
+#cover .homehdr{color:#fff3d4}
+#cover .homehdr svg{color:#ffd992}
+#cover .actions{flex-wrap:wrap}
+@media(max-width:670px){
+ #cover .actions{gap:9px}
+ #cover .actions .lead{padding-inline:13px;font-size:14px}
+}
+@media(max-width:530px) and (min-height:501px){
+ #cover .actions{display:grid;grid-template-columns:max-content max-content;gap:9px 10px;width:fit-content}
+ #cover .actions>.home360:last-child:nth-child(4){min-width:76px}
+ #cover .actions>.lead[data-go=map]:last-child{grid-column:span 2}
+}
+@media(max-height:500px) and (max-width:670px){
+ #cover .actions{gap:6px}
+ #cover .actions .lead{padding-inline:12px;font-size:13px}
+}
+
+
+.deviceInfo{font-size:14px;margin:12px 0 20px;line-height:1.55;border:1px solid #d6dacd;border-radius:14px}
+.deviceInfo summary{padding:14px 18px;font-weight:700;color:#1c5052;cursor:pointer}
+.deviceInfo dl,.deviceInfo p{margin:0 18px 14px}
+.deviceInfo dl>div{display:flex;flex-wrap:wrap;justify-content:space-between;column-gap:12px;padding:5px 0;border-top:1px solid #dae1d7}
+.deviceInfo dt{color:#445453}
+.deviceInfo dd{font-weight:680;overflow-wrap:anywhere;margin:0}
+.deviceInfo p{font-size:13px;color:#425354}
+
+
 /* A perspective-linked photograph and a large drag target, independent
    from the walking controls. The original film area is always perceivable. */
 .photoplate .liveTop{
@@ -1584,6 +1611,25 @@ html:lang(el) .overline{letter-spacing:.118em}
 
 
 .srPlan small .icon{transform:rotate(-90deg);vertical-align:middle}
+
+
+.srLimits {margin:9px 0;display:flex;align-items:center;gap:8px;font-size:13px;font-weight:640;color:var(--terra)}
+.srCredit .srSource{color:inherit;text-underline-offset:.18em}
+.srCredit .srSource:hover{color:var(--terra)}
+.srPic.srOffsite{display:grid;place-items:center;align-content:center;color:#fff4db;text-decoration:none;background:#173f40;text-align:center;line-height:1.35}
+.srOffsite div{display:grid;justify-items:center;gap:10px;padding:12px}
+.srOffsite strong{font-weight:655;font-size:clamp(14px,1.3vw,18px)}
+.srOffsite small{opacity:.79;font-size:12px}
+.srOffsite:hover{background:#2c5358}
+@media(min-width:907px){
+ .srGrid nav{max-height:clamp(326px,66vh,780px);overflow:auto;scrollbar-width:thin;position:sticky;top:10px;overscroll-behavior:contain}
+}
+@media(max-width:620px){
+ .srOffsite small{display:none}
+ .srOffsite div{gap:4px;padding:7px}
+ .srOffsite strong{font-size:clamp(11px,3.37vw,14px)}
+ .srLimits{font-size:12px}
+}
 
 </style></head><body><noscript>Ενεργοποιήστε τη JavaScript στο πρόγραμμα περιήγησης. Η τρισδιάστατη περιήγηση χρησιμοποιεί WebGL 2 ή WebAssembly.<br>Bitte aktiviere JavaScript in einem aktuellen Browser. Die 3D-Ansicht verwendet WebGL 2 oder WebAssembly.</noscript><div id="mount" style="height:100%">
  <div id="opening" style="display:grid;min-height:100vh;min-height:100dvh;background:#092d38;color:#faf7ec;place-items:center;text-align:center;padding:1.6rem;box-sizing:border-box;font:500 16px/1.6 Manrope,system-ui,sans-serif">
