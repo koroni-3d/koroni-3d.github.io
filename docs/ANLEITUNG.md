@@ -6,6 +6,12 @@
 
 Πάτησε **HDR** ή άνοιξε την [περιήγηση με έμμεσο φωτισμό](https://koroni-3d.github.io/?lang=el&hdr=1). Με το Q κοιτάζεις ελεύθερα με το ποντίκι. Το Esc απελευθερώνει τον δείκτη. Με το N συγκρίνεις το έμμεσο φως στα ίδια υλικά. Με το H ελέγχεις αν είναι ενεργά τα HDR και GI. Αν αργεί, η [ελαφρά λειτουργία](https://koroni-3d.github.io/?lang=el&safe=1) κρατά τη δυνατότητα ελεύθερης κίνησης. [Περισσότερα για το φως](LICHT.md).
 
+## Στην πλατεία Μώλου
+
+[Στη στοά του αρχοντικού](https://koroni-3d.github.io/?lang=el&place=villaplaque&safe=1) · [Συννεφιά στην προκυμαία](https://koroni-3d.github.io/?lang=el&place=villapress&light=cloud&hdr=1) · [Το βράδυ του 2017](https://koroni-3d.github.io/?lang=el&align=koCo_80&safe=1)
+
+Από την επιγραφή στρίψε αριστερά και πέρασε την ανοιχτή πόρτα. Ανέβα τη σκάλα μέσα στο αρχοντικό και πλησίασε τον εξώστη. Τα φύλλα ανοίγουν αυτόματα για να περάσεις. Με το **L** αλλάζεις το φως και με το **H** διαλέγεις «Συννεφιά». Η επιλογή επηρεάζει τον ουρανό, τις αντανακλάσεις και το έμμεσο φως όπου υποστηρίζεται. Δεν αποτελεί δελτίο καιρού για την ημέρα της φωτογραφίας.
+
 ## Μια βόλτα ως την εκκλησία
 
 1. Από τα καΐκια κοίτα προς τα τραπεζάκια. Σύρε με το ποντίκι ή με το δάχτυλο. Κινήσου με W, A, S, D ή τα χειριστήρια αφής.
@@ -47,7 +53,7 @@
 
 ## Από το λιμάνι στο κάστρο
 
-Πάτησε **Z** για τις **22 στάσεις** ή ξεκίνησε με `?lang=el&film=walk&safe=1`. Στη σημερινή πόλη ξεκινάς από τους ψαράδες και περνάς από το Κιάρι, το Ποίκιλμα, τα ασβεστωμένα σκαλιά και τη λαϊκή πριν ανηφορίσεις στο κάστρο. Με **Space** σταματάς ή συνεχίζεις. Με το **W** ή το χειριστήριο αφής αναλαμβάνεις εσύ το περπάτημα. Από τη λίστα των στάσεων μπορείς να ανοίξεις το αντίστοιχο σημείο των δύο βίντεο ή να συγκρίνεις το μοντέλο με παλιότερη φωτογραφία. [Πηγές και αβεβαιότητες](Perikli-Ralli.md).
+Πάτησε **Z** για τις **25 στάσεις** ή ξεκίνησε με `?lang=el&film=walk&safe=1`. Στη σημερινή πόλη ξεκινάς από τους ψαράδες και περνάς από το Κιάρι, το Ποίκιλμα, τα ασβεστωμένα σκαλιά και τη λαϊκή πριν ανηφορίσεις στο κάστρο. Με **Space** σταματάς ή συνεχίζεις. Με το **W** ή το χειριστήριο αφής αναλαμβάνεις εσύ το περπάτημα. Από τη λίστα των στάσεων μπορείς να ανοίξεις το αντίστοιχο σημείο των δύο βίντεο ή να συγκρίνεις το μοντέλο με παλιότερη φωτογραφία. [Πηγές και αβεβαιότητες](Perikli-Ralli.md).
 
 ### Ταινία και 3D
 
@@ -97,6 +103,12 @@
 
 Wähle **HDR** oder öffne den [Rundgang mit indirektem Licht](https://koroni-3d.github.io/?lang=de&hdr=1). Drücke Q, um dich mit der Maus frei umzusehen. Esc gibt den Mauszeiger zurück. Mit N kannst du die Wirkung des indirekten Lichts auf dieselben Materialien vergleichen. Unter H siehst du, ob HDR und GI aktiv sind. Auf langsameren Geräten kannst du auch im [leichten Modus](https://koroni-3d.github.io/?lang=de&safe=1) frei laufen. [Mehr zur Beleuchtung](LICHT.md).
 
+## Am Molos-Platz
+
+[In der Arkade](https://koroni-3d.github.io/?lang=de&place=villaplaque&safe=1) · [Bei bedecktem Himmel](https://koroni-3d.github.io/?lang=de&place=villapress&light=cloud&hdr=1) · [Abend im August 2017](https://koroni-3d.github.io/?lang=de&align=koCo_80&safe=1)
+
+Gehe von der Tafel nach links durch die offene Tür und im Haus die Treppe hinauf. Wenn du dich dem Balkon näherst, öffnen sich die Fensterläden automatisch. **L** wechselt die Beleuchtung. Unter **H** kannst du „Bedeckter Himmel“ direkt auswählen. Die Auswahl verändert Himmel, Spiegelungen und, bei aktivierter Lichtberechnung, die indirekte Beleuchtung. Das Wetter am Aufnahmetag ist unbekannt.
+
 ## Vom Fischerhafen in die Kirche
 
 1. Schau von den Booten zu den Tischen am Kai. Ziehe mit der Maus oder einem Finger über das Bild. Mit W, A, S und D oder der eingeblendeten Touchsteuerung kannst du dich bewegen.
@@ -138,7 +150,7 @@ Wähle mit U lokale JPEG-, PNG- oder WebP-Dateien und richte sie im Bild aus. Si
 
 ## Vom Hafen zur Burg
 
-Drücke **Z** für die **22 Stationen** oder beginne mit `?lang=de&film=walk&safe=1`. Der Weg beginnt bei den Fischern und führt über Kiari, Poikilma, die Kalktreppe und den Markt hinauf zur Burg. Die Leertaste hält die Führung an oder setzt sie fort. Mit **W** oder dem Touch-Stick übernimmst du selbst. Die Liste der Stationen enthält die Zeitmarken beider Videos und Vergleiche mit früheren Fotos. [Quellen und offene Fragen](Perikli-Ralli.md).
+Drücke **Z** für die **25 Stationen** oder beginne mit `?lang=de&film=walk&safe=1`. Der Weg beginnt bei den Fischern und führt über Kiari, Poikilma, die Kalktreppe und den Markt hinauf zur Burg. Die Leertaste hält die Führung an oder setzt sie fort. Mit **W** oder dem Touch-Stick übernimmst du selbst. Die Liste der Stationen enthält die Zeitmarken beider Videos und Vergleiche mit früheren Fotos. [Quellen und offene Fragen](Perikli-Ralli.md).
 
 ### Film und 3D
 

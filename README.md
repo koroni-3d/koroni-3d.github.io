@@ -6,9 +6,10 @@
 
 Περπάτησε από την προκυμαία έως την Παναγία Ελεήστρια. Δοκίμασε το πλήκτρο M για τον χάρτη ή επίλεξε μια από τις πέντε στάσεις. Με W, A, S, D κινείσαι. Σύρε με το ποντίκι ή ενεργοποίησε την ελεύθερη θέαση με Q. Το Esc απελευθερώνει τον δείκτη.
 
-- [Από το λιμάνι στο κάστρο σε 22 στάσεις](https://koroni-3d.github.io/?lang=el&film=walk&safe=1)
+- [Από το λιμάνι στο κάστρο σε 25 στάσεις](https://koroni-3d.github.io/?lang=el&film=walk&safe=1)
 - [Βίντεο και τρισδιάστατη όψη στην Περικλή Ράλλη](https://koroni-3d.github.io/?lang=el&film=kiari&compare=1)
 - [Η Ζάγκα από το κάστρο](https://koroni-3d.github.io/?lang=el&film=walk&from=zaga&safe=1) · [Πηγές και διαδρομή στην παραλία](docs/Zaga.md) · [Περπάτησε στην άμμο](https://koroni-3d.github.io/?lang=el&place=zagasand&walk=1&safe=1)
+- [Το καφενείο και οι ιστορίες της αγοράς](https://koroni-3d.github.io/?lang=el&film=prasinoin&compare=1&safe=1) · [Οι δύο πλευρές του δρόμου](docs/Perikli-Ralli.md#οι-δύο-πλευρές-του-δρόμου)
 - [Στην Περικλή Ράλλη με HDR](https://koroni-3d.github.io/?lang=el&film=walk&from=kiari&hdr=1) · [Φωτογραφία και ιστορικές αναφορές](docs/Perikli-Ralli.md)
 - [Ξεκίνα με HDR και έμμεσο φωτισμό](https://koroni-3d.github.io/?lang=el&hdr=1)
 - [Με τα πόδια στον Καγγελάριο](https://koroni-3d.github.io/?lang=el&hdr=1&place=kaggein&walk=1)
@@ -30,9 +31,10 @@
 
 ## Die virtuelle Stadt
 
-- [In 22 Stationen vom Hafen zur Burg](https://koroni-3d.github.io/?lang=de&film=walk&safe=1)
+- [In 25 Stationen vom Hafen zur Burg](https://koroni-3d.github.io/?lang=de&film=walk&safe=1)
 - [Film und Modell an der Periklí Rálli vergleichen](https://koroni-3d.github.io/?lang=de&film=kiari&compare=1)
 - [Blick über Zaga](https://koroni-3d.github.io/?lang=de&film=walk&from=zaga&safe=1) · [Quellen und Weg am Strand](docs/Zaga.md) · [Am Strand losgehen](https://koroni-3d.github.io/?lang=de&place=zagasand&walk=1&safe=1)
+- [Kaffeehaus und Marktgeschichten](https://koroni-3d.github.io/?lang=de&film=prasinoin&compare=1&safe=1) · [Beide Straßenseiten](docs/Perikli-Ralli.md#beide-straßenseiten)
 - [Die Perikli Ralli mit HDR](https://koroni-3d.github.io/?lang=de&film=walk&from=kiari&hdr=1) · [Fotobelege und Quellen](docs/Perikli-Ralli.md)
 - [Mit HDR und indirektem Licht starten](https://koroni-3d.github.io/?lang=de&hdr=1)
 - [Zu Fuß zum Kaggelarios](https://koroni-3d.github.io/?lang=de&hdr=1&place=kaggein&walk=1)
