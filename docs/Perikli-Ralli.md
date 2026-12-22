@@ -4,7 +4,7 @@
 
 ## Στην Περικλή Ράλλη
 
-Με το **Ζ** εμφανίζονται είκοσι στάσεις. Μπορείς να ξεκινήσεις από [το Κιάρι](https://koroni-3d.github.io/?lang=el&film=walk&from=kiari&hdr=1) ή να έρθεις με τα πόδια από το λιμάνι. Στο Κιάρι υπάρχουν δύο είσοδοι. Δοκίμασε να μπεις από τη μία, να πλησιάσεις τον πάγκο και να βγεις από την άλλη. Με το πλήκτρο διαστήματος κάνεις παύση και με το **W** συνεχίζεις μόνος σου.
+Με το **Ζ** εμφανίζονται 21 στάσεις. Μπορείς να ξεκινήσεις από [το Κιάρι](https://koroni-3d.github.io/?lang=el&film=walk&from=kiari&hdr=1) ή να έρθεις με τα πόδια από το λιμάνι. Στο Κιάρι υπάρχουν δύο είσοδοι. Δοκίμασε να μπεις από τη μία, να πλησιάσεις τον πάγκο και να βγεις από την άλλη. Με το πλήκτρο διαστήματος κάνεις παύση και με το **W** συνεχίζεις μόνος σου.
 
 Στη [φωτογραφία του C messier](https://commons.wikimedia.org/wiki/File:Κορώνη_1323.jpg) της 5ης Αυγούστου 2017, ο φακός κοιτάζει κατά μήκος της αγοράς. Δεξιά φαίνονται το Κιάρι, τα κεντήματα, οι τσάντες, η κούκλα με το λευκό καπέλο και τα σιδερένια φουρούσια. Αριστερά ξεχωρίζουν τα πέτρινα υπέρθυρα, τα γαλάζια κουφώματα με την αγγελία RE/MAX και η πινακίδα «ΚΟΥΡΕΙΟΝ». Το έτος δίπλα στο παράθυρο προστέθηκε στο μοντέλο για να χρονολογεί την ένδειξη. Η σημερινή χρήση κάθε χώρου μπορεί να έχει αλλάξει.
 
@@ -14,7 +14,7 @@
 
 ## Die Straße hinter dem Kai
 
-**Z** öffnet die 20 Stationen. Beginne [direkt vor Kiari](https://koroni-3d.github.io/?lang=de&film=walk&from=kiari&hdr=1) oder gehe vom Hafen hinauf. Du kannst durch eine Tür hineingehen, vor dem Tresen die Seite wechseln und durch die andere Tür wieder hinausgehen. Die Leertaste hält den Rundgang an. Mit **W** gehst du selbst weiter.
+**Z** öffnet die 21 Stationen. Beginne [direkt vor Kiari](https://koroni-3d.github.io/?lang=de&film=walk&from=kiari&hdr=1) oder gehe vom Hafen hinauf. Du kannst durch eine Tür hineingehen, vor dem Tresen die Seite wechseln und durch die andere Tür wieder hinausgehen. Die Leertaste hält den Rundgang an. Mit **W** gehst du selbst weiter.
 
 Auf dem [Foto von C messier](https://commons.wikimedia.org/wiki/File:Κορώνη_1323.jpg) vom 5. August 2017 blickt man die Geschäftsstraße entlang. Rechts erkennt man Kiari, Handarbeiten, Taschen und die Schaufensterpuppe mit weißem Hut. Die gebogenen Eisen unter dem Balkon helfen, das Gebäude zuzuordnen. Links stehen Stürze aus Holz im Mauerwerk. Auf den blauen Rahmen mit einem Hinweis auf RE/MAX folgt das Schild «ΚΟΥΡΕΙΟΝ». Die Jahresangabe im Fenster ist eine Anmerkung im Modell. Die heutige Nutzung kann sich geändert haben.
 
@@ -44,4 +44,26 @@ Die Anpassung der Kamera nutzt 13 Bildpunkte derselben Aufnahme. An diesen Punkt
 Τα αρχεία `ralli_stone.webp`, `ralli_stone_n.webp`, `ralli_walls.webp` και `ralli_walls_n.webp` αποτελούν διασκευές της φωτογραφίας και διατίθενται με την ίδια άδεια. Έγινε επιλογή τμημάτων, διόρθωση προοπτικής, προσαρμογή χρώματος και εκτίμηση του αναγλύφου από τη φωτεινότητα.
 
 Die vier genannten Farb- und Normalenkarten stehen als Bearbeitungen unter derselben Lizenz. Die Bildteile wurden beschnitten, perspektivisch entzerrt und farblich angepasst. Das Materialrelief ist aus Helligkeitsunterschieden geschätzt. Die Skripte `ralli.py`, `basalt.py` und `ashlar.py` im Verzeichnis `tools/streets` dokumentieren die Berechnung. Die Pläne nutzen auch [OpenStreetMap](https://www.openstreetmap.org/copyright) und die in [QUELLEN.md](QUELLEN.md) genannten Gebäudeflächen.
+
+
+## Τα δίχτυα και τα σκαλιά
+
+[Δίπλα στους ψαράδες](https://koroni-3d.github.io/?lang=el&film=walk&from=diktya&safe=1) · [Στο στενό με την ομπρέλα](https://koroni-3d.github.io/?lang=el&film=walk&from=asvesti&hdr=1) · [Η παλαιότερη όψη](https://koroni-3d.github.io/?lang=el&align=koCo_49&safe=1)
+
+Στα [03:00 της δεύτερης περιήγησης](https://www.youtube.com/watch?v=xHga_b2kDpM&t=180s) η αφήγηση αναφέρεται στους ψαράδες που μπαλώνουν τα δίχτυα τους. Σε [φωτογραφία του λιμανιού](https://commons.wikimedia.org/wiki/File:Koroni.jpg) του Roman Klementschitz διακρίνονται τα κίτρινα δίχτυα δίπλα στις βάρκες. Οι ψαράδες είναι φανταστικά πρόσωπα. Η κίνηση της βελόνας, η στάση και ο τόπος εργασίας τους αποτελούν δική μας αναπαράσταση.
+
+Η [βόλτα στην επάνω πόλη](https://www.youtube.com/watch?v=F3w7vzv57Ho&t=505s) είναι η αφορμή για μια παράκαμψη. Τα δύο φωτογραφικά τεκμήρια δείχνουν το ίδιο στενό. Προσέξτε τα αγκωνάρια στο χρώμα της ώχρας, το σκούρο στέγαστρο και την απέναντι αυλόπορτα. Το ακριβές σημείο λήψης της ταινίας παραμένει άγνωστο. Το μοντέλο ακολουθεί την αρχή της [σκάλας στον χάρτη](https://www.openstreetmap.org/way/286322457). Η γωνία λήψης εκτιμήθηκε από 19 κοινά σημεία. Δεν γνωρίζουμε τις πραγματικές διαστάσεις των σπιτιών.
+
+- [Kris Sliver · Koroni – panoramio (9)](https://commons.wikimedia.org/wiki/File:Koroni_-_panoramio_%289%29.jpg) · [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/). Αναρτήθηκε στις 18 Αυγούστου 2014. Για τη σκηνή του 2017 χρησιμοποιήθηκε ως υπόδειγμα για τη μάντρα και το παντζούρι.
+- [631963PLA · Ασβεστωμένες σκάλες στην Κορώνη](https://commons.wikimedia.org/wiki/File:Ασβεστωμένες_σκάλες_στην_Κορώνη.jpg) · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Λήψη στις 14 Αυγούστου 2021. Δείγματα του σοβά και του εδάφους μεταφέρθηκαν στις τρισδιάστατες επιφάνειες με επαναλήψεις και αλλαγές χρώματος. Οι παράγωγες υφές διατίθενται με την ίδια άδεια.
+
+## Netze und Kalkstufen
+
+[Zu den Fischern](https://koroni-3d.github.io/?lang=de&film=walk&from=diktya&safe=1) · [Zur Treppe mit dem Sonnenschirm](https://koroni-3d.github.io/?lang=de&film=walk&from=asvesti&hdr=1) · [Zur Fotostudie](https://koroni-3d.github.io/?lang=de&align=koCo_82&safe=1)
+
+Bei [03:00 im zweiten Video](https://www.youtube.com/watch?v=xHga_b2kDpM&t=180s) geht es um Fischer, die Netze flicken. Auf dem [Hafenbild von Roman Klementschitz](https://commons.wikimedia.org/wiki/File:Koroni.jpg) liegen gelbe Netze bei den Booten. Figuren, genauer Arbeitsplatz und Bewegung der Netznadel sind eine eigene Darstellung.
+
+Der Abstecher in die Oberstadt greift [08:25 im ersten Video](https://www.youtube.com/watch?v=F3w7vzv57Ho&t=505s) auf. Welche Treppe gefilmt wurde, ist offen. Die oben verlinkten Fotos zeigen dieselbe Gasse. Zu erkennen ist sie am dunklen Vordach, der Hoftür und der Hausecke mit ockerfarbenen Steinen. Die Ortsangabe des älteren Fotos liegt beim ersten Abschnitt von [Weg 286322457](https://www.openstreetmap.org/way/286322457). Aus 19 gemeinsamen Punkten schätzen wir zwei Blickwinkel. Hausbreiten und Höhen sind Entwürfe. Der Python-Code in `tools/streets/scala.py` beschreibt die Annahmen.
+
+Für die Stadt von 2017 dient das bis August 2014 hochgeladene Bild von Kris Sliver als Vergleich. Der genaue Aufnahmetag ist unbekannt. Das jüngere Bild von 631963PLA datiert laut Kamera auf den 14. August 2021 um 14:12 Uhr. Für den Schattenwurf nehmen wir griechische Sommerzeit an. Ausschnitte von Putz und Boden haben wir auf die Wände und Stufen übertragen, wiederholt und farblich angepasst. Die abgeleiteten Texturen stehen ebenfalls unter [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
 

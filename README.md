@@ -6,7 +6,7 @@
 
 Περπάτησε από την προκυμαία έως την Παναγία Ελεήστρια. Δοκίμασε το πλήκτρο M για τον χάρτη ή επίλεξε μια από τις πέντε στάσεις. Με W, A, S, D κινείσαι. Σύρε με το ποντίκι ή ενεργοποίησε την ελεύθερη θέαση με Q. Το Esc απελευθερώνει τον δείκτη.
 
-- [Από το λιμάνι στο κάστρο σε 20 στάσεις](https://koroni-3d.github.io/?lang=el&film=walk&safe=1)
+- [Από το λιμάνι στο κάστρο σε 21 στάσεις](https://koroni-3d.github.io/?lang=el&film=walk&safe=1)
 - [Στην Περικλή Ράλλη με HDR](https://koroni-3d.github.io/?lang=el&film=walk&from=kiari&hdr=1) · [Φωτογραφία και ιστορικές αναφορές](docs/Perikli-Ralli.md)
 - [Ξεκίνα με HDR και έμμεσο φωτισμό](https://koroni-3d.github.io/?lang=el&hdr=1)
 - [Με τα πόδια στον Καγγελάριο](https://koroni-3d.github.io/?lang=el&hdr=1&place=kaggein&walk=1)
@@ -28,7 +28,7 @@
 
 ## Die virtuelle Stadt
 
-- [In 20 Stationen vom Hafen zur Burg](https://koroni-3d.github.io/?lang=de&film=walk&safe=1)
+- [In 21 Stationen vom Hafen zur Burg](https://koroni-3d.github.io/?lang=de&film=walk&safe=1)
 - [Die Perikli Ralli mit HDR](https://koroni-3d.github.io/?lang=de&film=walk&from=kiari&hdr=1) · [Fotobelege und Quellen](docs/Perikli-Ralli.md)
 - [Mit HDR und indirektem Licht starten](https://koroni-3d.github.io/?lang=de&hdr=1)
 - [Zu Fuß zum Kaggelarios](https://koroni-3d.github.io/?lang=de&hdr=1&place=kaggein&walk=1)
