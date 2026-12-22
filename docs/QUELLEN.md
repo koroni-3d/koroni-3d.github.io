@@ -14,6 +14,10 @@ produced using Copernicus WorldDEM-30 © DLR e.V. 2010-2014 and © Airbus Defenc
 
 The organisations in charge of the Copernicus programme by law or by delegation do not incur any liability for any use of the Copernicus WorldDEM-30
 
+© ESA WorldCover project 2021 / Contains modified Copernicus Sentinel data (2021) processed by ESA WorldCover consortium
+
+[S2 RGBNIR 2021](https://esa-worldcover.org/en/data-access) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) · Jahresmedian der Sentinel-2-Reflexion mit dem Geländemodell kombiniert. Umprojiziert und für Vegetationsschätzung, Farbgebung, Schattierung und atmosphärische Dämpfung verarbeitet. Einzelne Baumstandorte sind modelliert.
+
 Copernicus DEM GLO-30 · https://registry.opendata.aws/copernicus-dem/
 
 Poly Haven · CC0 · https://polyhaven.com/license
@@ -67,6 +71,8 @@ Ergänzende Gebäudeumrisse aus [Microsoft Global ML Building Footprints](https:
 [Copernicus DEM GLO-30](https://registry.opendata.aws/copernicus-dem/), Oberflächenmodell mit rund 30 m Rasterweite. Für das Gelände und die Silhouette der Ferne wurden vier Kacheln ausgewertet.
 
 produced using Copernicus WorldDEM-30 © DLR e.V. 2010-2014 and © Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA; all rights reserved. The organisations in charge of the Copernicus programme by law or by delegation do not incur any liability for any use of the Copernicus WorldDEM-30.
+
+Für Hangfarben, Baumgruppen und die Fernsicht wird der jährliche Sentinel-2-Median von 2021 mit dem Höhenmodell verbunden. Die genauen Baumstandorte sind angenähert. [WorldCover · S2 RGBNIR](https://esa-worldcover.org/en/data-access) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) · © ESA WorldCover project 2021 / Contains modified Copernicus Sentinel data (2021) processed by ESA WorldCover consortium
 
 Bei Weitergabe dieser Fassung sind diese Hinweise und die Verpflichtungen aus Art. 6 der [Lizenz für WorldDEM-30](https://dataspace.copernicus.eu/sites/default/files/media/files/2025-06/copernicus_contributing_mission_data_access_v2_cop_dem_licenses.pdf) beizubehalten und an weitere Nutzer weiterzugeben. Dieses Projekt ist unabhängig.
 

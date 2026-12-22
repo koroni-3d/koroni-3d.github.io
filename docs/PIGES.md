@@ -14,6 +14,10 @@ produced using Copernicus WorldDEM-30 © DLR e.V. 2010-2014 and © Airbus Defenc
 
 The organisations in charge of the Copernicus programme by law or by delegation do not incur any liability for any use of the Copernicus WorldDEM-30
 
+© ESA WorldCover project 2021 / Contains modified Copernicus Sentinel data (2021) processed by ESA WorldCover consortium
+
+[S2 RGBNIR 2021](https://esa-worldcover.org/en/data-access) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) · Ετήσια διάμεσος ανακλαστικότητας Sentinel-2 σε συνδυασμό με το ανάγλυφο. Επαναπροβολή, εκτίμηση βλάστησης, προσαρμογή χρώματος, φωτοσκίαση και ατμοσφαιρική εξασθένηση. Οι θέσεις των δέντρων είναι ενδεικτικές.
+
 Copernicus DEM GLO-30 · https://registry.opendata.aws/copernicus-dem/
 
 Poly Haven · CC0 · https://polyhaven.com/license
@@ -67,6 +71,8 @@ Poly Haven · CC0 · https://polyhaven.com/license
 [Copernicus DEM GLO-30](https://registry.opendata.aws/copernicus-dem/), μοντέλο επιφάνειας με βήμα καννάβου περίπου 30 μέτρων. Για το ανάγλυφο και τον μακρινό ορίζοντα αξιοποιήθηκαν τέσσερα πλακίδια.
 
 produced using Copernicus WorldDEM-30 © DLR e.V. 2010-2014 and © Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA; all rights reserved. The organisations in charge of the Copernicus programme by law or by delegation do not incur any liability for any use of the Copernicus WorldDEM-30.
+
+Για τα χρώματα των πλαγιών, τις συστάδες δέντρων και τον ορίζοντα συνδυάζεται η ετήσια διάμεσος του Sentinel-2 για το 2021 με το μοντέλο υψομέτρου. Οι ακριβείς θέσεις των δέντρων είναι ενδεικτικές. [WorldCover · S2 RGBNIR](https://esa-worldcover.org/en/data-access) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) · © ESA WorldCover project 2021 / Contains modified Copernicus Sentinel data (2021) processed by ESA WorldCover consortium
 
 Κατά την αναδιανομή της έκδοσης διατήρησε τις παραπάνω αναφορές και τις υποχρεώσεις του άρθρου 6 που περιλαμβάνονται στην [άδεια του WorldDEM-30](https://dataspace.copernicus.eu/sites/default/files/media/files/2025-06/copernicus_contributing_mission_data_access_v2_cop_dem_licenses.pdf) και διαβίβασέ τες στους επόμενους χρήστες. Το έργο αυτό είναι ανεξάρτητο.
 

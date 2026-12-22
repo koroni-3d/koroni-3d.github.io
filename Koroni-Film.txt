@@ -1,0 +1,84 @@
+Κορώνη Μεσσηνίας · Koroni in Messenien
+
+Επτά διαδρομές της εικονικής περιήγησης. Το βίντεο αποδίδει το μοντέλο
+και δεν αποτελεί κινηματογραφική καταγραφή του πραγματικού τόπου.
+Οι έξι πρώτες σκηνές συνδυάζουν παρατηρήσεις διαφορετικών ετών.
+Το ψάρεμα με πυροφάνι τον Ιούνιο του 1797 είναι μια ερμηνεία των
+πηγών. Η κίνηση, ο φωτισμός και ο ήχος έχουν συντεθεί ψηφιακά.
+
+Sieben Kamerafahrten durch das 3D-Modell. Die ersten sechs verbinden
+Beobachtungen aus mehreren Aufnahmejahren. Die letzte Szene ist ein
+Rekonstruktionsversuch zum Fischfang im Juni 1797. Die Geräusche sind
+synthetisch. Gezeigte Personen und ihre Bewegungen sind modelliert.
+
+Κεφάλαια · Kapitel
+00.00 s   Κορώνη Μεσσηνίας  /  Koroni in Messenien
+03.64 s   Στο ψαρολίμανο  /  Am Fischerhafen
+07.84 s   Άγιος Δημήτριος  /  Agios Dimitrios
+13.04 s   Η βόρεια πύλη του κάστρου  /  Das Nordtor der Burg
+18.64 s   Αγία Σοφία  /  Agia Sofia
+23.56 s   Παναγία Ελεήστρια  /  Panagia Eleistria
+27.80 s   Ψάρεμα με πυροφάνι · Ιούνιος 1797  /  Fischen im Lampenschein · Juni 1797
+
+Προσαρμοσμένες εικόνες και υλικά · Bearbeitete Bilder und Materialien
+
+Για την αντίστοιχη απεικόνιση ισχύει η άδεια της εικόνας που
+ενσωματώνει. Για τα αρχεία, τα ιστορικά τεκμήρια και τα δεδομένα
+του έργου συμβουλέψου τα PIGES.md και Koroni-ODbL.json στο docs.
+
+Für einzelne Ansichten mit bearbeiteten Bildern gilt die bei der
+jeweiligen Quelle genannte Lizenz. Im Modellpaket stehen die
+Nachweise in docs/QUELLEN.md und die Daten in docs/Koroni-ODbL.json.
+© OpenStreetMap contributors, https://www.openstreetmap.org/copyright. Derived database provided under the Open Database License (ODbL) v1.0, https://opendatacommons.org/licenses/odbl/1-0/
+
+© Microsoft Corporation, Global ML Building Footprints, https://github.com/microsoft/GlobalMLBuildingFootprints, Greece 122011333, 2026-02-23. Original dataset under CDLA-Permissive-2.0.
+
+produced using Copernicus WorldDEM-30 © DLR e.V. 2010-2014 and © Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA; all rights reserved
+
+The organisations in charge of the Copernicus programme by law or by delegation do not incur any liability for any use of the Copernicus WorldDEM-30
+
+Copernicus DEM GLO-30 · https://registry.opendata.aws/copernicus-dem/
+
+Poly Haven · CC0 · https://polyhaven.com/license
+
+- [Aerial Grass Rock](https://polyhaven.com/a/aerial_grass_rock) · Rob Tuytel
+- [Church Bricks 03](https://polyhaven.com/a/church_bricks_03) · Rob Tuytel
+- [Clay Roof Tiles 02](https://polyhaven.com/a/clay_roof_tiles_02) · Amal Kumar
+- [Cobblestone Floor 03](https://polyhaven.com/a/cobblestone_floor_03) · Rob Tuytel
+- [Dry Ground Rocks](https://polyhaven.com/a/dry_ground_rocks) · Rob Tuytel
+- [Kloofendal 48d Partly Cloudy (Pure Sky)](https://polyhaven.com/a/kloofendal_48d_partly_cloudy_puresky) · Greg Zaal, Jarod Guest
+- [Kloppenheim 06 (Pure Sky)](https://polyhaven.com/a/kloppenheim_06_puresky) · Greg Zaal, Jarod Guest
+- [Marble 01](https://polyhaven.com/a/marble_01) · Rob Tuytel
+- [Marble Rock 02](https://polyhaven.com/a/marble_rock_02) · Amal Kumar
+- [Medieval Red Brick](https://polyhaven.com/a/medieval_red_brick) · Rob Tuytel
+- [Medieval Wall 02](https://polyhaven.com/a/medieval_wall_02) · Rob Tuytel
+- [Old Sandstone 02](https://polyhaven.com/a/old_sandstone_02) · Dimitrios Savva
+- [Qwantani Late Afternoon (Pure Sky)](https://polyhaven.com/a/qwantani_late_afternoon_puresky) · Greg Zaal, Jarod Guest
+- [Rock Face 03](https://polyhaven.com/a/rock_face_03) · Dario Barresi, Rico Cilliers
+- [Rough Block Wall](https://polyhaven.com/a/rough_block_wall) · Rob Tuytel
+- [Sandstone Blocks 04](https://polyhaven.com/a/sandstone_blocks_04) · Rob Tuytel
+- [Sandstone Blocks 05](https://polyhaven.com/a/sandstone_blocks_05) · Rob Tuytel
+- [Stone Floor](https://polyhaven.com/a/stone_floor) · Dimitrios Savva
+- [White Plaster Rough 01](https://polyhaven.com/a/white_plaster_rough_01) · Rob Tuytel
+- [White Sandstone Blocks 02](https://polyhaven.com/a/white_sandstone_blocks_02) · Rob Tuytel
+- [Wood Planks](https://polyhaven.com/a/wood_planks) · Amal Kumar
+
+
+Verwendete Ausschnitte der Ikonostase und des Kirchenschiffs von Panagia Eleistria stammen von [Dnalor_01 · Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Koroni_-_Ikonostase_der_Kirche_Panagia_Eleistria.JPG) · [CC BY-SA 3.0 AT](https://creativecommons.org/licenses/by-sa/3.0/at/) und [Dnalor_01 · Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Koroni_-_Innenraum_der_Kirche_Panagia_Eleistria.JPG) · [CC BY-SA 3.0 AT](https://creativecommons.org/licenses/by-sa/3.0/at/). Die Bearbeitungen und Ansichten mit diesen Bildteilen stehen ebenfalls unter CC BY-SA 3.0 AT. In Agia Sofia sind Ausschnitte von [MARKELLOS · Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Interior_of_Agia_Sophia_church_at_Koroni_castle.jpg) · [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) zu sehen. Weitere Bildverwendungen betreffen den Wandschmuck des Kafenios. Bearbeitete Fassungen bleiben unter der jeweiligen Bildlizenz.
+
+Bei Agios Charalambos folgen Teile der Westseite dem Putz von 2017 oder der 2021 freigelegten Mauer. Die Bilder wurden perspektivisch auf die Flächen projiziert, ausgeschnitten und farblich angepasst. [C messier · Wikimedia Commons](https://commons.wikimedia.org/wiki/File:%CE%86%CE%B3%CE%B9%CE%BF%CF%82_%CE%A7%CE%B1%CF%81%CE%AC%CE%BB%CE%B1%CE%BC%CF%80%CE%BF%CF%82%2C_%CE%9A%CE%BF%CF%81%CF%8E%CE%BD%CE%B7_1373.jpg) · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) · Άγιος Χαράλαμπος, Κορώνη 1373.jpg · 2017 · [PLAKLE · Wikimedia Commons](https://commons.wikimedia.org/wiki/File:%CE%9D%CE%B1%CF%8C%CF%82_%CE%91%CE%B3%CE%AF%CE%BF%CF%85_%CE%A7%CE%B1%CF%81%CE%AC%CE%BB%CE%B1%CE%BC%CF%80%CE%BF%CF%85%CF%82_%281689%29.jpg) · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) · Ναός Αγίου Χαράλαμπους (1689).jpg · 2021
+
+Drei Fotos von C messier zeigen die Ostmauer, die zerstörte Nordstellung und den runden Südturm von Livadia. Für die spätere Burg sind Ausschnitte an Wölbung, Maßstab und Licht angepasst. Hinter Büschen und am unteren Rand ergänzen wir verdeckte Steine mit benachbarten Flächen. Diese bearbeiteten Texturen stehen ebenfalls unter CC BY-SA 4.0. [C messier · Wikimedia Commons](https://commons.wikimedia.org/wiki/File:%CE%9A%CE%AC%CF%83%CF%84%CF%81%CE%BF_%CE%9A%CE%BF%CF%81%CF%8E%CE%BD%CE%B7%CF%82_2052.jpg) · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) · Κάστρο Κορώνης 2052.jpg · 2017 · [C messier · Wikimedia Commons](https://commons.wikimedia.org/wiki/File:%CE%9A%CE%AC%CF%83%CF%84%CF%81%CE%BF_%CE%9A%CE%BF%CF%81%CF%8E%CE%BD%CE%B7%CF%82_2054.jpg) · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) · Κάστρο Κορώνης 2054.jpg · 2017 · [C messier · Wikimedia Commons](https://commons.wikimedia.org/wiki/File:%CE%9A%CE%AC%CF%83%CF%84%CF%81%CE%BF_%CE%9A%CE%BF%CF%81%CF%8E%CE%BD%CE%B7%CF%82_2056.jpg) · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) · Κάστρο Κορώνης 2056.jpg · 2017
+
+Für das obere Tor der Burg wurden Steine, Bögen und Mauerwerk aus zwei Fotos entnommen, auf die Flächen projiziert sowie in Farbe und Helligkeit angepasst. [C messier](https://commons.wikimedia.org/wiki/File:%CE%9A%CE%AC%CF%83%CF%84%CF%81%CE%BF_%CE%9A%CE%BF%CF%81%CF%8E%CE%BD%CE%B7%CF%82_2027.jpg) · [Eleni Vlachou](https://commons.wikimedia.org/wiki/File:%CE%9A%CE%BF%CF%81%CF%8E%CE%BD%CE%B7-%CE%9C%CE%B5%CF%83%CF%83%CE%B7%CE%BD%CE%AF%CE%B1%CF%82.jpg) · Wikimedia Commons · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)
+
+Für den Rundgang wurde das Kafenio als kleine Ausstellung eingerichtet. Auf dem Tresen liegen zwei Postkarten des Fotoarchivs ΕΛΙΑ–ΜΙΕΤ. Das Wasserzeichen und die Bildränder bleiben erhalten. Die Angaben zum Versand stammen aus dem Katalog. Tippe auf die Seiten oder eingerahmten Drucke, um die Quelle zu öffnen. [ΕΛΙΑ–ΜΙΕΤ · CPPEL 2.446](https://digilib.gr:8080/lselia/rec.aspx?id=359528) · [CC BY 4.0 (SearchCulture.gr)](https://creativecommons.org/licenses/by/4.0/) · [ΕΛΙΑ–ΜΙΕΤ · CPPEL 2.444](https://digilib.gr:8080/lselia/rec.aspx?id=359524) · [CC BY 4.0 (SearchCulture.gr)](https://creativecommons.org/licenses/by/4.0/)
+
+[© OpenStreetMap-Mitwirkende](https://www.openstreetmap.org/copyright). Straßen, Küstenlinie, Bauwerksumrisse, Auswahldaten und angepasste Vektordaten stehen unter der [Open Database License 1.0](https://opendatacommons.org/licenses/odbl/1-0/). Die Geometrie wurde in einer lokalen längentreuen Azimutalprojektion zusammengeführt, bereinigt, gekürzt und ergänzt. Ursprung 36,795° N, 21,959° E.
+
+[Copernicus DEM GLO-30](https://registry.opendata.aws/copernicus-dem/), Oberflächenmodell mit rund 30 m Rasterweite. Für das Gelände und die Silhouette der Ferne wurden vier Kacheln ausgewertet.
+
+Γραμματοσειρές · Schriften
+Manrope, Source Serif 4 · SIL Open Font License 1.1
+https://github.com/sharanda/manrope
+https://github.com/adobe-fonts/source-serif

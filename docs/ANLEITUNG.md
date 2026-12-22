@@ -30,6 +30,8 @@
 
 ## Εικόνες και προσωπικό άλμπουμ
 
+Δοκίμασε τη [δυτική προκυμαία στις 8 Μαΐου 2019](https://koroni-3d.github.io/?lang=el&hdr=1#image=koCo_22). Άνοιξε την «Εικόνα στον χώρο». Μετακίνησε το ρυθμιστικό για την αδιαφάνεια ή πάτησε **C** για κατακόρυφο διαχωρισμό. Σύρε τη λαβή στο κέντρο, με τη φωτογραφία αριστερά και το μοντέλο δεξιά. Με το ίδιο πλήκτρο επανέρχεσαι στην προηγούμενη ανάμειξη. Κράτησε πατημένο το διάστημα για μια γρήγορη εναλλαγή και πάτησε **E** για να επιστρέψεις στον περίπατο.
+
 Το αρχείο περιλαμβάνει φωτογραφίες, χάρτες, σχέδια και έντυπες πηγές. Τα εσωτερικά, η επίπλωση και οι αρχαίες φάσεις έχουν διαφορετικό βαθμό τεκμηρίωσης. Οι άνθρωποι είναι επινοημένοι. Οι εκτιμήσεις αναφέρονται στις καρτέλες των στάσεων. Η πλήρης συλλογή υψηλής ανάλυσης διατίθεται χωριστά, μαζί με κατάλογο και όρους χρήσης. Κράτησε τη δομή των φακέλων του ZIP.
 
 Με U επίλεξε τοπικά αρχεία JPEG, PNG ή WebP και ευθυγράμμισε την εικόνα με τη θέα. Αποθήκευσε το άλμπουμ σε αρχείο `.koroni` πριν κλείσεις το παράθυρο. Η περιήγηση με τις δικές σου φωτογραφίες μπορεί να αποθηκευτεί και ως ξεχωριστό HTML. Οι εικόνες μένουν στη συσκευή σου. Αν μοιραστείς το αποθηκευμένο αρχείο, μεταφέρονται μαζί και τα ενσωματωμένα πρωτότυπα, πιθανώς με τοποθεσία EXIF. Χρησιμοποίησε υλικό για το οποίο έχεις άδεια.
@@ -105,6 +107,8 @@ Wähle **HDR** oder öffne den [Rundgang mit indirektem Licht](https://koroni-3d
 Auf einem Touchscreen nutzt du die Symbole. Von einer Luftaufnahme aus kehrst du vor einer Wanderung auf den Boden zurück. Die Wege gelten für die virtuelle Welt. Vor Ort gelten andere Zugangsregeln, besonders an den Befestigungen und in privaten Gebäuden.
 
 ## Bilder und eigenes Album
+
+Probiere den [Westkai am 8. Mai 2019](https://koroni-3d.github.io/?lang=de&hdr=1#image=koCo_22). Öffne „Foto im Raum“. Der Regler ändert die Deckkraft. Mit **C** schaltest du auf eine senkrechte Trennlinie um. Ziehe den Griff in der Mitte, um links das Original und rechts das Modell zu vergleichen. Ein weiteres **C** stellt die vorige Überblendung wieder her. Halte die Leertaste für einen kurzen Wechsel gedrückt. Mit **E** gehst du weiter.
 
 Der Rundgang enthält Fotos, Karten, Zeichnungen und Drucke. Für Innenräume, Mobiliar und frühe Epochen liegen unterschiedlich viele Belege vor. Die Menschen sind erfundene Figuren. Auf den Stationskarten stehen die Grenzen der Rekonstruktion. Das hochauflösende Bildarchiv liegt als eigenes Paket mit Katalog und Nutzungsbedingungen vor. Bewahre dabei die Ordnerstruktur.
 
