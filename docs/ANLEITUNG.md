@@ -23,6 +23,7 @@
 | M · E · διάστημα | Χάρτης · είσοδος όπου υπάρχει · εκκίνηση ή παύση περιπάτου |
 | I · T · L | Ιστορία · εποχές · φωτισμός |
 | B · O · Y · U | Σημεία εικόνων · κοντινή εικόνα · χάρτης εικόνων · δικές μου φωτογραφίες |
+| Shift+P | Φωτογραφία HDR σε γραμμικό OpenEXR για το Blender, κατά την ελεύθερη περιήγηση με HDR |
 | C · P · G | Φωτογραφικός φακός · αποθήκευση εικόνας · εμφάνιση ή απόκρυψη στοιχείων |
 | V · R · F · H | Θέα από ψηλά · επαναφορά · πλήρης οθόνη · βοήθεια |
 
@@ -101,6 +102,7 @@ Wähle **HDR** oder öffne den [Rundgang mit indirektem Licht](https://koroni-3d
 | M · E · Leertaste | Karte · vorhandenen Eingang benutzen · Weg starten oder anhalten |
 | I · T · L | Geschichte · Epoche · Beleuchtung |
 | B · O · Y · U | Bildmarken · Bild in der Nähe · Fotokarte · eigene Fotos |
+| Shift+P | HDR-Aufnahme als lineares OpenEXR für Blender beim freien Gehen mit HDR |
 | C · P · G | Fotolinse · Ansicht speichern · Bedienelemente ein- und ausblenden |
 | V · R · F · H | Blick von oben · zurücksetzen · Vollbild · Hilfe |
 
