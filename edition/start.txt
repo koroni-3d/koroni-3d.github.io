@@ -1662,6 +1662,73 @@ html:lang(el) .overline{letter-spacing:.118em}
  .srLimits{font-size:12px}
 }
 
+
+/* A short list of stops and an unobstructed view of the location. */
+.fcScroll{padding:0 var(--pad) calc(var(--pad) + var(--safeB))}
+.fcLead{font-size:14px;line-height:1.55;color:var(--dim);margin:14px 0 19px;max-width:79ch}
+.fcGrid nav{position:relative}
+.fcGrid>.fcPlace,.fcGrid .fcPlace{min-height:47px;font-size:14px;line-height:1.4;padding:12px 9px;gap:12px}
+.fcGrid .fcNo{flex:0 0 24px;font-size:13px;font-weight:650;font-variant-numeric:tabular-nums;color:var(--dim)}
+.fcPlace[aria-current=true] .fcNo{color:inherit}
+#fcFocus{position:relative;min-width:0;padding:0 0 12px}
+#fcFocus figure{position:relative;padding:0;margin:0}
+#fcFocus figure img{display:block;width:100%;aspect-ratio:2.17;max-height:40vh;object-fit:cover;border-radius:12px;background:#d3d8d1}
+#fcFocus figcaption{position:absolute;inset:auto 0 0;padding:24px 15px 13px;background:linear-gradient(transparent,#071f2ca8);color:white;font-size:12px;line-height:1.5;border-radius:0 0 12px 12px;font-weight:650}
+.fcStep,.fcButtons,.fcClips,.fcMore,.fcMoreRow,.fcSource{display:flex;align-items:center;gap:10px}
+#fcFocus .fcStep{margin-top:13px;gap:5px}
+.fcStep>span{font-size:13px;letter-spacing:.11em;font-variant-numeric:tabular-nums;color:var(--terra);font-weight:770;margin-right:auto}
+#fcFocus .fcStep button{width:37px;height:37px;border:1px solid var(--line);background:var(--ivory)}
+#fcFocus .fcStep button:hover{background:#e8eada}
+#fcFocus h3{font:600 clamp(21px,2.4vw,32px)/1.22 var(--read);letter-spacing:-.021em;overflow-wrap:anywhere;margin:2px 0 9px}
+#fcFocus p{font-size:15px;line-height:1.61;margin:0 0 17px;color:var(--ink)}
+.fcButtons,.fcMoreRow,.fcClips{flex-wrap:wrap}
+.fcMoreRow{margin-top:10px;gap:4px 15px}
+.fcMore,.fcSource{font-size:13px;gap:6px;min-height:40px;font-weight:700;color:var(--blue)}
+.fcMore:hover,.fcSource:hover{color:var(--terra)}
+.fcFoot{margin-top:16px;border-top:1px solid var(--line);padding-top:13px;font-size:12px;color:var(--dim)}
+.fcSource{text-decoration:none}
+.fcSource time{font-weight:650;font-variant-numeric:tabular-nums;color:var(--terra)}
+.fcTail{padding:22px 0 0;margin-top:22px;border-top:1px solid var(--line);font-size:13px;color:var(--dim);line-height:1.55}
+.fcTail h4{color:var(--ink);font-weight:720;font-size:16px;margin:0 0 12px}
+.fcTail b{display:block;color:var(--ink)}
+.fcTail p{max-width:83ch;margin:0 0 12px}
+.fcOpen{margin-bottom:15px}
+.fcOpen .action{max-width:100%;white-space:normal;height:auto;min-height:44px;padding-block:9px}
+.fcOpen .icon{flex-shrink:0}
+#buttons .fcNext{font-variant-numeric:tabular-nums;min-width:111px;padding:0 12px}
+#buttons .fcNext time{font-size:12px;font-weight:600;opacity:.81}
+@media(min-width:907px){.fcGrid nav{position:sticky;top:3px}}
+@media(max-width:906px){
+ .fcLead{font-size:13px;margin:12px 0}
+ .fcGrid nav{display:flex;flex-direction:row;align-items:stretch}
+ .fcGrid .fcPlace{padding:7px 10px;width:max-content;max-width:217px;min-width:128px;gap:8px;min-height:46px;font-size:13px}
+ .fcGrid .fcNo{flex-basis:18px}
+}
+@media(max-width:535px){
+ #fcFocus figure img{aspect-ratio:1.85}
+ #fcFocus p{font-size:14px}
+ .fcGrid .fcPlace{max-width:180px}
+ .fcButtons .action{padding:0 13px;font-size:13px}
+ .fcMore{font-size:12px;min-height:34px}
+ .fcClips{gap:2px 11px}
+ #buttons .fcNext{min-width:85px;gap:5px;padding:0 8px}
+}
+@media(max-width:375px){
+ #buttons .fcNext{min-width:70px;font-size:11.5px}
+ #buttons .fcNext time{font-size:10px}
+}
+
+/* The filmed journey is also available before a 3D context exists. */
+.extraWalk{display:flex;align-items:center;gap:8px 26px;flex-wrap:wrap;width:100%;margin-top:13px;font-size:14px}
+.extraWalk #resumeRow{margin-top:0;max-width:100%;min-width:0}
+.entryWalk{display:inline-flex;align-items:center;gap:10px;min-height:38px;max-width:100%;text-align:left;color:#fff4d8;font-weight:650;letter-spacing:.002em;line-height:1.45;text-shadow:0 1px 5px #031721}
+.entryWalk span{border-bottom:1px solid #fff4d86b}
+.entryWalk .icon{flex-shrink:0;color:var(--gold)}
+.entryWalk:hover span,.entryWalk:focus-visible span{border-bottom-color:currentColor}
+#cover #introduction:has(.extraWalk){margin-bottom:clamp(16px,3.8vh,68px)}
+@media(max-height:730px){.extraWalk{margin-top:8px}.entryWalk{font-size:13px;min-height:33px}#cover #introduction:has(.extraWalk){margin-bottom:14px}}
+@media(max-width:670px){.extraWalk{font-size:13px;gap:5px 16px}.entryWalk{gap:8px;min-height:39px}}
+
 </style></head><body><noscript>Ενεργοποιήστε τη JavaScript στο πρόγραμμα περιήγησης. Η τρισδιάστατη περιήγηση χρησιμοποιεί WebGL 2 ή WebAssembly.<br>Bitte aktiviere JavaScript in einem aktuellen Browser. Die 3D-Ansicht verwendet WebGL 2 oder WebAssembly.</noscript><div id="mount" style="height:100%">
  <div id="opening" style="display:grid;min-height:100vh;min-height:100dvh;background:#092d38;color:#faf7ec;place-items:center;text-align:center;padding:1.6rem;box-sizing:border-box;font:500 16px/1.6 Manrope,system-ui,sans-serif">
   <div style="max-width:31rem">

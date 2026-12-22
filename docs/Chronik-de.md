@@ -6,17 +6,17 @@ Hier beginnt der Weg. Folge der Uferstraße nach Westen und biege an der Gasse z
 
 Das heutige Ufer und die Straßen folgen Kartendaten. Die Fassaden, das Kafenio, die Kaïkis und die Passanten sind Beispiele. Die ältesten Ansichten zeigen einen angenommenen Strand. Ab 1898 orientiert sich der frühere Kai an Seekarten und Beschreibungen.
 
-**5. Jh. v. Chr.** · Herodot nennt die Dryoper von Asine. Die archäologische Fachbehörde verbindet das messenische Asine mit dem heutigen Koroni. Das antike Korone lag weiter nördlich bei Petalidi. [220](https://www.perseus.tufts.edu/hopper/text?doc=Hdt.+8.73) [222](https://www.efamess.gr/en/pois/kastro-koronis/) [223](https://www.efamess.gr/en/pois/archaia-koroni-petalidi/) [224](https://topostext.org/place/367222PAsi)
+**5. Jh. v. Chr.** · Herodot nennt die Dryoper von Asine. Die archäologische Fachbehörde verbindet das messenische Asine mit dem heutigen Koroni. Das antike Korone lag weiter nördlich bei Petalidi. [227](https://www.perseus.tufts.edu/hopper/text?doc=Hdt.+8.73) [229](https://www.efamess.gr/en/pois/kastro-koronis/) [230](https://www.efamess.gr/en/pois/archaia-koroni-petalidi/) [231](https://topostext.org/place/367222PAsi)
 
-**2. Jh. n. Chr.** · Pausanias beschreibt eine Küstenstadt mit Heiligtümern für Apollon und Dryops. Aus seinem Text lassen sich weder der Grundriss noch die Standorte der Tempel ermitteln. [221](https://www.theoi.com/Text/Pausanias4B.html)
+**2. Jh. n. Chr.** · Pausanias beschreibt eine Küstenstadt mit Heiligtümern für Apollon und Dryops. Aus seinem Text lassen sich weder der Grundriss noch die Standorte der Tempel ermitteln. [228](https://www.theoi.com/Text/Pausanias4B.html)
 
-**13.–15. Jahrhundert** · Venedig nutzt den geschützten Hafen für Handel und Pilgerfahrten. Vor der Burg wächst der Borgo. Olivenöl gehört zu den Handelsgütern. [225](https://castleroute.culture.gov.gr/en/koroni/)
+**13.–15. Jahrhundert** · Venedig nutzt den geschützten Hafen für Handel und Pilgerfahrten. Vor der Burg wächst der Borgo. Olivenöl gehört zu den Handelsgütern. [232](https://castleroute.culture.gov.gr/en/koroni/)
 
-**19. Jahrhundert** · Die Stadt dehnt sich außerhalb der Burg aus. Friedrich Zerse vermisst 1842 den Vorort. 1843 wird der überarbeitete Stadtplan genehmigt. [240](https://doi.org/10.1179/0307013114Z.00000000046) [263](https://olympias.lib.uoi.gr/jspui/handle/123456789/30949)
+**19. Jahrhundert** · Die Stadt dehnt sich außerhalb der Burg aus. Friedrich Zerse vermisst 1842 den Vorort. 1843 wird der überarbeitete Stadtplan genehmigt. [247](https://doi.org/10.1179/0307013114Z.00000000046) [270](https://olympias.lib.uoi.gr/jspui/handle/123456789/30949)
 
-**1858–1859** · Der Gemeinderat beschließt die Erneuerung und Erweiterung des alten Kais. Ende 1859 beginnen die Arbeiten. Bis zur heutigen Hafenform folgen weitere Veränderungen. [263](https://olympias.lib.uoi.gr/jspui/handle/123456789/30949) [271](https://api.et.gr/apiLAW/1/1859/520/pdf)
+**1858–1859** · Der Gemeinderat beschließt die Erneuerung und Erweiterung des alten Kais. Ende 1859 beginnen die Arbeiten. Bis zur heutigen Hafenform folgen weitere Veränderungen. [270](https://olympias.lib.uoi.gr/jspui/handle/123456789/30949) [278](https://api.et.gr/apiLAW/1/1859/520/pdf)
 
-**30. März 1859** · Das Gesetz für die Kaianlage sah zehn Lepta je Tonne und Schiffsanlauf vor. Männliche Gemeindebürger von 18 bis 60 Jahren sollten jährlich drei Tage am Bau mitarbeiten. [271](https://api.et.gr/apiLAW/1/1859/520/pdf)
+**30. März 1859** · Das Gesetz für die Kaianlage sah zehn Lepta je Tonne und Schiffsanlauf vor. Männliche Gemeindebürger von 18 bis 60 Jahren sollten jährlich drei Tage am Bau mitarbeiten. [278](https://api.et.gr/apiLAW/1/1859/520/pdf)
 
 **August 1898** · An der Spitze der alten Mole ist ein festes rotes Licht belegt. Ein Fahrplan nennt regelmäßige Dampfer aus Kalamata. [5](https://www.thegazette.co.uk/London/issue/26990/page/4515/data.pdf) [3](https://archive.org/download/coastsmediterra00hawlgoog/coastsmediterra00hawlgoog.pdf#page=387) [11](https://laiki-viv.collectiveaccess.gr/index.php/Detail/objects/22100)
 
@@ -24,11 +24,11 @@ Das heutige Ufer und die Straßen folgen Kartendaten. Die Fassaden, das Kafenio,
 
 **1937** · Im August beschreibt Ilias D. Misyrlis die Werkstätten am Platz beim Meer. Dort sieht er die Spanten von Holzbooten. [20](https://laiki-viv.collectiveaccess.gr/index.php/Detail/objects/29272)
 
-**1974** · In einem 8-mm-Filmverzeichnis sind die Ortseinfahrt und die Aussicht vom Kloster auf die Küste beschrieben. Diese Angabe beruht auf dem Archiveintrag. [244](http://www.aylonfilmarchives.com/aylon/dl/en/item.html?id=930)
+**1974** · In einem 8-mm-Filmverzeichnis sind die Ortseinfahrt und die Aussicht vom Kloster auf die Küste beschrieben. Diese Angabe beruht auf dem Archiveintrag. [251](http://www.aylonfilmarchives.com/aylon/dl/en/item.html?id=930)
 
-**11. April 1979** · Minister Dimitrios Nianias stellt Koroni innerhalb des genehmigten Stadtplans als historischen Ort von besonderer natürlicher Schönheit unter Schutz. [266](https://api.et.gr/apiFEK/2/1979/527/pdf#page=3)
+**11. April 1979** · Minister Dimitrios Nianias stellt Koroni innerhalb des genehmigten Stadtplans als historischen Ort von besonderer natürlicher Schönheit unter Schutz. [273](https://api.et.gr/apiFEK/2/1979/527/pdf#page=3)
 
-**Am heutigen Hafen** · Auf der Mole liegt die Anlegekante tiefer als der Weg neben der Steinpackung. Die Panorama-Ausschnitte zeigen gebogene Lampen entlang der Hafenseite. [245](https://koroni.xyz/koroni-360-harbour/) [246](https://koroni.xyz/koroni-360-sunset/)
+**Am heutigen Hafen** · Auf der Mole liegt die Anlegekante tiefer als der Weg neben der Steinpackung. Die Panorama-Ausschnitte zeigen gebogene Lampen entlang der Hafenseite. [252](https://koroni.xyz/koroni-360-harbour/) [253](https://koroni.xyz/koroni-360-sunset/)
 
 ## Die Kirche am Platz
 
@@ -36,15 +36,15 @@ Schau durch die mittlere Öffnung der Vorhalle. Hinter der Tür liegt ein große
 
 Die Fotos und Zeichnungen bei Perrotis bestimmen den Raumtyp. Der rechteckige Baukörper misst im Kartenmodell rund 11,5 × 28,3 m. Der spätere Anbau erschwert den Vergleich mit der Skizze von 1898. Fassadenhöhe, Schmuck, Ikonenbilder und Bestuhlung sind angenähert. Die frühere Kirche ist mit niedrigerem Dach dargestellt. Ihre genaue Gestalt und die Länge vor dem Anbau bleiben offen.
 
-**1689 und 1700** · Perrotis verweist auf venezianische Verzeichnisse. Eine ältere Kirche ist bezeugt. Das genaue Gründungsjahr bleibt offen. [231](https://olympias.lib.uoi.gr/jspui/handle/123456789/40303)
+**1689 und 1700** · Perrotis verweist auf venezianische Verzeichnisse. Eine ältere Kirche ist bezeugt. Das genaue Gründungsjahr bleibt offen. [238](https://olympias.lib.uoi.gr/jspui/handle/123456789/40303)
 
-**22. März 1853** · Die Kirchenvertreter schließen mit den Brüdern Georgios und Ioannis Petropoulos den Vertrag Nr. 2122 über den Umbau. Geplant sind Arbeiten an Dach, Empore und Stuck. Die sechs Säulen in zwei Dreierreihen werden später weggelassen. [231](https://olympias.lib.uoi.gr/jspui/handle/123456789/40303)
+**22. März 1853** · Die Kirchenvertreter schließen mit den Brüdern Georgios und Ioannis Petropoulos den Vertrag Nr. 2122 über den Umbau. Geplant sind Arbeiten an Dach, Empore und Stuck. Die sechs Säulen in zwei Dreierreihen werden später weggelassen. [238](https://olympias.lib.uoi.gr/jspui/handle/123456789/40303)
 
-**1862–1864** · Ioannis G. Tamvakis malt Ikonen für die hölzerne Ikonostase. Die Jahreszahl 1864 allein erklärt die Baugeschichte daher nur unvollständig. [231](https://olympias.lib.uoi.gr/jspui/handle/123456789/40303) [232](https://www.visitpeloponnese.com/de/prdct/koroni)
+**1862–1864** · Ioannis G. Tamvakis malt Ikonen für die hölzerne Ikonostase. Die Jahreszahl 1864 allein erklärt die Baugeschichte daher nur unvollständig. [238](https://olympias.lib.uoi.gr/jspui/handle/123456789/40303) [239](https://www.visitpeloponnese.com/de/prdct/koroni)
 
-**August 1898** · Lambakis skizziert den Grundriss mit einem halbrunden Ostabschluss. Ich lese die Zahlen als 10,80 und 28,05. Ob sie Innen- oder Außenmaße bezeichnen, bleibt offen. [250](https://www.aol-apothetirio.com/items/show/3274) [251](https://www.aol-apothetirio.com/files/original/1/3274/f1c2a44bae677bae1cff104e7900e10e.pdf)
+**August 1898** · Lambakis skizziert den Grundriss mit einem halbrunden Ostabschluss. Ich lese die Zahlen als 10,80 und 28,05. Ob sie Innen- oder Außenmaße bezeichnen, bleibt offen. [257](https://www.aol-apothetirio.com/items/show/3274) [258](https://www.aol-apothetirio.com/files/original/1/3274/f1c2a44bae677bae1cff104e7900e10e.pdf)
 
-**Anfang der 1970er** · Ein Anbau verändert die Westseite erneut. Die Studie vergleicht die Zeichnungen von 1853 mit dem ausgeführten Bau. [231](https://olympias.lib.uoi.gr/jspui/handle/123456789/40303) [255](https://churches.koroni.xyz/)
+**Anfang der 1970er** · Ein Anbau verändert die Westseite erneut. Die Studie vergleicht die Zeichnungen von 1853 mit dem ausgeführten Bau. [238](https://olympias.lib.uoi.gr/jspui/handle/123456789/40303) [262](https://churches.koroni.xyz/)
 
 ## Das Tor über dem Hafen
 
@@ -52,25 +52,25 @@ Geh durch den Spitzbogen und dreh dich um. Der Blick durch die hohe Öffnung fü
 
 Der Entwurf des Haupttors beruht auf zwei Plänen und fünf Fotoansichten. Die lichte Breite von 3,40 m und die Tiefe von 4,70 m sind Schätzungen. Der Pfad am westlichen Hang und das geschlossene Gitter folgen einem Foto von 2018. Die Steigung ist angenähert. Am Vorwerk zeigt das Modell von 1835 zwei vollständige Vortore und die Reste einer dritten Mauer. Wann diese Teile verschwanden, ist offen. Der jüngere Durchlass im Süden bleibt auch vor dem 19. Jahrhundert als Abkürzung begehbar.
 
-**12. Jahrhundert** · Al-Idrisi beschreibt eine kleine Stadt mit einer Festung über dem Meer. Der ältere byzantinische Kern wird im Westen vermutet. [225](https://castleroute.culture.gov.gr/en/koroni/) [222](https://www.efamess.gr/en/pois/kastro-koronis/)
+**12. Jahrhundert** · Al-Idrisi beschreibt eine kleine Stadt mit einer Festung über dem Meer. Der ältere byzantinische Kern wird im Westen vermutet. [232](https://castleroute.culture.gov.gr/en/koroni/) [229](https://www.efamess.gr/en/pois/kastro-koronis/)
 
-**1205–1209** · Auf die fränkische Eroberung folgt die venezianische Übernahme. 1209 bestätigt der Vertrag von Sapienza Venedigs Rechte. Die große östliche Erweiterung stammt aus dem 13. Jahrhundert. Das Nordtor wird der ersten venezianischen Zeit zugeschrieben. [225](https://castleroute.culture.gov.gr/en/koroni/) [256](https://koroni.xyz/koroni-historic-photos/)
+**1205–1209** · Auf die fränkische Eroberung folgt die venezianische Übernahme. 1209 bestätigt der Vertrag von Sapienza Venedigs Rechte. Die große östliche Erweiterung stammt aus dem 13. Jahrhundert. Das Nordtor wird der ersten venezianischen Zeit zugeschrieben. [232](https://castleroute.culture.gov.gr/en/koroni/) [263](https://koroni.xyz/koroni-historic-photos/)
 
-**1500–1685** · Koroni ergibt sich den Osmanen. Andrea Doria hält die Stadt vorübergehend von 1532 bis 1534. Das Vorwerk ist auf Ansichten von 1685 zu erkennen. Ob die ersten Teile unter venezianischer oder osmanischer Herrschaft entstanden, bleibt offen. [225](https://castleroute.culture.gov.gr/en/koroni/) [226](https://doi.org/10.12871/9788833397948110) [109](https://nemertes.library.upatras.gr/bitstreams/f8cb01ba-b530-472b-94d8-ee16c5c53c5c/download#page=449) [110](https://nemertes.library.upatras.gr/bitstreams/25c8bf08-2e50-4298-aee4-0a1ba9ce9814/download#page=366)
+**1500–1685** · Koroni ergibt sich den Osmanen. Andrea Doria hält die Stadt vorübergehend von 1532 bis 1534. Das Vorwerk ist auf Ansichten von 1685 zu erkennen. Ob die ersten Teile unter venezianischer oder osmanischer Herrschaft entstanden, bleibt offen. [232](https://castleroute.culture.gov.gr/en/koroni/) [233](https://doi.org/10.12871/9788833397948110) [109](https://nemertes.library.upatras.gr/bitstreams/f8cb01ba-b530-472b-94d8-ee16c5c53c5c/download#page=449) [110](https://nemertes.library.upatras.gr/bitstreams/25c8bf08-2e50-4298-aee4-0a1ba9ce9814/download#page=366)
 
-**1685–1715** · 1685 trifft das Feuer von Morosinis Truppen das Zwillingswerk im Nordosten. Wann wird die Bresche geschlossen? Das Kulturministerium schreibt die heutige Form venezianischen Reparaturen nach 1685 zu. Xeni Simou hält den Umbau unter osmanischer Herrschaft nach 1715 für wahrscheinlicher. [225](https://castleroute.culture.gov.gr/en/koroni/) [69](https://nemertes.library.upatras.gr/bitstreams/25c8bf08-2e50-4298-aee4-0a1ba9ce9814/download#page=374)
+**1685–1715** · 1685 trifft das Feuer von Morosinis Truppen das Zwillingswerk im Nordosten. Wann wird die Bresche geschlossen? Das Kulturministerium schreibt die heutige Form venezianischen Reparaturen nach 1685 zu. Xeni Simou hält den Umbau unter osmanischer Herrschaft nach 1715 für wahrscheinlicher. [232](https://castleroute.culture.gov.gr/en/koroni/) [69](https://nemertes.library.upatras.gr/bitstreams/25c8bf08-2e50-4298-aee4-0a1ba9ce9814/download#page=374)
 
-**1770 und 1828** · Während des Orlow-Aufstands trifft Beschuss die Burg. 1828 ergibt sich die Besatzung dem französischen Expeditionskorps unter General Maison. [225](https://castleroute.culture.gov.gr/en/koroni/)
+**1770 und 1828** · Während des Orlow-Aufstands trifft Beschuss die Burg. 1828 ergibt sich die Besatzung dem französischen Expeditionskorps unter General Maison. [232](https://castleroute.culture.gov.gr/en/koroni/)
 
-**1829–1835** · Der Plan von 1829 zeigt vor der Kurve drei Durchgänge. Auf dem Blatt von 1831 schmückt der Löwe vermutlich ein tiefer gelegenes Vortor. Auf den Plänen von 1833 bis 1835 sind die beiden westlichen Öffnungen besonders gut zu erkennen. [111](https://nemertes.library.upatras.gr/bitstreams/25c8bf08-2e50-4298-aee4-0a1ba9ce9814/download#page=377) [112](https://nemertes.library.upatras.gr/bitstreams/25c8bf08-2e50-4298-aee4-0a1ba9ce9814/download#page=386) [242](https://www.e-rara.ch/zut/content/titleinfo/2604635) [238](https://www.searchculture.gr/aggregator/edm/EIM/000042-354232?language=en)
+**1829–1835** · Der Plan von 1829 zeigt vor der Kurve drei Durchgänge. Auf dem Blatt von 1831 schmückt der Löwe vermutlich ein tiefer gelegenes Vortor. Auf den Plänen von 1833 bis 1835 sind die beiden westlichen Öffnungen besonders gut zu erkennen. [111](https://nemertes.library.upatras.gr/bitstreams/25c8bf08-2e50-4298-aee4-0a1ba9ce9814/download#page=377) [112](https://nemertes.library.upatras.gr/bitstreams/25c8bf08-2e50-4298-aee4-0a1ba9ce9814/download#page=386) [249](https://www.e-rara.ch/zut/content/titleinfo/2604635) [245](https://www.searchculture.gr/aggregator/edm/EIM/000042-354232?language=en)
 
-**1831** · In seiner Erläuterung zur Tafel nennt Blouet das Gebäude rechts vom Tor einen Brunnen. Er schreibt ihn wie das Tor der venezianischen Zeit zu. Die genaue Stelle und die Größe sind aus der Ansicht allein nicht bestimmbar. Die Angabe „Blouet del.“ unter der Tafel nennt den Zeichner. [242](https://www.e-rara.ch/zut/content/titleinfo/2604635) [34](https://agorha.inha.fr/ark:/54721/7ccf287d-8d7e-4068-a9c3-0001cf49b875)
+**1831** · In seiner Erläuterung zur Tafel nennt Blouet das Gebäude rechts vom Tor einen Brunnen. Er schreibt ihn wie das Tor der venezianischen Zeit zu. Die genaue Stelle und die Größe sind aus der Ansicht allein nicht bestimmbar. Die Angabe „Blouet del.“ unter der Tafel nennt den Zeichner. [249](https://www.e-rara.ch/zut/content/titleinfo/2604635) [34](https://agorha.inha.fr/ark:/54721/7ccf287d-8d7e-4068-a9c3-0001cf49b875)
 
-**1944** · Beim Abzug sprengen deutsche Truppen das Munitionslager im nördlichen der beiden runden Türme an der Livadia-Front. Die südliche Rundbastion ist erhalten. Die Doppelbastion von 1685 ist ein anderes Bauwerk. [228](https://www.academia.edu/3636159/The_Fortifications_of_Messenia_from_Byzantium_to_the_Modern_Greek_State_in_Greek_) [225](https://castleroute.culture.gov.gr/en/koroni/) [227](https://www.academia.edu/111720540/SIMOU_X_2023_Ottoman_fortification_works_at_Koroni_castle_Messenia_Greece_1500_1685_)
+**1944** · Beim Abzug sprengen deutsche Truppen das Munitionslager im nördlichen der beiden runden Türme an der Livadia-Front. Die südliche Rundbastion ist erhalten. Die Doppelbastion von 1685 ist ein anderes Bauwerk. [235](https://www.academia.edu/3636159/The_Fortifications_of_Messenia_from_Byzantium_to_the_Modern_Greek_State_in_Greek_) [232](https://castleroute.culture.gov.gr/en/koroni/) [234](https://www.academia.edu/111720540/SIMOU_X_2023_Ottoman_fortification_works_at_Koroni_castle_Messenia_Greece_1500_1685_)
 
 **1949** · Kevin Andrews zeigt das Haupttor mit seinen beiden Bögen von innen. Er berichtet, das geschmückte Vortor sei im 19. Jahrhundert weitgehend abgetragen worden. [115](https://www.ascsa.edu.gr/uploads/media/ASCSA_Papers_Andrews_K_1949.pdf#page=12) [113](https://castleroute.culture.gov.gr/wp-content/uploads/2025/11/Diktyo-Kastron-LOW.pdf#page=196) [114](https://castleroute.culture.gov.gr/wp-content/uploads/2025/11/Diktyo-Kastron-LOW.pdf#page=198)
 
-**2022 und 2024** · Die Region und das Kulturministerium dokumentieren Arbeiten an instabilen Felshängen und an der Bastion. Aus diesen Unterlagen folgt kein Abschlussdatum für alle Arbeiten. [229](https://www.culture.gov.gr/el/Information/SitePages/view.aspx?nID=5026) [230](https://www.ppel.gov.gr/wp-content/uploads/2022/10/kastro-koronis-487.Kastro-Koronis_16485_5161134.pdf)
+**2022 und 2024** · Die Region und das Kulturministerium dokumentieren Arbeiten an instabilen Felshängen und an der Bastion. Aus diesen Unterlagen folgt kein Abschlussdatum für alle Arbeiten. [236](https://www.culture.gov.gr/el/Information/SitePages/view.aspx?nID=5026) [237](https://www.ppel.gov.gr/wp-content/uploads/2022/10/kastro-koronis-487.Kastro-Koronis_16485_5161134.pdf)
 
 ## Die Kirche in der Ruine
 
@@ -78,19 +78,19 @@ Am Boden liegen Säulenreste und Mauerstücke. Sie gehörten zu einer viel grö�
 
 Die Basilika ist ein Entwurf. Die drei Ostabschlüsse und die Säulenreste folgen der Skizze und den Fotos. Die Jahre 1690, 1750 und 1835 zeigen als Annahme Mauerreste ohne die heutige Westfassade. Für die Zuordnung eines Apollontempels genau unter der Kirche fehlt hier ein archäologischer Nachweis.
 
-**Spätes 6. bis 9. Jahrhundert** · Die Datierung der dreischiffigen Basilika ist umstritten. Die Ephorie nennt das 7. und 8. Jahrhundert. Die Burgenroute nennt eine größere Bandbreite. [222](https://www.efamess.gr/en/pois/kastro-koronis/) [225](https://castleroute.culture.gov.gr/en/koroni/)
+**Spätes 6. bis 9. Jahrhundert** · Die Datierung der dreischiffigen Basilika ist umstritten. Die Ephorie nennt das 7. und 8. Jahrhundert. Die Burgenroute nennt eine größere Bandbreite. [229](https://www.efamess.gr/en/pois/kastro-koronis/) [232](https://castleroute.culture.gov.gr/en/koroni/)
 
-**11. und 12. Jahrhundert** · Die Ephorie unterscheidet eine zweite Bauphase. Die begehbare Basilika deutet den Raum mit drei Schiffen und zwei Säulenreihen an. [222](https://www.efamess.gr/en/pois/kastro-koronis/)
+**11. und 12. Jahrhundert** · Die Ephorie unterscheidet eine zweite Bauphase. Die begehbare Basilika deutet den Raum mit drei Schiffen und zwei Säulenreihen an. [229](https://www.efamess.gr/en/pois/kastro-koronis/)
 
-**Venezianische und osmanische Zeit** · Die große Kirche dient erst als lateinische Kathedrale der Gottesmutter und später als Moschee. Wann genau der Bau weitgehend verloren ging, lässt sich aus den ausgewerteten Quellen nicht sicher festlegen. [225](https://castleroute.culture.gov.gr/en/koroni/)
+**Venezianische und osmanische Zeit** · Die große Kirche dient erst als lateinische Kathedrale der Gottesmutter und später als Moschee. Wann genau der Bau weitgehend verloren ging, lässt sich aus den ausgewerteten Quellen nicht sicher festlegen. [232](https://castleroute.culture.gov.gr/en/koroni/)
 
-**1898** · Lambakis zeichnet die östlichen Nischen. Am mittleren Bogen lese ich 5,52. Die Luftaufnahme von Tagonidi-Maniataki hilft, die Reste im Gelände zuzuordnen. [250](https://www.aol-apothetirio.com/items/show/3274) [251](https://www.aol-apothetirio.com/files/original/1/3274/f1c2a44bae677bae1cff104e7900e10e.pdf) [252](https://eiao.org/wp-content/uploads/2022/11/HAGIA-SOPHIA-EN.pdf#page=124)
+**1898** · Lambakis zeichnet die östlichen Nischen. Am mittleren Bogen lese ich 5,52. Die Luftaufnahme von Tagonidi-Maniataki hilft, die Reste im Gelände zuzuordnen. [257](https://www.aol-apothetirio.com/items/show/3274) [258](https://www.aol-apothetirio.com/files/original/1/3274/f1c2a44bae677bae1cff104e7900e10e.pdf) [259](https://eiao.org/wp-content/uploads/2022/11/HAGIA-SOPHIA-EN.pdf#page=124)
 
-**1927 und 1930** · Die Ortsstudie erwähnt den Fund einer kleinen Ikone der heiligen Sophia im Jahr 1927. Seit 1930 betreuen die Nonnen des Klosters den Ort. Auch das Schließen von Rissen ist beschrieben. [236](http://okeanis.lib.puas.gr/xmlui/handle/123456789/927) [252](https://eiao.org/wp-content/uploads/2022/11/HAGIA-SOPHIA-EN.pdf#page=124)
+**1927 und 1930** · Die Ortsstudie erwähnt den Fund einer kleinen Ikone der heiligen Sophia im Jahr 1927. Seit 1930 betreuen die Nonnen des Klosters den Ort. Auch das Schließen von Rissen ist beschrieben. [243](http://okeanis.lib.puas.gr/xmlui/handle/123456789/927) [259](https://eiao.org/wp-content/uploads/2022/11/HAGIA-SOPHIA-EN.pdf#page=124)
 
-**1935** · Tagonidi-Maniataki nennt 1935 für die kleine Kirche im Bereich der alten Prothesis, des nördlichen Nebenraums am Altar. Teile des gewölbten Ostbaus können älter sein. [252](https://eiao.org/wp-content/uploads/2022/11/HAGIA-SOPHIA-EN.pdf#page=124) [253](https://koroni-messinias.gr/index.php/peri-koronhs/monastery-timiou-prodromos) [255](https://churches.koroni.xyz/) [256](https://koroni.xyz/koroni-historic-photos/)
+**1935** · Tagonidi-Maniataki nennt 1935 für die kleine Kirche im Bereich der alten Prothesis, des nördlichen Nebenraums am Altar. Teile des gewölbten Ostbaus können älter sein. [259](https://eiao.org/wp-content/uploads/2022/11/HAGIA-SOPHIA-EN.pdf#page=124) [260](https://koroni-messinias.gr/index.php/peri-koronhs/monastery-timiou-prodromos) [262](https://churches.koroni.xyz/) [263](https://koroni.xyz/koroni-historic-photos/)
 
-**21. August 1935** · Ein Reisebericht beschreibt Agia Sofia als halb eingestürzt. Möglicherweise meint der Autor den größeren Ruinenkomplex. Die begehbare Kapelle der späten 1930er-Jahre übernimmt im Modell die heutigen Formen. [17](https://laiki-viv.collectiveaccess.gr/index.php/Detail/objects/37612) [252](https://eiao.org/wp-content/uploads/2022/11/HAGIA-SOPHIA-EN.pdf#page=124)
+**21. August 1935** · Ein Reisebericht beschreibt Agia Sofia als halb eingestürzt. Möglicherweise meint der Autor den größeren Ruinenkomplex. Die begehbare Kapelle der späten 1930er-Jahre übernimmt im Modell die heutigen Formen. [17](https://laiki-viv.collectiveaccess.gr/index.php/Detail/objects/37612) [259](https://eiao.org/wp-content/uploads/2022/11/HAGIA-SOPHIA-EN.pdf#page=124)
 
 ## Panagia Eleistria am Meer
 
@@ -98,13 +98,13 @@ Der Glockenturm steht frei auf dem Vorplatz. Geh um die Ecke zum offenen Westpor
 
 Fotodetails von Dnalor_01 liegen auf ausgewählten Flächen der Ikonostase. Grundriss, Säulenabstände, Deckenschmuck und Turmhöhe sind angenähert. Der innere Altarbereich bleibt geschlossen. Die Treppe an der Südseite führt zur kleinen Kapelle „Évresi“.
 
-**19. Jahrhundert** · Ein südlicher Durchgang in der Burgmauer erschließt das Gelände, auf dem später die Wallfahrtskirche entsteht. [225](https://castleroute.culture.gov.gr/en/koroni/)
+**19. Jahrhundert** · Ein südlicher Durchgang in der Burgmauer erschließt das Gelände, auf dem später die Wallfahrtskirche entsteht. [232](https://castleroute.culture.gov.gr/en/koroni/)
 
-**22. Januar 1897** · Der kirchlichen Überlieferung nach findet man drei kleine Bildwerke mit dem Gekreuzigten, Maria und Lukas. Maria Stathaki soll den Ort zuvor in Visionen gesehen haben. [234](https://mmess.gr/iera-proskinimata-messhnias/) [235](https://koroni-messinias.gr/index.php/peri-koronhs/eklisia-panagias-ths-eleistrias)
+**22. Januar 1897** · Der kirchlichen Überlieferung nach findet man drei kleine Bildwerke mit dem Gekreuzigten, Maria und Lukas. Maria Stathaki soll den Ort zuvor in Visionen gesehen haben. [241](https://mmess.gr/iera-proskinimata-messhnias/) [242](https://koroni-messinias.gr/index.php/peri-koronhs/eklisia-panagias-ths-eleistrias)
 
-**26. Dezember 1900** · Nach drei Jahren Bauzeit weiht Bischof Gavriil Petroudakis die Kirche. Unter dem Bau erinnert eine kleine Kapelle an den Fundort. [234](https://mmess.gr/iera-proskinimata-messhnias/) [235](https://koroni-messinias.gr/index.php/peri-koronhs/eklisia-panagias-ths-eleistrias) [236](http://okeanis.lib.puas.gr/xmlui/handle/123456789/927)
+**26. Dezember 1900** · Nach drei Jahren Bauzeit weiht Bischof Gavriil Petroudakis die Kirche. Unter dem Bau erinnert eine kleine Kapelle an den Fundort. [241](https://mmess.gr/iera-proskinimata-messhnias/) [242](https://koroni-messinias.gr/index.php/peri-koronhs/eklisia-panagias-ths-eleistrias) [243](http://okeanis.lib.puas.gr/xmlui/handle/123456789/927)
 
-**Heute** · Die Kirche ist ein aktiver Wallfahrtsort. Zu einzelnen Baumeistern und einer lückenlosen Liste späterer Reparaturen liegt hier kein sicherer Nachweis vor. [234](https://mmess.gr/iera-proskinimata-messhnias/) [248](https://koroni.xyz/koroni-360-eleistria/)
+**Heute** · Die Kirche ist ein aktiver Wallfahrtsort. Zu einzelnen Baumeistern und einer lückenlosen Liste späterer Reparaturen liegt hier kein sicherer Nachweis vor. [241](https://mmess.gr/iera-proskinimata-messhnias/) [255](https://koroni.xyz/koroni-360-eleistria/)
 
 ## Unter dem Dach der Klostergebäude
 
@@ -126,7 +126,7 @@ Ein Schiff vor der Küste, Holz am Ufer. Was führte die Besatzungen nach Asine?
 
 Für die Szene haben wir den Strand an der Nordwestseite gewählt. Wo sich die antike Küste genau befand, bleibt offen. Die Schiffe, das kleine Boot und die Menschen sind erfundene Beispiele. Die Szene stellt einen möglichen Ablauf dar. Ob die Ladung Pylos erreichte, wissen wir aus dieser Stelle nicht.
 
-**5. Jh. v. Chr.** · Herodot nennt die Dryoper von Asine bei Kardamyle. Die antike Stadt hier auf der Halbinsel wird mit dem messenischen Asine identifiziert. [220](https://www.perseus.tufts.edu/hopper/text?doc=Hdt.+8.73)
+**5. Jh. v. Chr.** · Herodot nennt die Dryoper von Asine bei Kardamyle. Die antike Stadt hier auf der Halbinsel wird mit dem messenischen Asine identifiziert. [227](https://www.perseus.tufts.edu/hopper/text?doc=Hdt.+8.73)
 
 **425 v. Chr.** · Die Angreifer von Pylos schicken einige Schiffe nach Asine. Das Holz brauchen sie zum Bau von Belagerungsgeräten. Der Bericht bei Thukydides lässt offen, wo die Schiffe ankerten und wer das Holz beschaffte. [31](https://beta.perseus.tufts.edu/urn:cts:greekLit:tlg0003.tlg001.perseus-grc2:4.13.1/)
 
@@ -138,7 +138,7 @@ Geh auf die Mole und dreh dich zur Stadt. Kleine Boote konnten hier anlegen. Gr�
 
 Die Karte Nr. 207 und zwei Hafenhandbücher geben Anhaltspunkte für Lage, Richtung und Länge. Das ältere Handbuch nennt etwa 183 Meter. Für die 1930er-Jahre orientiert sich die Länge am Stand von 1946. Breite und Höhen des Kais, Laternenform und Liegeplätze sind geschätzt.
 
-**1859** · Der alte Kai sollte nach genehmigten Plänen repariert und erweitert werden. Das Gesetz nennt auch die Reinigung des Hafens und eine Ufermauer. [271](https://api.et.gr/apiLAW/1/1859/520/pdf)
+**1859** · Der alte Kai sollte nach genehmigten Plänen repariert und erweitert werden. Das Gesetz nennt auch die Reinigung des Hafens und eine Ufermauer. [278](https://api.et.gr/apiLAW/1/1859/520/pdf)
 
 **1864–1867** · Britische Vermesser unter A. L. Mansell kartieren die Reede. Die 1867 veröffentlichte Karte trägt auch spätere Korrekturen. [4](https://commons.wikimedia.org/wiki/File:Admiralty_Chart_No_207_West_coast_of_Morea_%28Peloponnese%29_from_Kastro_Tornese_%28Chlemoutsi_castle%29_to_Venetico_%28Venetiko%29_including_Zakynthos,_Published_1867.jpg)
 
@@ -218,9 +218,9 @@ Auf dem Weg durch die Burg erinnert eine helle Steinsäule an einen gescheiterte
 
 Ein Kartenpunkt und die Umrisse auf der Aufnahme der Kulturbehörde bestimmen Lage und Proportionen. Die Höhe von rund 3,3 Metern ist geschätzt. Unsichere Inschriftenfelder bleiben ohne Namen. Der Kranz orientiert sich an einer Gedenkfeier.
 
-**Februar 1824** · Griechische Aufständische versuchen, die osmanisch besetzte Burg über Leitern einzunehmen. Trikoupis nennt den 28. Februar. Eine andere Lesart spricht für den 13. Februar. Deshalb ist nur der Monat angegeben. [26](https://www.gutenberg.org/files/38765/38765-h/38765-h.htm) [27](https://www.maniatakeion.gr/el/to-resalto-sto-kastro-thw-koronhs-p319.html) [236](http://okeanis.lib.puas.gr/xmlui/handle/123456789/927)
+**Februar 1824** · Griechische Aufständische versuchen, die osmanisch besetzte Burg über Leitern einzunehmen. Trikoupis nennt den 28. Februar. Eine andere Lesart spricht für den 13. Februar. Deshalb ist nur der Monat angegeben. [26](https://www.gutenberg.org/files/38765/38765-h/38765-h.htm) [27](https://www.maniatakeion.gr/el/to-resalto-sto-kastro-thw-koronhs-p319.html) [243](http://okeanis.lib.puas.gr/xmlui/handle/123456789/927)
 
-**Spätestens 1999** · Die Hochschularbeit von Koumanis, Filippidis und Vlachou beschreibt die weiße Marmorsäule. Das genaue Jahr ihrer Errichtung ist damit nicht geklärt. [236](http://okeanis.lib.puas.gr/xmlui/handle/123456789/927) [25](https://www.searchculture.gr/aggregator/edm/TAPA/000054-11631_20317)
+**Spätestens 1999** · Die Hochschularbeit von Koumanis, Filippidis und Vlachou beschreibt die weiße Marmorsäule. Das genaue Jahr ihrer Errichtung ist damit nicht geklärt. [243](http://okeanis.lib.puas.gr/xmlui/handle/123456789/927) [25](https://www.searchculture.gr/aggregator/edm/TAPA/000054-11631_20317)
 
 **9. April 2025** · Bilder der Feier zeigen den befestigten Vorplatz und die Bäume neben dem Denkmal. [28](https://www.messinialive.gr/timithike-sevasmo-kai-sygkinisi-istoriko-resalto-tis-koronis/)
 
@@ -232,9 +232,9 @@ Die Torbasis folgt einem Kartenumriss von etwa 7,5 × 5,8 Metern. Höhen und Gar
 
 **1833/34** · Beide Pläne von Coron zeigen im Verlauf der Mauer einen Baukörper. Daraus lässt sich keine frühe Datierung der heutigen Kapelle ableiten. [48](https://mdz-nbn-resolving.de/urn:nbn:de:bvb:12-bsb00161225-1) [49](https://mdz-nbn-resolving.de/urn:nbn:de:bvb:12-bsb00161226-7)
 
-**Ab 1918** · Die Klostergemeinschaft wird 1918 gegründet. Die Studie schreibt die Kapelle auf S. 129 dem Asketen, auf S. 161 den Nonnen zu. Baujahr und Bauleitung bleiben offen. [236](http://okeanis.lib.puas.gr/xmlui/handle/123456789/927) [253](https://koroni-messinias.gr/index.php/peri-koronhs/monastery-timiou-prodromos)
+**Ab 1918** · Die Klostergemeinschaft wird 1918 gegründet. Die Studie schreibt die Kapelle auf S. 129 dem Asketen, auf S. 161 den Nonnen zu. Baujahr und Bauleitung bleiben offen. [243](http://okeanis.lib.puas.gr/xmlui/handle/123456789/927) [260](https://koroni-messinias.gr/index.php/peri-koronhs/monastery-timiou-prodromos)
 
-**1999** · Die Beschreibung auf S. 160–161 belegt die kreuzförmige Torhalle und die Darstellungen der Taufe und der Platytera an den gegenüberliegenden Toren. [236](http://okeanis.lib.puas.gr/xmlui/handle/123456789/927)
+**1999** · Die Beschreibung auf S. 160–161 belegt die kreuzförmige Torhalle und die Darstellungen der Taufe und der Platytera an den gegenüberliegenden Toren. [243](http://okeanis.lib.puas.gr/xmlui/handle/123456789/927)
 
 **2008 und 2017** · Frontal verdecken sich zwei Kuppelpaare. An der Ostseite sitzen drei niedrigere, halbrund vorspringende Apsiden. [45](https://commons.wikimedia.org/wiki/File:Koroni_-_Kirche_des_Nonnenklosters.JPG) [44](https://commons.wikimedia.org/wiki/File:%CE%9C%CE%BF%CE%BD%CE%AE_%CE%A4%CE%B9%CE%BC%CE%AF%CE%BF%CF%85_%CE%A0%CF%81%CE%BF%CE%B4%CF%81%CF%8C%CE%BC%CE%BF%CF%85%2C_%CE%9A%CE%BF%CF%81%CF%8E%CE%BD%CE%B7_1902.jpg) [43](https://www.openstreetmap.org/way/616354426)
 
@@ -282,11 +282,11 @@ Die Dachlinien und den Gang haben wir mit fünf Fotos abgeglichen. Die Höhe der
 
 **1833/34** · Auf beiden Plänen knickt die Mauer im Südwesten mehrfach ab. Der Umriss belegt die älteren Vorsprünge. Er gibt keinen Aufschluss über die spätere Nutzung der Räume. [48](https://mdz-nbn-resolving.de/urn:nbn:de:bvb:12-bsb00161225-1) [49](https://mdz-nbn-resolving.de/urn:nbn:de:bvb:12-bsb00161226-7)
 
-**Überliefert 1999** · Die auf S. 164 abgedruckte Beschreibung nennt sechs Stufen abwärts, Ikonen an der Ostwand, etwa zehn Bänke und ein schwarz bedecktes Tischchen. Von kleinen Bücherschränken in den Ecken ist ebenfalls die Rede. [236](http://okeanis.lib.puas.gr/xmlui/handle/123456789/927)
+**Überliefert 1999** · Die auf S. 164 abgedruckte Beschreibung nennt sechs Stufen abwärts, Ikonen an der Ostwand, etwa zehn Bänke und ein schwarz bedecktes Tischchen. Von kleinen Bücherschränken in den Ecken ist ebenfalls die Rede. [243](http://okeanis.lib.puas.gr/xmlui/handle/123456789/927)
 
-**Blick zur Küste** · Fotios K. Litsas (abgedruckt auf S. 137–138) schreibt von einem kleinen Fenster und der Bucht von Zaga. Die Aussicht lässt sich von mehreren Gebäuden aus nachstellen. Sie allein verrät deshalb noch nicht die Lage dieses Raums. [136](https://www.maniatakeion.gr/el/ekdilwsi-stin-enwsi-antapokritwn-xenoy-typoy-elladas-sti-mnimi-toy-kathigiti-fwti-litsa-p10.html) [236](http://okeanis.lib.puas.gr/xmlui/handle/123456789/927)
+**Blick zur Küste** · Fotios K. Litsas (abgedruckt auf S. 137–138) schreibt von einem kleinen Fenster und der Bucht von Zaga. Die Aussicht lässt sich von mehreren Gebäuden aus nachstellen. Sie allein verrät deshalb noch nicht die Lage dieses Raums. [136](https://www.maniatakeion.gr/el/ekdilwsi-stin-enwsi-antapokritwn-xenoy-typoy-elladas-sti-mnimi-toy-kathigiti-fwti-litsa-p10.html) [243](http://okeanis.lib.puas.gr/xmlui/handle/123456789/927)
 
-**Angabe zum Aufgang** · Eine Steintreppe mit 13 Stufen führte dem Text zufolge auf die südöstliche Mauer. Die genaue Stelle bleibt offen. Der westliche Aufgang im Modell übernimmt die Zahl nur für den oberen Lauf und ergänzt weitere Stufen zum heutigen Geländeniveau. [236](http://okeanis.lib.puas.gr/xmlui/handle/123456789/927)
+**Angabe zum Aufgang** · Eine Steintreppe mit 13 Stufen führte dem Text zufolge auf die südöstliche Mauer. Die genaue Stelle bleibt offen. Der westliche Aufgang im Modell übernimmt die Zahl nur für den oberen Lauf und ergänzt weitere Stufen zum heutigen Geländeniveau. [243](http://okeanis.lib.puas.gr/xmlui/handle/123456789/927)
 
 **2017** · An den Fotos lässt sich die Reihenfolge der beiden Häuser ablesen. Auf den Ziegeln des hellen Baus sitzen Kreuze. Der zweite Bau hat mit Kalk verputzte und stellenweise verwitterte Wände. [61](https://commons.wikimedia.org/wiki/File:%CE%9C%CE%BF%CE%BD%CE%AE_%CE%A4%CE%B9%CE%BC%CE%AF%CE%BF%CF%85_%CE%A0%CF%81%CE%BF%CE%B4%CF%81%CF%8C%CE%BC%CE%BF%CF%85_%CE%9A%CE%BF%CF%81%CF%8E%CE%BD%CE%B7%CF%82_1913.jpg) [62](https://commons.wikimedia.org/wiki/File:%CE%9C%CE%BF%CE%BD%CE%AE_%CE%A4%CE%B9%CE%BC%CE%AF%CE%BF%CF%85_%CE%A0%CF%81%CE%BF%CE%B4%CF%81%CF%8C%CE%BC%CE%BF%CF%85%2C_%CE%9A%CE%BF%CF%81%CF%8E%CE%BD%CE%B7_1360.jpg) [63](https://commons.wikimedia.org/wiki/File:%CE%9A%CE%AC%CF%83%CF%84%CF%81%CE%BF_%CE%9A%CE%BF%CF%81%CF%8E%CE%BD%CE%B7%CF%82%2C_%CE%9C%CE%B5%CF%83%CF%83%CE%B7%CE%BD%CE%AF%CE%B1.jpg)
 
@@ -298,13 +298,13 @@ Unsere Lage folgt dem neueren Plan des Kulturministeriums. Der Grundriss mit Umk
 
 **Anfang des 16. Jahrhunderts** · Göyünç und Kiel nennen den Großwesir Hadım Ali Paşa als Stifter eines Bades und einer Schule. Göyünç bezieht sich auf das Register Nr. 953. Daraus geht kein genaues Baujahr hervor. [64](https://isamveri.org/pdfsbv/D00045/1972_1/1972_1_GOYUNCN.pdf#page=3) [65](https://islamansiklopedisi.org.tr/koron) [67](https://jfa.arch.metu.edu.tr/uploads/docs/sayilar/sayi-21-1-2/81-110.pdf#page=5)
 
-**1835** · Hauptmann Metaxas verzeichnet das Bad unter der Nummer 13. Sein Plan hält die Lage der Bauten entlang der alten Straßen fest. [237](https://nhmuseum.gr/en/departments/into-the-museum-s-collection/item/7618-plandecorontopographicalplanofkoronipeloponnesebycaptmetaxasoctober291835thedrawingbelongedtothepersonalcollectionofgeneralpetrosstlykoudis) [238](https://www.searchculture.gr/aggregator/edm/EIM/000042-354232?language=en)
+**1835** · Hauptmann Metaxas verzeichnet das Bad unter der Nummer 13. Sein Plan hält die Lage der Bauten entlang der alten Straßen fest. [244](https://nhmuseum.gr/en/departments/into-the-museum-s-collection/item/7618-plandecorontopographicalplanofkoronipeloponnesebycaptmetaxasoctober291835thedrawingbelongedtothepersonalcollectionofgeneralpetrosstlykoudis) [245](https://www.searchculture.gr/aggregator/edm/EIM/000042-354232?language=en)
 
 **1972** · Im Fotoarchiv ist das Motiv als „Hadim Ali Pasha H.“ beschriftet. Das H kann laut Archiv ein Bad oder einen Gasthof bezeichnen. Die Aufnahme belegt keine Verbindung zu den beiden Gewölben weiter östlich. [66](https://www.nit-istanbul.org/kielarchive/pictures.php?country=Greece&region=Morea%20(Koroni,%20Methoni,%20Pylos)) [65](https://islamansiklopedisi.org.tr/koron)
 
 **1999** · Am Weg nach Livadia heißen die Mauerreste „Χαμαμάκια“, kleine Bäder. Eine Beschreibung nennt Süßholz, Polei-Minze, wilde Kapern, Feigen und Wildbirnen. Auf dieser Liste beruht die Bepflanzung im Modell. [68](http://okeanis.lib.puas.gr/xmlui/handle/123456789/927)
 
-**Zwei Pläne** · Metaxas zeigt das Bad rund 30 Meter westlich des nördlichen Geschützturms. Nummer 6 im heutigen Plan bezeichnet eine Ruine etwa 55 bis 60 Meter vom Turm entfernt. Ob beide Pläne dieselben Mauern meinen, ist ungeklärt. [238](https://www.searchculture.gr/aggregator/edm/EIM/000042-354232?language=en) [113](https://castleroute.culture.gov.gr/wp-content/uploads/2025/11/Diktyo-Kastron-LOW.pdf#page=196) [68](http://okeanis.lib.puas.gr/xmlui/handle/123456789/927)
+**Zwei Pläne** · Metaxas zeigt das Bad rund 30 Meter westlich des nördlichen Geschützturms. Nummer 6 im heutigen Plan bezeichnet eine Ruine etwa 55 bis 60 Meter vom Turm entfernt. Ob beide Pläne dieselben Mauern meinen, ist ungeklärt. [245](https://www.searchculture.gr/aggregator/edm/EIM/000042-354232?language=en) [113](https://castleroute.culture.gov.gr/wp-content/uploads/2025/11/Diktyo-Kastron-LOW.pdf#page=196) [68](http://okeanis.lib.puas.gr/xmlui/handle/123456789/927)
 
 ## Unter dem Klosterhof
 
@@ -312,11 +312,11 @@ Unter dem linken Vorhof der Klosterkirche beschreibt Mourdokoutas einen großen 
 
 Diese Darstellung folgt einer schriftlichen Beschreibung. Wo die Treppe ansetzt, wie die Decke aussieht und wie viel Licht hereinfällt, bleibt offen. Der Zugang in der virtuellen Welt sagt nichts über eine Besuchserlaubnis vor Ort aus.
 
-**Herkunft** · Dimitrios Mourdokoutas hält das Bauwerk für venezianisch. Eine Bauinschrift oder einen Namen des Erbauers nennt er nicht. Sein Rundgang ist in der Studie von 1999 ab S. 151 abgedruckt. [236](http://okeanis.lib.puas.gr/xmlui/handle/123456789/927)
+**Herkunft** · Dimitrios Mourdokoutas hält das Bauwerk für venezianisch. Eine Bauinschrift oder einen Namen des Erbauers nennt er nicht. Sein Rundgang ist in der Studie von 1999 ab S. 151 abgedruckt. [243](http://okeanis.lib.puas.gr/xmlui/handle/123456789/927)
 
-**Maße** · S. 163 nennt 18 × 11 m Grundfläche und 5 m Höhe. Zwei Reihen mit je vier Bögen teilen den Raum in drei Bereiche. Die Öffnungen sind 1,75 m breit und ebenso hoch. [236](http://okeanis.lib.puas.gr/xmlui/handle/123456789/927) [73](https://nemertes.library.upatras.gr/bitstreams/25c8bf08-2e50-4298-aee4-0a1ba9ce9814/download#page=375)
+**Maße** · S. 163 nennt 18 × 11 m Grundfläche und 5 m Höhe. Zwei Reihen mit je vier Bögen teilen den Raum in drei Bereiche. Die Öffnungen sind 1,75 m breit und ebenso hoch. [243](http://okeanis.lib.puas.gr/xmlui/handle/123456789/927) [73](https://nemertes.library.upatras.gr/bitstreams/25c8bf08-2e50-4298-aee4-0a1ba9ce9814/download#page=375)
 
-**Im Sommer** · Wenn die Zisterne trocken war, hielten die Nonnen darin Nachtwachen. Mourdokoutas erzählt von den vielen Lichtern und dem Widerhall der Gesänge. Die Beleuchtung im Modell erinnert an diese Schilderung. [236](http://okeanis.lib.puas.gr/xmlui/handle/123456789/927)
+**Im Sommer** · Wenn die Zisterne trocken war, hielten die Nonnen darin Nachtwachen. Mourdokoutas erzählt von den vielen Lichtern und dem Widerhall der Gesänge. Die Beleuchtung im Modell erinnert an diese Schilderung. [243](http://okeanis.lib.puas.gr/xmlui/handle/123456789/927)
 
 ## Gewölbe am nördlichen Geschützturm
 
@@ -338,7 +338,7 @@ Die Zuordnung der drei Fotos beruht auf einer Gegenüberstellung mit den Abbildu
 
 **1685** · Die Belagerungsbilder zeigen am westlichen Ende der Akropolis einen runden Bau. Simou unterscheidet den späteren vierseitigen Bau an Position 24 und die höhere Geschützstellung 27. [75](https://nemertes.library.upatras.gr/bitstreams/25c8bf08-2e50-4298-aee4-0a1ba9ce9814/download#page=389) [73](https://nemertes.library.upatras.gr/bitstreams/25c8bf08-2e50-4298-aee4-0a1ba9ce9814/download#page=375)
 
-**Ortsbeschreibung** · Fotios K. Litsas beschreibt Reben auf dem westlichen Bollwerk und einen Rückzugsort zwischen den Weinstöcken. Die 1999 auf S. 138–139 abgedruckte Schilderung erlaubt keine sichere Zuordnung zu einer bestimmten Tür. [136](https://www.maniatakeion.gr/el/ekdilwsi-stin-enwsi-antapokritwn-xenoy-typoy-elladas-sti-mnimi-toy-kathigiti-fwti-litsa-p10.html) [236](http://okeanis.lib.puas.gr/xmlui/handle/123456789/927)
+**Ortsbeschreibung** · Fotios K. Litsas beschreibt Reben auf dem westlichen Bollwerk und einen Rückzugsort zwischen den Weinstöcken. Die 1999 auf S. 138–139 abgedruckte Schilderung erlaubt keine sichere Zuordnung zu einer bestimmten Tür. [136](https://www.maniatakeion.gr/el/ekdilwsi-stin-enwsi-antapokritwn-xenoy-typoy-elladas-sti-mnimi-toy-kathigiti-fwti-litsa-p10.html) [243](http://okeanis.lib.puas.gr/xmlui/handle/123456789/927)
 
 **August 2017** · Die Aufnahmen von C messier und die Ostansicht in Abb. 406 zeigen dieselbe Dachstaffel. Der Rundgang greift die unterschiedlichen Perspektiven auf. [75](https://nemertes.library.upatras.gr/bitstreams/25c8bf08-2e50-4298-aee4-0a1ba9ce9814/download#page=389)
 
@@ -350,9 +350,9 @@ Die Plattformen messen laut Simou etwa 19 m im Durchmesser und 26,5 × 19,5 m. D
 
 **Vor 1685** · Die Reste eines Ziegelgewölbes sprechen für einen älteren osmanischen Artillerieturm im Norden. Baujahr und Baumeister sind unbekannt. [76](https://nemertes.library.upatras.gr/bitstreams/25c8bf08-2e50-4298-aee4-0a1ba9ce9814/download#page=366) [69](https://nemertes.library.upatras.gr/bitstreams/25c8bf08-2e50-4298-aee4-0a1ba9ce9814/download#page=374)
 
-**1685** · Die Truppen von Francesco Morosini schießen während der Belagerung eine Bresche. Für 1690 zeigt das Modell eine mögliche Form dieser Lücke. Breite und Höhe der erhaltenen Teile sind unbekannt. [225](https://castleroute.culture.gov.gr/en/koroni/) [69](https://nemertes.library.upatras.gr/bitstreams/25c8bf08-2e50-4298-aee4-0a1ba9ce9814/download#page=374)
+**1685** · Die Truppen von Francesco Morosini schießen während der Belagerung eine Bresche. Für 1690 zeigt das Modell eine mögliche Form dieser Lücke. Breite und Höhe der erhaltenen Teile sind unbekannt. [232](https://castleroute.culture.gov.gr/en/koroni/) [69](https://nemertes.library.upatras.gr/bitstreams/25c8bf08-2e50-4298-aee4-0a1ba9ce9814/download#page=374)
 
-**Nach 1685 oder nach 1715** · Das Kulturministerium schreibt die heutige Form venezianischen Reparaturen nach 1685 zu. Simou hält eine Schließung der Bresche in der zweiten osmanischen Zeit nach 1715 für wahrscheinlicher. Das Modell folgt ihrer Deutung. [225](https://castleroute.culture.gov.gr/en/koroni/) [69](https://nemertes.library.upatras.gr/bitstreams/25c8bf08-2e50-4298-aee4-0a1ba9ce9814/download#page=374) [76](https://nemertes.library.upatras.gr/bitstreams/25c8bf08-2e50-4298-aee4-0a1ba9ce9814/download#page=366)
+**Nach 1685 oder nach 1715** · Das Kulturministerium schreibt die heutige Form venezianischen Reparaturen nach 1685 zu. Simou hält eine Schließung der Bresche in der zweiten osmanischen Zeit nach 1715 für wahrscheinlicher. Das Modell folgt ihrer Deutung. [232](https://castleroute.culture.gov.gr/en/koroni/) [69](https://nemertes.library.upatras.gr/bitstreams/25c8bf08-2e50-4298-aee4-0a1ba9ce9814/download#page=374) [76](https://nemertes.library.upatras.gr/bitstreams/25c8bf08-2e50-4298-aee4-0a1ba9ce9814/download#page=366)
 
 **Heutige Spuren** · Neben dem runden Turm ist in der hohen Wand eine Bogenöffnung sichtbar. Die dahinterliegende Struktur bleibt ungewiss. Die Form der Küste und die Beleuchtung ändern sich mit dem Standpunkt. [76](https://nemertes.library.upatras.gr/bitstreams/25c8bf08-2e50-4298-aee4-0a1ba9ce9814/download#page=366) [77](https://nemertes.library.upatras.gr/bitstreams/25c8bf08-2e50-4298-aee4-0a1ba9ce9814/download#page=403)
 
@@ -374,7 +374,7 @@ Die Position der Kante folgt zwei Luftbildern. Wo sich Schatten und Wasser nicht
 
 **1970 und 1971** · 1970 folgen der Auftrag zur Fertigstellung und die Freigabe von 800.000 Drachmen. Wann die Lücke ganz geschlossen war, bleibt offen. 1971 wird der Grundstein für das Gemeindeamt gelegt. Die geplante moderne Uferbeleuchtung steht noch aus. [96](https://laiki-viv.collectiveaccess.gr/index.php/Detail/objects/24590) [97](https://laiki-viv.collectiveaccess.gr/index.php/Detail/objects/24592) [98](https://laiki-viv.collectiveaccess.gr/index.php/Detail/objects/24615) [85](https://laiki-viv.collectiveaccess.gr/index.php/Detail/objects/24570)
 
-**Anfang der 1970er-Jahre** · Der Vorbau der Kirche Agios Dimitrios wird nach Perrotis Anfang der 1970er-Jahre erweitert. Im Modell von 1969 stehen am Platzeingang deshalb noch die drei älteren Bögen. [231](https://olympias.lib.uoi.gr/jspui/handle/123456789/40303)
+**Anfang der 1970er-Jahre** · Der Vorbau der Kirche Agios Dimitrios wird nach Perrotis Anfang der 1970er-Jahre erweitert. Im Modell von 1969 stehen am Platzeingang deshalb noch die drei älteren Bögen. [238](https://olympias.lib.uoi.gr/jspui/handle/123456789/40303)
 
 ## Die Terrasse des Parthenon
 
@@ -408,7 +408,7 @@ Als Arbeitsmaß dient eine Breite von 85 Zentimetern. Das Foto enthält keinen M
 
 **1949** · Kevin Andrews fotografiert die beiden Wappen gemeinsam. An der Unterkante fehlen Teile des Steins. [117](https://www.ascsa.edu.gr/uploads/media/ASCSA_Papers_Andrews_K_1949.pdf#page=19)
 
-**1999** · Eine Beschreibung verortet die Tafel rechts am Knick der Stufen von der Eleistria. Der Mauerverlauf und ein jüngerer Plan stützen die Zuordnung zur Südseite. [236](http://okeanis.lib.puas.gr/xmlui/handle/123456789/927) [119](https://nemertes.library.upatras.gr/bitstreams/25c8bf08-2e50-4298-aee4-0a1ba9ce9814/download#page=365)
+**1999** · Eine Beschreibung verortet die Tafel rechts am Knick der Stufen von der Eleistria. Der Mauerverlauf und ein jüngerer Plan stützen die Zuordnung zur Südseite. [243](http://okeanis.lib.puas.gr/xmlui/handle/123456789/927) [119](https://nemertes.library.upatras.gr/bitstreams/25c8bf08-2e50-4298-aee4-0a1ba9ce9814/download#page=365)
 
 ## Strom vom Hafen
 
@@ -458,11 +458,11 @@ Auf dem Weg zur Burg sieht man rechts drei spitze Bögen. Den entscheidenden Hin
 
 Die Zeichnung gibt die Form der Bögen und ihre Lage im Bild vor. Der Abstand von etwa 1,5 m zwischen den Pfeilern, die Geländehöhe und die Tiefe der Nischen sind Annahmen. Für die früheren Zeitstände übernehmen wir probeweise dieselbe Form.
 
-**Venezianische Zeit?** · Blouet ordnet das Tor und den Brunnen derselben venezianischen Bauzeit zu. Er nennt weder einen Baumeister noch ein Baujahr. [242](https://www.e-rara.ch/zut/content/titleinfo/2604635)
+**Venezianische Zeit?** · Blouet ordnet das Tor und den Brunnen derselben venezianischen Bauzeit zu. Er nennt weder einen Baumeister noch ein Baujahr. [249](https://www.e-rara.ch/zut/content/titleinfo/2604635)
 
 **Mai 1829** · Bory nennt die benachbarte „fontaine desséchée“. Der Brunnen führte bei diesem Besuch kein Wasser. Ob er danach wieder in Betrieb ging, ist unbekannt. [179](https://archive.org/details/bub_gb_Ftnx8uEQvI4C/page/n339/mode/1up) [177](https://archive.org/details/india.history.resource.100325/page/n50/mode/1up)
 
-**1831** · Auf Tafel 17 liegt in jeder Nische ein dunkles Rechteck. Es könnte eine Vertiefung oder eine Platte für einen Wasserauslass sein. Ein Wasserstrahl ist nicht zu sehen. [242](https://www.e-rara.ch/zut/content/titleinfo/2604635) [34](https://agorha.inha.fr/ark:/54721/7ccf287d-8d7e-4068-a9c3-0001cf49b875)
+**1831** · Auf Tafel 17 liegt in jeder Nische ein dunkles Rechteck. Es könnte eine Vertiefung oder eine Platte für einen Wasserauslass sein. Ein Wasserstrahl ist nicht zu sehen. [249](https://www.e-rara.ch/zut/content/titleinfo/2604635) [34](https://agorha.inha.fr/ark:/54721/7ccf287d-8d7e-4068-a9c3-0001cf49b875)
 
 **Später** · Für spätere Umbauten, eine Reparatur oder den Verlust der Brunnenwand haben wir bislang keinen datierten Beleg. [111](https://nemertes.library.upatras.gr/bitstreams/25c8bf08-2e50-4298-aee4-0a1ba9ce9814/download#page=377) [112](https://nemertes.library.upatras.gr/bitstreams/25c8bf08-2e50-4298-aee4-0a1ba9ce9814/download#page=386)
 
@@ -500,7 +500,7 @@ Die Lage ist auf wenige Meter angenähert. Die acht Reihen mit je acht Plätzen 
 
 **1830** · Der Leitfaden setzt 38 cm pro Platz an. Er beschreibt Sitzbretter aus Eiche, Schreibplatten aus Tannenholz, kleine drehbare Schilder und aufklappbare Halbkreise für den Leseunterricht. [135](https://midepth.gr/wp-content/uploads/2021/08/Τα-σχολικά-κτίρια-της-πρωτοβάθμιας-εκπαίδευσης-1821-1929-Ελένη-Καλαφάτη.pdf#page=321)
 
-**1835** · Im Plan von Hauptmann Metaxas steht die Schule als Nr. 10. Das Baujahr der Moschee und der Zeitpunkt ihres Verlusts bleiben offen. Die Form der Fenster und des Dachs ist ein Entwurf. [238](https://www.searchculture.gr/aggregator/edm/EIM/000042-354232?language=en) [242](https://www.e-rara.ch/zut/content/titleinfo/2604635)
+**1835** · Im Plan von Hauptmann Metaxas steht die Schule als Nr. 10. Das Baujahr der Moschee und der Zeitpunkt ihres Verlusts bleiben offen. Die Form der Fenster und des Dachs ist ein Entwurf. [245](https://www.searchculture.gr/aggregator/edm/EIM/000042-354232?language=en) [249](https://www.e-rara.ch/zut/content/titleinfo/2604635)
 
 ## Das Wohnhaus neben dem Magazin
 
@@ -510,9 +510,9 @@ Der Plan belegt die Lage und den abgewinkelten Grundriss. Stockwerke, Zimmer, Mo
 
 **Juni 1797** · Im Landhaus des Bey von Koroni fallen Castellan farbige Oberlichter, geschlossene Fensterläden und niedrige Polster auf. Diese Ausstattung ist ein Vergleich aus der Region. Das beschriebene Haus lag außerhalb der Festung. [175](https://archive.org/details/bub_gb_MGIhOboZJ9sC/page/n46/mode/1up)
 
-**1829 · gedruckt 1831** · Die französische Expedition beschreibt in den vornehmeren osmanischen Wohnhäusern von Koroni geschnitztes und bemaltes Holz sowie farbiges Glas. Auf der Originalseite kannst du die Textstelle zum Schmuck der Wohnhäuser vergrößern. [242](https://www.e-rara.ch/zut/content/titleinfo/2604635)
+**1829 · gedruckt 1831** · Die französische Expedition beschreibt in den vornehmeren osmanischen Wohnhäusern von Koroni geschnitztes und bemaltes Holz sowie farbiges Glas. Auf der Originalseite kannst du die Textstelle zum Schmuck der Wohnhäuser vergrößern. [249](https://www.e-rara.ch/zut/content/titleinfo/2604635)
 
-**1835** · Hauptmann Metaxas verzeichnet das Haus nördlich des Magazins Nr. 1. Die Legende erwähnt eine dort wohnende Familie. Im Plan öffnet sich links neben dem vorspringenden Flügel ein Hof. [238](https://www.searchculture.gr/aggregator/edm/EIM/000042-354232?language=en)
+**1835** · Hauptmann Metaxas verzeichnet das Haus nördlich des Magazins Nr. 1. Die Legende erwähnt eine dort wohnende Familie. Im Plan öffnet sich links neben dem vorspringenden Flügel ein Hof. [245](https://www.searchculture.gr/aggregator/edm/EIM/000042-354232?language=en)
 
 **Vergleichsstücke** · Für die Fenster stand ein Haus in Kalamata Pate. Auf einem klappbaren Gestell liegt ein flaches Kupfertablett. Solche niedrigen Tische und Kannen kennen wir aus anderen Sammlungen. [141](https://el.travelogues.gr/item.php?view=61222) [142](https://www.lemmth.gr/-/chalkina-diakosmemena-sinia-2006-2007) [143](https://repo.academyofathens.gr/archive/item/136068) [144](https://www.metmuseum.org/art/collection/search/444985)
 
@@ -522,15 +522,15 @@ Auf der Südseite, beim Grab von Maria Stathaki, führt eine Treppe zur Kapelle 
 
 Die Beschreibung nennt ungefähr zehn Steinstufen und eine Tiefe von etwa drei Metern. Die Raummaße, der genaue Verlauf der Treppe und die Form der Felsspalte sind angenähert. Der Vorplatz folgt Fotografien aus mehreren Jahren. Der ältere Bestand des Gartens und die Aufstellung der Büsten sind unsicher.
 
-**22. Januar 1897** · Die kirchliche Überlieferung verortet die Auffindung der Bildwerke im Fels unter der heutigen Kirche. Hier trägt eine kleine Kapelle den Namen Évresi, Auffindung. [234](https://mmess.gr/iera-proskinimata-messhnias/) [145](https://visit-pylos-nestor.gr/el/churches/panagia-elistria-koroni/)
+**22. Januar 1897** · Die kirchliche Überlieferung verortet die Auffindung der Bildwerke im Fels unter der heutigen Kirche. Hier trägt eine kleine Kapelle den Namen Évresi, Auffindung. [241](https://mmess.gr/iera-proskinimata-messhnias/) [145](https://visit-pylos-nestor.gr/el/churches/panagia-elistria-koroni/)
 
 **August 1930** · Die Zeitung beschreibt, wie aus dem Hang ein eingefriedeter Garten geworden war. Die erwähnte Zisterne östlich der Kirche lässt sich dem Trinkbrunnen im Garten nicht sicher zuordnen. [146](https://laiki-viv.collectiveaccess.gr/index.php/Detail/objects/50838) [147](https://laiki-viv.collectiveaccess.gr/index.php/Detail/objects/50842) [150](https://info.koroni.xyz/Eleistria.html)
 
-**1969 und 1994** · In der frühen Ansicht ist eine Büste von hinten sichtbar. Eine Nachricht von 1994 nennt die Büsten von Grigorios Bistis und Chrysostomos Daskalakis. Die Gesichter im Modell sind freie Entwürfe. [87](https://laiki-viv.collectiveaccess.gr/index.php/Detail/objects/24573) [148](https://laiki-viv.collectiveaccess.gr/index.php/Detail/objects/24865) [248](https://koroni.xyz/koroni-360-eleistria/)
+**1969 und 1994** · In der frühen Ansicht ist eine Büste von hinten sichtbar. Eine Nachricht von 1994 nennt die Büsten von Grigorios Bistis und Chrysostomos Daskalakis. Die Gesichter im Modell sind freie Entwürfe. [87](https://laiki-viv.collectiveaccess.gr/index.php/Detail/objects/24573) [148](https://laiki-viv.collectiveaccess.gr/index.php/Detail/objects/24865) [255](https://koroni.xyz/koroni-360-eleistria/)
 
-**Ortsstudie 1999** · Die dort abgedruckte Schilderung von Dimitrios Mourdoukoutas führt hinab in die Kapelle. Vor der Felsspalte erwähnt er ein Gitter und eine Öllampe. Das Datum des beschriebenen Rundgangs ist unbekannt. [236](http://okeanis.lib.puas.gr/xmlui/handle/123456789/927) [145](https://visit-pylos-nestor.gr/el/churches/panagia-elistria-koroni/)
+**Ortsstudie 1999** · Die dort abgedruckte Schilderung von Dimitrios Mourdoukoutas führt hinab in die Kapelle. Vor der Felsspalte erwähnt er ein Gitter und eine Öllampe. Das Datum des beschriebenen Rundgangs ist unbekannt. [243](http://okeanis.lib.puas.gr/xmlui/handle/123456789/927) [145](https://visit-pylos-nestor.gr/el/churches/panagia-elistria-koroni/)
 
-**Fotografien des Untergeschosses** · Drei undatierte Aufnahmen verbinden die Treppe und den Schachbrettboden mit dem hellen Gitter, der Felsspalte und dem Kreuz neben der Nische. [154](https://koroni-messinias.gr/images/template-content/PanagEle%20Pic6.jpg) [155](https://koroni-messinias.gr/images/template-content/PanagEle%20Pic7.jpg) [156](https://koroni-messinias.gr/images/template-content/PanagEle%20Pic8.jpg) [235](https://koroni-messinias.gr/index.php/peri-koronhs/eklisia-panagias-ths-eleistrias)
+**Fotografien des Untergeschosses** · Drei undatierte Aufnahmen verbinden die Treppe und den Schachbrettboden mit dem hellen Gitter, der Felsspalte und dem Kreuz neben der Nische. [154](https://koroni-messinias.gr/images/template-content/PanagEle%20Pic6.jpg) [155](https://koroni-messinias.gr/images/template-content/PanagEle%20Pic7.jpg) [156](https://koroni-messinias.gr/images/template-content/PanagEle%20Pic8.jpg) [242](https://koroni-messinias.gr/index.php/peri-koronhs/eklisia-panagias-ths-eleistrias)
 
 **2014–2025** · Vergleiche den Garten vor dem Glockenturm mit der älteren Ansicht. Ein Foto von 2014 zeigt noch die hohe Palme. Auf neueren Bildern sieht man einen niedrigen Palmfarn im runden Beet und zwei Büsten an der Treppe. Der Zeitpunkt der Neupflanzung ist offen. [151](https://eleistria.koroni.xyz/) [152](https://peloponnes.eu/burg-und-kloster-koroni/) [153](https://rodopipress.gr/i-panagia-eleistria-tis-koronis-ena-monadiko-proskynima-tis-peloponnisou/)
 
@@ -558,7 +558,7 @@ Den Umriss liefert der Plan. Die Raumaufteilung und die verbliebenen Pritschen v
 
 **1828–1830** · In Pylos nutzte man drei Räume eines Lagers als Hospital. Für Koroni ist die Reparatur eines Kasernendachs überliefert. Ob es sich um die Kaserne Nr. 7 handelte, bleibt offen. [162](https://aristomenismessinios.blogspot.com/2017/04/blog-post_71.html)
 
-**1835** · Vergleiche die Nr. 8 mit der ehemaligen Kaserne Nr. 7 und dem kleinen Pulvermagazin Nr. 15 an der östlichen Zitadellenmauer. Die Nummern entsprechen dem Plan von Metaxas. [238](https://www.searchculture.gr/aggregator/edm/EIM/000042-354232?language=en) [120](https://nemertes.library.upatras.gr/bitstreams/25c8bf08-2e50-4298-aee4-0a1ba9ce9814/download#page=364)
+**1835** · Vergleiche die Nr. 8 mit der ehemaligen Kaserne Nr. 7 und dem kleinen Pulvermagazin Nr. 15 an der östlichen Zitadellenmauer. Die Nummern entsprechen dem Plan von Metaxas. [245](https://www.searchculture.gr/aggregator/edm/EIM/000042-354232?language=en) [120](https://nemertes.library.upatras.gr/bitstreams/25c8bf08-2e50-4298-aee4-0a1ba9ce9814/download#page=364)
 
 ## Das T-förmige Haus des Kommandanten
 
@@ -566,9 +566,9 @@ Im südlichen Zimmer fällt Licht auf den Schreibtisch und ein Lämpchen mit vie
 
 Der Grundriss und die Nutzung stützen sich auf das Kartenblatt. Die Räume, der Vorratskeller und die Möbel sind ein Entwurf. Die Objekte aus Museen und dem Testament gehörten nach heutigem Kenntnisstand nicht nachweislich in dieses Haus.
 
-**1835** · Hier wohnte laut Legende der Offizier, der die Abteilung der Garnison befehligte. Das frühere Hospital steht rund 128 Meter weiter westlich. [238](https://www.searchculture.gr/aggregator/edm/EIM/000042-354232?language=en)
+**1835** · Hier wohnte laut Legende der Offizier, der die Abteilung der Garnison befehligte. Das frühere Hospital steht rund 128 Meter weiter westlich. [245](https://www.searchculture.gr/aggregator/edm/EIM/000042-354232?language=en)
 
-**18. April 1838** · Ein Testament aus Koroni nennt Truhen, Geschirr, Flaschen, Bettzeug und einen vierflammigen Messinggegenstand. Das gab die Anregung für die Leuchte. Für ihre Form stand ein Stück aus Metsovo Pate. [263](https://olympias.lib.uoi.gr/jspui/handle/123456789/30949) [163](https://www.searchculture.gr/aggregator/edm/TositsasFoundation/000040-63557)
+**18. April 1838** · Ein Testament aus Koroni nennt Truhen, Geschirr, Flaschen, Bettzeug und einen vierflammigen Messinggegenstand. Das gab die Anregung für die Leuchte. Für ihre Form stand ein Stück aus Metsovo Pate. [270](https://olympias.lib.uoi.gr/jspui/handle/123456789/30949) [163](https://www.searchculture.gr/aggregator/edm/TositsasFoundation/000040-63557)
 
 **Zum Vergleich** · Die Tischbeine orientieren sich an einem Schreibtisch aus Nafplio. Einen tragbaren Schreibkasten ähnlicher Form bewahrt das Benaki-Museum auf. [164](https://nhmuseum.gr/en/departments/into-the-museum-s-collection/item/5414-woodenwriting-tablethatioanniskapodistriasfirstgovernorofgreeceusedduringhisstayinnafplio) [165](https://21objectsreveal.benaki.org/work/forito-grafio-tou-lordou-byron)
 
@@ -578,9 +578,9 @@ Drei Häuser, drei Hinweise aus der Legende des Stadtplans. In den Häusern Nr. 
 
 Alle drei Zimmer, ihre Türen, Fenster und Gegenstände sind als historische Möglichkeiten eingerichtet. Die Einträge liefern keine Baujahre oder Namen der Familien.
 
-**1835** · Die neu gebildete Gemeinde Kolonides hatte ihren Sitz in Kollonis, dem heutigen Koroni. Deshalb zeigt der Entwurf in Nr. 5 ein mögliches Gemeindezimmer. Die Zuordnung bleibt unsicher. [263](https://olympias.lib.uoi.gr/jspui/handle/123456789/30949) [238](https://www.searchculture.gr/aggregator/edm/EIM/000042-354232?language=en)
+**1835** · Die neu gebildete Gemeinde Kolonides hatte ihren Sitz in Kollonis, dem heutigen Koroni. Deshalb zeigt der Entwurf in Nr. 5 ein mögliches Gemeindezimmer. Die Zuordnung bleibt unsicher. [270](https://olympias.lib.uoi.gr/jspui/handle/123456789/30949) [245](https://www.searchculture.gr/aggregator/edm/EIM/000042-354232?language=en)
 
-**1836–1862** · Ein Blick auf die Testamente von Koroni erklärt die niedrigen Tische. Sie heißen in den Quellen „ταβλία“. Wie diese Möbel genau in den Zimmern standen, ist unbekannt. [263](https://olympias.lib.uoi.gr/jspui/handle/123456789/30949)
+**1836–1862** · Ein Blick auf die Testamente von Koroni erklärt die niedrigen Tische. Sie heißen in den Quellen „ταβλία“. Wie diese Möbel genau in den Zimmern standen, ist unbekannt. [270](https://olympias.lib.uoi.gr/jspui/handle/123456789/30949)
 
 ## Zwei Türme, zwei verschiedene Gewölbe
 
@@ -592,11 +592,11 @@ Das Modell orientiert sich am Schnitt und am Wiederherstellungsvorschlag von Xen
 
 **Obere Plattform** · Eine Außentreppe über den westlichen Anbauten führte zu den oberen Stellungen. Sieben Öffnungen fächern sich zum Feld hin auf. Eine weitere Nische im Nordwesten bleibt in der Rekonstruktion geschlossen. [167](https://nemertes.library.upatras.gr/bitstreams/25c8bf08-2e50-4298-aee4-0a1ba9ce9814/download#page=400) [70](https://nemertes.library.upatras.gr/bitstreams/25c8bf08-2e50-4298-aee4-0a1ba9ce9814/download#page=369)
 
-**1835 · Nr. 16** · Westlich des Turms führt eine Freitreppe über einen Saal mit zwei Gurtbögen. Simou verbindet den Umbau des Zugangs mit einem Pulvermagazin der zweiten venezianischen Herrschaft. Metaxas verzeichnet hier 1835 die Nr. 16. Welcher Raum und welches Stockwerk als Magazin dienten, geht aus seinem Plan nicht hervor. [238](https://www.searchculture.gr/aggregator/edm/EIM/000042-354232?language=en) [166](https://nemertes.library.upatras.gr/bitstreams/25c8bf08-2e50-4298-aee4-0a1ba9ce9814/download#page=368)
+**1835 · Nr. 16** · Westlich des Turms führt eine Freitreppe über einen Saal mit zwei Gurtbögen. Simou verbindet den Umbau des Zugangs mit einem Pulvermagazin der zweiten venezianischen Herrschaft. Metaxas verzeichnet hier 1835 die Nr. 16. Welcher Raum und welches Stockwerk als Magazin dienten, geht aus seinem Plan nicht hervor. [245](https://www.searchculture.gr/aggregator/edm/EIM/000042-354232?language=en) [166](https://nemertes.library.upatras.gr/bitstreams/25c8bf08-2e50-4298-aee4-0a1ba9ce9814/download#page=368)
 
 **1931–1937** · Auf einer Aufnahme von 1931 ist der Nordturm noch aufrecht zu sehen. Der Reisebericht von 1937 erwähnt vier Lichtöffnungen an einem Mittelpfeiler. Diese Beschreibung passt zum südlichen Turm mit seinem gemeinsamen oberen Lichtschacht. [168](https://www.searchculture.gr/aggregator/edm/ASCSA/000065-%3A50945) [169](https://laiki-viv.collectiveaccess.gr/index.php/Detail/objects/29273) [72](https://nemertes.library.upatras.gr/bitstreams/25c8bf08-2e50-4298-aee4-0a1ba9ce9814/download#page=397)
 
-**1944** · Beim Abzug sprengten deutsche Truppen das Munitionslager. Vom nördlichen Turm blieben vor allem der westliche Mauerbogen und große Bruchstücke. Die heutige Ansicht zeigt den zerstörten Zustand. [228](https://www.academia.edu/3636159/The_Fortifications_of_Messenia_from_Byzantium_to_the_Modern_Greek_State_in_Greek_) [225](https://castleroute.culture.gov.gr/en/koroni/) [227](https://www.academia.edu/111720540/SIMOU_X_2023_Ottoman_fortification_works_at_Koroni_castle_Messenia_Greece_1500_1685_) [167](https://nemertes.library.upatras.gr/bitstreams/25c8bf08-2e50-4298-aee4-0a1ba9ce9814/download#page=400)
+**1944** · Beim Abzug sprengten deutsche Truppen das Munitionslager. Vom nördlichen Turm blieben vor allem der westliche Mauerbogen und große Bruchstücke. Die heutige Ansicht zeigt den zerstörten Zustand. [235](https://www.academia.edu/3636159/The_Fortifications_of_Messenia_from_Byzantium_to_the_Modern_Greek_State_in_Greek_) [232](https://castleroute.culture.gov.gr/en/koroni/) [234](https://www.academia.edu/111720540/SIMOU_X_2023_Ottoman_fortification_works_at_Koroni_castle_Messenia_Greece_1500_1685_) [167](https://nemertes.library.upatras.gr/bitstreams/25c8bf08-2e50-4298-aee4-0a1ba9ce9814/download#page=400)
 
 ## Fischer im Lampenschein
 
@@ -626,7 +626,7 @@ Die Zelte, ihre Ausstattung und die Skizze auf dem Tisch sind frei gestaltet. Di
 
 **1831–1836** · Der Atlas zeigt den Taygetos über dem Golf oben auf Tafel XX. Die Bildunterschrift und das Verzeichnis nennen Abbildung 1. Im späteren Reisebericht steht Abbildung 2. Der Bildtitel und die Darstellung von Kalamata auf der unteren Hälfte klären den Widerspruch. [178](https://archive.org/details/india.history.resource.100325/page/n51/mode/1up) [180](https://archive.org/details/bub_gb_Ftnx8uEQvI4C/page/n341/mode/1up)
 
-**1835** · Der Plan von Hauptmann Metaxas verzeichnet Häuser und öffentliche Gebäude innerhalb der Mauern. In dieser späteren Ansicht lässt sich die Schule in der einstigen Moschee betreten. [237](https://nhmuseum.gr/en/departments/into-the-museum-s-collection/item/7618-plandecorontopographicalplanofkoronipeloponnesebycaptmetaxasoctober291835thedrawingbelongedtothepersonalcollectionofgeneralpetrosstlykoudis)
+**1835** · Der Plan von Hauptmann Metaxas verzeichnet Häuser und öffentliche Gebäude innerhalb der Mauern. In dieser späteren Ansicht lässt sich die Schule in der einstigen Moschee betreten. [244](https://nhmuseum.gr/en/departments/into-the-museum-s-collection/item/7618-plandecorontopographicalplanofkoronipeloponnesebycaptmetaxasoctober291835thedrawingbelongedtothepersonalcollectionofgeneralpetrosstlykoudis)
 
 ## Ta Vrachakia · Die blauen Balkone
 
@@ -688,7 +688,7 @@ Vergleiche die Ansicht von der Straße mit den Quellen. Das Modell zeigt die Fas
 
 Die Lage der Treppe ergibt sich aus drei schrägen Ansichten und einem Foto von vorn. Die Breite von etwa 10,4 m und die sieben Stufen sind Modellmaße. Die genaue Innenaufteilung fehlt.
 
-**8. Mai 2019** · Das erste Haus östlich des Parthenon hat fünf Bögen. Wer vom Kai auf die Front schaut, sieht links eine schmale Tür, dann zwei Fenster, den Eingang von Roses und rechts noch ein Fenster. [196](https://koroni-guide.gr/roses-καφέ-μπαρ-κρητικάκη-νικολέτα/) [211](https://commons.wikimedia.org/wiki/File:20190508_232_koroni.jpg)
+**8. Mai 2019** · Das erste Haus östlich des Parthenon hat fünf Bögen. Wer vom Kai auf die Front schaut, sieht links eine schmale Tür, dann zwei Fenster, den Eingang von Roses und rechts noch ein Fenster. [201](https://koroni-guide.gr/roses-καφέ-μπαρ-κρητικάκη-νικολέτα/) [216](https://commons.wikimedia.org/wiki/File:20190508_232_koroni.jpg)
 
 ## Mikro Briki · Das hellblaue Haus
 
@@ -696,7 +696,7 @@ Vergleiche die Ansicht von der Straße mit den Quellen. Das Modell zeigt die Fas
 
 Die Öffnungen folgen zwei Fotoperspektiven. Die Hofseite und die Tiefe der Fenster sind angenähert. Der Durchgang in der Mitte ist für den Spaziergang breiter angelegt als im Foto.
 
-**8. Mai 2019** · Auf dem Foto vom 8. Mai 2019 steht der Name an der schwarzen Tafel links der Holztür. Rechts von der Ladentür hängen drei Zähler. An der östlichen Tür war damals «ΕΝΟΙΚΙΑΖΕΤΑΙ» zu lesen. Das bedeutet „zu vermieten“. [212](https://commons.wikimedia.org/wiki/File:20190508_236_koroni.jpg)
+**8. Mai 2019** · Auf dem Foto vom 8. Mai 2019 steht der Name an der schwarzen Tafel links der Holztür. Rechts von der Ladentür hängen drei Zähler. An der östlichen Tür war damals «ΕΝΟΙΚΙΑΖΕΤΑΙ» zu lesen. Das bedeutet „zu vermieten“. [217](https://commons.wikimedia.org/wiki/File:20190508_236_koroni.jpg)
 
 ## Kafe Ouzeri · Der blaue Vorbau
 
@@ -704,7 +704,7 @@ Vergleiche die Ansicht von der Straße mit den Quellen. Das Modell zeigt die Fas
 
 Das Holzdach und die Pfosten vor dem Haus folgen der Straßenansicht. Die Höhe der Dachkante ist geschätzt. Die Rückseite und die Räume fehlen im Bild.
 
-**8. Mai 2019** · Neben der Natursteinwand liegen zwei blaue Rundbögen. Auf der Tafel steht 2019 «ΚΑΦΕ – ΟΥΖΕΡΙ» und klein die Zahl 1930. Der eigentliche Name ist verdeckt. Das Baujahr lässt sich aus dieser Zahl nicht ableiten. [213](https://commons.wikimedia.org/wiki/File:20190508_237_koroni.jpg)
+**8. Mai 2019** · Neben der Natursteinwand liegen zwei blaue Rundbögen. Auf der Tafel steht 2019 «ΚΑΦΕ – ΟΥΖΕΡΙ» und klein die Zahl 1930. Der eigentliche Name ist verdeckt. Das Baujahr lässt sich aus dieser Zahl nicht ableiten. [218](https://commons.wikimedia.org/wiki/File:20190508_237_koroni.jpg)
 
 ## Palios Kagkelarios · Taverne neben Dodoni
 
@@ -712,9 +712,9 @@ Vergleiche die Ansicht von der Straße mit den Quellen. Das Modell zeigt die Fas
 
 Der Eintrag des Gewerbevereins zeigt ein blaues Holzschild mit einem gemalten Boot. Wir haben es an die Wand neben der Tür gesetzt. Der genaue Platz ist unbekannt. Das Restaurant am Rathaus ist in einer anderen Konzertankündigung belegt.
 
-**8. Mai 2019** · Hinter den Sonnenschirmen ist der Name auf der Menütafel lesbar. [214](https://commons.wikimedia.org/wiki/File:20190508_238_koroni.jpg)
+**8. Mai 2019** · Hinter den Sonnenschirmen ist der Name auf der Menütafel lesbar. [219](https://commons.wikimedia.org/wiki/File:20190508_238_koroni.jpg)
 
-**27. August 2017** · Rechts im Foto, vor der Fassade der Eisdiele, steht die helle Tafel der Taverne. Vom Fest im August 2017 ist überliefert, dass die Musik zwischen den beiden Lokalen spielte. [201](https://newsmessinia.blogspot.com/2017/08/blog-post_205.html) [202](https://koroni-guide.gr/ψαροταβέρνα-παλιός-καγκελάριος/) [199](https://www.ticketservices.gr/event/koroni-festival-classic-concert/) [214](https://commons.wikimedia.org/wiki/File:20190508_238_koroni.jpg)
+**27. August 2017** · Rechts im Foto, vor der Fassade der Eisdiele, steht die helle Tafel der Taverne. Vom Fest im August 2017 ist überliefert, dass die Musik zwischen den beiden Lokalen spielte. [206](https://newsmessinia.blogspot.com/2017/08/blog-post_205.html) [207](https://koroni-guide.gr/ψαροταβέρνα-παλιός-καγκελάριος/) [204](https://www.ticketservices.gr/event/koroni-festival-classic-concert/) [219](https://commons.wikimedia.org/wiki/File:20190508_238_koroni.jpg)
 
 ## Zorbas Grill · Schild von 2009
 
@@ -722,7 +722,7 @@ Vergleiche die Ansicht von der Straße mit den Quellen. Das Modell zeigt die Fas
 
 Die Tafel hängt im Entwurf etwa 2,15 m über dem Gehweg. Der Baukörper ist aus einem unabhängigen Gebäudeumriss abgeleitet. Wo genau das Schild am Haus befestigt war, bleibt auf etwa drei bis fünf Meter unsicher.
 
-**8. Oktober 2009** · Am 8. Oktober 2009 fotografierte Rauenstein das grüne Schild. Unter dem gelben Schriftzug ΨΗΣΤΑΡΙΑ tanzt eine dunkle Figur im weißen Oval. Gegenüber am Wasser ist der Name noch einmal zu sehen. [203](https://koroni-guide.gr/en/zorbas-grill-athanasios-topizopoulos/) [215](https://commons.wikimedia.org/wiki/File:Koroni%2C_harborside.jpg)
+**8. Oktober 2009** · Am 8. Oktober 2009 fotografierte Rauenstein das grüne Schild. Unter dem gelben Schriftzug ΨΗΣΤΑΡΙΑ tanzt eine dunkle Figur im weißen Oval. Gegenüber am Wasser ist der Name noch einmal zu sehen. [208](https://koroni-guide.gr/en/zorbas-grill-athanasios-topizopoulos/) [220](https://commons.wikimedia.org/wiki/File:Koroni%2C_harborside.jpg)
 
 ## Versus · Café und Bar am Meer
 
@@ -730,7 +730,7 @@ Vergleiche die Ansicht von der Straße mit den Quellen. Das Modell zeigt die Fas
 
 Die Beschriftung übernimmt Name und Farben. Größe, Position und die benachbarten Fenster sind Vorschläge. Der Lagepunkt ist für das Auffinden des Straßenabschnitts gedacht.
 
-**2020–2022** · Die veröffentlichte GPS-Position liegt nahe der Häuserfront am Kai. Fotos zeigen einen steinernen Pfeiler und helle Sitzmöbel. Die genaue Tür ist unbekannt. Die Lage kann um fünf Meter oder mehr abweichen. [205](https://koroni-guide.gr/versus-καφέ-μπαρ-κυριοπούλου-ιωάν-σταυρούλ/) [204](https://www.enjoysa.gr/portfolio-items/versus-cafe-bar/)
+**2020–2022** · Die veröffentlichte GPS-Position liegt nahe der Häuserfront am Kai. Fotos zeigen einen steinernen Pfeiler und helle Sitzmöbel. Die genaue Tür ist unbekannt. Die Lage kann um fünf Meter oder mehr abweichen. [210](https://koroni-guide.gr/versus-καφέ-μπαρ-κυριοπούλου-ιωάν-σταυρούλ/) [209](https://www.enjoysa.gr/portfolio-items/versus-cafe-bar/)
 
 ## Kaggelarios am Rathaus · Restaurant und Konzertsaal
 
@@ -738,31 +738,31 @@ Geh die Stufen hinauf. Durch die offen stehende Tür siehst du die Tische und hi
 
 Die Fassade ist im Modell rund 8,3 m breit. Für die Türlage am Kai bleiben mindestens vier Meter Spielraum. Die Tiefe des Saals und seine Einrichtung sind frei ergänzt. Für das Baujahr, den Baumeister und die Abfolge der Umbauten fehlen Belege.
 
-**2016–2017** · Kalamata IN veröffentlicht die Aufnahme mit dem Boot. Im Mai 2017 kündigt das Festival ein Konzert im Saal an. Das Bild selbst kann älter sein. [197](https://kalamatain.gr/new/psaromezedopolio-kagkelarios/) [200](https://newsmessinia.blogspot.com/2017/05/koroni-concert-on-20-may-at-kagelarios.html)
+**2016–2017** · Kalamata IN veröffentlicht die Aufnahme mit dem Boot. Im Mai 2017 kündigt das Festival ein Konzert im Saal an. Das Bild selbst kann älter sein. [202](https://kalamatain.gr/new/psaromezedopolio-kagkelarios/) [205](https://newsmessinia.blogspot.com/2017/05/koroni-concert-on-20-may-at-kagelarios.html)
 
-**5. November 2021** · Die fünf Stufen, der flache Giebel und das kleine Boot folgen Aufnahmen aus zwei Bildserien. Die Konzertankündigung von 2021 nennt den Saal neben dem Rathaus. Die Taverne an der Eisdiele liegt weiter westlich. [197](https://kalamatain.gr/new/psaromezedopolio-kagkelarios/) [198](https://www.enjoysa.gr/portfolio-items/καγγελάριος-εστιατόριο/) [199](https://www.ticketservices.gr/event/koroni-festival-classic-concert/) [200](https://newsmessinia.blogspot.com/2017/05/koroni-concert-on-20-may-at-kagelarios.html)
+**5. November 2021** · Die fünf Stufen, der flache Giebel und das kleine Boot folgen Aufnahmen aus zwei Bildserien. Die Konzertankündigung von 2021 nennt den Saal neben dem Rathaus. Die Taverne an der Eisdiele liegt weiter westlich. [202](https://kalamatain.gr/new/psaromezedopolio-kagkelarios/) [203](https://www.enjoysa.gr/portfolio-items/καγγελάριος-εστιατόριο/) [204](https://www.ticketservices.gr/event/koroni-festival-classic-concert/) [205](https://newsmessinia.blogspot.com/2017/05/koroni-concert-on-20-may-at-kagelarios.html)
 
 ## Bäckerei Savvas · Östlich der Synantisi
 
-Vergleiche die Ansicht von der Straße mit den Quellen. Das Modell zeigt die Fassade. Der Innenraum ist noch nicht erfasst.
+Blicke vom Kirchplatz in den Laden und gehe bis zur Theke. Die Auslagen folgen den veröffentlichten Fotos.
 
 Das Verbandsfoto zeigt den Blick durch die Scheibe. Die gekühlten Auslagen und die Torten folgen dem Bild. Tiefe des Raums, Brotregale, Rücksprung der Fassade und Breite der Markise sind Annäherungen.
 
-**1. Juli 2020** · Ein Bild im Eintrag des Ortsverbands zeigt hinter der Glasfront links die gebogene Theke und rechts die Kühlvitrine mit Torten darauf. Das ist das Datum des Eintrags. [207](https://koroni-guide.gr/αρτοζαχαροπλαστείο-σάββας-τσουκάτο/)
+**1. Juli 2020** · Ein Bild im Eintrag des Ortsverbands zeigt hinter der Glasfront links die gebogene Theke und rechts die Kühlvitrine mit Torten darauf. Das ist das Datum des Eintrags. [212](https://koroni-guide.gr/αρτοζαχαροπλαστείο-σάββας-τσουκάτο/)
 
-**7. Juli 2022** · Vom Kirchplatz aus liegt gleich neben dem Kaffeehaus die Bäckerei. Über dem Schild SAVVAS ist auf der Aufnahme von 2022 am Balkon das Schild der Polizei zu erkennen. [206](https://beneas13.blogspot.com/2022/07/blog-post_8.html) [207](https://koroni-guide.gr/αρτοζαχαροπλαστείο-σάββας-τσουκάτο/)
+**7. Juli 2022** · Vom Kirchplatz aus liegt gleich neben dem Kaffeehaus die Bäckerei. Über dem Schild SAVVAS ist auf der Aufnahme von 2022 am Balkon das Schild der Polizei zu erkennen. [211](https://beneas13.blogspot.com/2022/07/blog-post_8.html) [212](https://koroni-guide.gr/αρτοζαχαροπλαστείο-σάββας-τσουκάτο/)
 
 ## To Athinaikon · Balkon über der Konditorei
 
-Vergleiche die Ansicht von der Straße mit den Quellen. Das Modell zeigt die Fassade. Der Innenraum ist noch nicht erfasst.
+Blicke vom Kirchplatz in den Laden und gehe bis zur Theke. Die Auslagen folgen den veröffentlichten Fotos.
 
 In der Karte ist die Gasse rund acht Meter breit. Aus der Fotoperspektive lassen sich unter Annahmen zur Höhe nur rund vier Meter ableiten. Die Einrichtung folgt Aufnahmen von 2015 und einer 2020 veröffentlichten Fotostrecke. Wandverlauf, Abstände und Warenangebot sind angenähert.
 
-**1. Oktober 2015** · Die Metadaten des Innenfotos nennen diesen Tag. Hinter der gebogenen Theke erkennt man die blauen Bögen. Rechts steht eine eigene Vitrine mit Gebäck. [208](https://athinaikon.koroni.xyz/)
+**1. Oktober 2015** · Die Metadaten des Innenfotos nennen diesen Tag. Hinter der gebogenen Theke erkennt man die blauen Bögen. Rechts steht eine eigene Vitrine mit Gebäck. [213](https://athinaikon.koroni.xyz/)
 
-**Juli 2020** · Der Berufsverband veröffentlicht Aufnahmen von der roten Eingangstür, der Auslage und dem Boden mit schwarzen Dreiecken. [209](https://koroni-guide.gr/ζαχαροπλαστείο-το-αθηναϊκόν-χαράλαμ/)
+**Juli 2020** · Der Berufsverband veröffentlicht Aufnahmen von der roten Eingangstür, der Auslage und dem Boden mit schwarzen Dreiecken. [214](https://koroni-guide.gr/ζαχαροπλαστείο-το-αθηναϊκόν-χαράλαμ/)
 
-**7. Juli 2022** · Fünf geschwungene Konsolen tragen den dunklen Balkon über den roten Fensterrahmen. Die Fassade folgt Fotos von 2022. Das Bild von 2019 zeigt den Zugang zur Gasse vom Kai her. [206](https://beneas13.blogspot.com/2022/07/blog-post_8.html) [209](https://koroni-guide.gr/ζαχαροπλαστείο-το-αθηναϊκόν-χαράλαμ/) [208](https://athinaikon.koroni.xyz/) [216](https://commons.wikimedia.org/wiki/File:20190508_231_koroni.jpg)
+**7. Juli 2022** · Fünf geschwungene Konsolen tragen den dunklen Balkon über den roten Fensterrahmen. Die Fassade folgt Fotos von 2022. Das Bild von 2019 zeigt den Zugang zur Gasse vom Kai her. [211](https://beneas13.blogspot.com/2022/07/blog-post_8.html) [214](https://koroni-guide.gr/ζαχαροπλαστείο-το-αθηναϊκόν-χαράλαμ/) [213](https://athinaikon.koroni.xyz/) [221](https://commons.wikimedia.org/wiki/File:20190508_231_koroni.jpg)
 
 ## Hotel Diana · Die Gasse zum Hafen
 
@@ -770,7 +770,27 @@ Vergleiche die Ansicht von der Straße mit den Quellen. Das Modell zeigt die Fas
 
 Das Frontfoto des Hotels und der Straßenblick stimmen in den Hauptmerkmalen überein. Die Position der Tür ist geschätzt. Die Gasse ist im Modell vermutlich erheblich breiter als vor Ort.
 
-**7. Juli 2022** · Zwei Rundbogenfenster rahmen den rechteckigen Eingang ein. Die roten Buchstaben stehen senkrecht. Auf dem Foto vom Kai sieht man rechts die Ecke am Anfang der Gasse. [210](https://dianahotel-koroni.gr/el/) [206](https://beneas13.blogspot.com/2022/07/blog-post_8.html) [217](https://commons.wikimedia.org/wiki/File:20190508_231_koroni.jpg)
+**7. Juli 2022** · Zwei Rundbogenfenster rahmen den rechteckigen Eingang ein. Die roten Buchstaben stehen senkrecht. Auf dem Foto vom Kai sieht man rechts die Ecke am Anfang der Gasse. [215](https://dianahotel-koroni.gr/el/) [211](https://beneas13.blogspot.com/2022/07/blog-post_8.html) [222](https://commons.wikimedia.org/wiki/File:20190508_231_koroni.jpg)
+
+## Kiari Deli · Öl und Wein an der Perikli Ralli
+
+Suche am Fuß der Treppe die zwei Holztüren unter dem Balkon. Gehe durch die rechte hinein und blicke nach rechts zu den Auslagen.
+
+Die Form der Öffnungen folgt den Fotos. Maße und Tiefe des Verkaufsraums sind geschätzt. Weinregal, Kisten, gemusterte Fliesen und Tresen verbinden unterschiedliche Aufnahmejahre.
+
+**25. Mai 2018** · Ein Foto des Verkaufsraums zeigt hinter dem Tresen vier Drahtleuchten und die Weinfächer. Ein Detailbild zeigt die Schrägstellung der Holzkisten. [196](https://metomati.gr/κιάρι-στην-κορώνη-σημαίνει-ξάστερο-φω/)
+
+**2. Juli 2020** · Der Gewerbeverein veröffentlicht die Frontansicht mit beiden offenen Türen. Durch die rechte Tür sieht man die schrägen Holzkästen. [197](https://koroni-guide.gr/en/kiari-deli-traditional-products-ioannis-dionysopoulos/)
+
+**2017–2026** · Auf dem Straßenfoto vom 5. August 2017 sind ganz rechts die dunkle Tafel und die geschwungenen Balkonstützen zu sehen. Die Fassade gehört zu Kiari. In der Reportage von 2026 wird der Laden ab 10:50 beschrieben. [196](https://metomati.gr/κιάρι-στην-κορώνη-σημαίνει-ξάστερο-φω/) [197](https://koroni-guide.gr/en/kiari-deli-traditional-products-ioannis-dionysopoulos/) [198](https://www.youtube.com/watch?v=xHga_b2kDpM&t=650s) [223](https://commons.wikimedia.org/wiki/File:%CE%9A%CE%BF%CF%81%CF%8E%CE%BD%CE%B7_1323.jpg)
+
+## Poikilma · Handarbeit · Lage geschätzt
+
+Gehe an den bestickten Tüchern vorbei. Im Modell liegt der Laden hinter der nächsten Tür. Achte auf die kleinen blauen Augen und die Olivenzweige auf den Brillenetuis.
+
+Der Bericht nennt keine genaue Tür. Lage, Fassade und Einrichtung sind ein Entwurf. Die Markierung dient nur der Orientierung im Modell.
+
+**August 2026 · Veröffentlichung** · Ab 09:27 führt der Reisebericht zu Katerinas Handarbeiten. Genannt werden Ketten und Brillenetuis. Wenige Türen entfernt besuchen die Reisenden Kiari. Eine Händlerliste bestätigt den Namen Poikilma für Koroni. [199](https://www.youtube.com/watch?v=xHga_b2kDpM&t=567s) [200](https://kokkosammou.gr/find-a-store/) [224](https://commons.wikimedia.org/wiki/File:%CE%9A%CE%BF%CF%81%CF%8E%CE%BD%CE%B7_1323.jpg)
 
 ## Das Haus Paraponiaris
 
@@ -778,13 +798,13 @@ Wo die Perikli Ralli den Molos-Platz erreicht, trägt eine Reihe von fünf Böge
 
 Im Vergleich von oben siehst du die Öffnung im Dach. Das äußere Volumen ist am kartierten Hausumriss orientiert. Für die Höhen und die Trümmer gibt es hier kein Aufmaß. Unter den fünf Bögen kannst du entlanglaufen. 2012 und 2017 kannst du auch das Café betreten. Die Theke und die rückwärtigen Wände sind frei ergänzt, die private Wohnung ist ausgespart. Letzter Bildbeleg vom 20. November 2026.
 
-**19. Jahrhundert** · Das griechische Amtsblatt beschreibt ein Beispiel regionaler Wohnarchitektur mit neoklassizistischen Elementen. Das genaue Baujahr und die Ausführenden bleiben offen. [267](https://api.et.gr/apiFEK/2/1988/540/pdf#page=2)
+**19. Jahrhundert** · Das griechische Amtsblatt beschreibt ein Beispiel regionaler Wohnarchitektur mit neoklassizistischen Elementen. Das genaue Baujahr und die Ausführenden bleiben offen. [274](https://api.et.gr/apiFEK/2/1988/540/pdf#page=2)
 
-**11. Juli 1988** · Der Schutzbeschluss führt das Haus unter Α.3. Das ebenfalls geschützte Haus Tarsouli liegt gegenüber. [267](https://api.et.gr/apiFEK/2/1988/540/pdf#page=2)
+**11. Juli 1988** · Der Schutzbeschluss führt das Haus unter Α.3. Das ebenfalls geschützte Haus Tarsouli liegt gegenüber. [274](https://api.et.gr/apiFEK/2/1988/540/pdf#page=2)
 
-**Vor dem Brand** · Fotografien zeigen die Abfolge der Fenster, die Ladentüren und den Balkon. Das Modell überträgt diesen früheren Zustand versuchsweise auf 2012. [268](https://www.documentonews.gr/article/thlipsi-gia-tin-tragodia-orgi-gia-tin-kratiki-egkataleipsi/) [270](https://www.messinialive.gr/karvelas-i-topiki-koinonia-tis-koronis-den-antechei-allo-amesa-epanaschediasmos-gia-pyrosvestiki-ekav-perifereiako-iatreio/)
+**Vor dem Brand** · Fotografien zeigen die Abfolge der Fenster, die Ladentüren und den Balkon. Das Modell überträgt diesen früheren Zustand versuchsweise auf 2012. [275](https://www.documentonews.gr/article/thlipsi-gia-tin-tragodia-orgi-gia-tin-kratiki-egkataleipsi/) [277](https://www.messinialive.gr/karvelas-i-topiki-koinonia-tis-koronis-den-antechei-allo-amesa-epanaschediasmos-gia-pyrosvestiki-ekav-perifereiako-iatreio/)
 
-**19. und 20. November 2026** · Ein Brand zerstört Dach und Innenräume. Auf den Fotos vom Folgetag stehen die Arkaden und große Teile der Außenmauern. Der Dachrand ist geschwärzt. [269](https://www.messinialive.gr/paranaloma-tou-pyros-neoklasiko-ktirio-stin-koroni-kaigetai-oloscheros-spiti-kai-katastima/) [270](https://www.messinialive.gr/karvelas-i-topiki-koinonia-tis-koronis-den-antechei-allo-amesa-epanaschediasmos-gia-pyrosvestiki-ekav-perifereiako-iatreio/) [268](https://www.documentonews.gr/article/thlipsi-gia-tin-tragodia-orgi-gia-tin-kratiki-egkataleipsi/)
+**19. und 20. November 2026** · Ein Brand zerstört Dach und Innenräume. Auf den Fotos vom Folgetag stehen die Arkaden und große Teile der Außenmauern. Der Dachrand ist geschwärzt. [276](https://www.messinialive.gr/paranaloma-tou-pyros-neoklasiko-ktirio-stin-koroni-kaigetai-oloscheros-spiti-kai-katastima/) [277](https://www.messinialive.gr/karvelas-i-topiki-koinonia-tis-koronis-den-antechei-allo-amesa-epanaschediasmos-gia-pyrosvestiki-ekav-perifereiako-iatreio/) [275](https://www.documentonews.gr/article/thlipsi-gia-tin-tragodia-orgi-gia-tin-kratiki-egkataleipsi/)
 
 ## Das Haus Tarsouli-Axelou
 
@@ -792,15 +812,15 @@ Fünf Bögen säumen den Gang im Erdgeschoss. Die Holztreppe verbindet das Zwisc
 
 Grundlage ist die Bauaufnahme von 2017/18. Der Maßstab folgt den Plänen. Die absolute Lage im Ort ist um einige Meter unsicher. Beschädigte Böden sind für den Rundgang geschlossen. Risse, Fenster und Farben sind angenähert, die Einrichtung ist frei ergänzt. Der virtuelle Rundgang sagt nichts über die aktuelle Zugänglichkeit oder Standsicherheit vor Ort aus.
 
-**1886** · Nach Auskunft der Gemeinde ließ die Familie Tarsouli das Haus in diesem Jahr errichten. Der Maler Michail Axelos lebte und arbeitete hier. [264](https://dspace.lib.ntua.gr/xmlui/handle/123456789/55421) [265](https://www.tharrosnews.gr/2026/11/sto-leader-i-apokatastasi-tou-istorikou-archontikou-tarsouli-axelou-stin-koroni/)
+**1886** · Nach Auskunft der Gemeinde ließ die Familie Tarsouli das Haus in diesem Jahr errichten. Der Maler Michail Axelos lebte und arbeitete hier. [271](https://dspace.lib.ntua.gr/xmlui/handle/123456789/55421) [272](https://www.tharrosnews.gr/2026/11/sto-leader-i-apokatastasi-tou-istorikou-archontikou-tarsouli-axelou-stin-koroni/)
 
-**1988 und 1991** · Am 11. Juli 1988 stellt Kulturministerin Melina Mercouri das Haus unter Denkmalschutz. Drei Jahre später schenken es Nikolaos Tarsoulis und Anna Axelou-Kontomati der Gemeinde. [264](https://dspace.lib.ntua.gr/xmlui/handle/123456789/55421) [265](https://www.tharrosnews.gr/2026/11/sto-leader-i-apokatastasi-tou-istorikou-archontikou-tarsouli-axelou-stin-koroni/) [267](https://api.et.gr/apiFEK/2/1988/540/pdf#page=2)
+**1988 und 1991** · Am 11. Juli 1988 stellt Kulturministerin Melina Mercouri das Haus unter Denkmalschutz. Drei Jahre später schenken es Nikolaos Tarsoulis und Anna Axelou-Kontomati der Gemeinde. [271](https://dspace.lib.ntua.gr/xmlui/handle/123456789/55421) [272](https://www.tharrosnews.gr/2026/11/sto-leader-i-apokatastasi-tou-istorikou-archontikou-tarsouli-axelou-stin-koroni/) [274](https://api.et.gr/apiFEK/2/1988/540/pdf#page=2)
 
-**2017–2018** · Architekturstudierende der Technischen Universität Athen messen das Haus auf. Die Pläne zeigen eine Ebene auf 2,86 m und die Wohnung mit neun Zimmern auf 4,98 m über dem Erdgeschoss. [264](https://dspace.lib.ntua.gr/xmlui/handle/123456789/55421)
+**2017–2018** · Architekturstudierende der Technischen Universität Athen messen das Haus auf. Die Pläne zeigen eine Ebene auf 2,86 m und die Wohnung mit neun Zimmern auf 4,98 m über dem Erdgeschoss. [271](https://dspace.lib.ntua.gr/xmlui/handle/123456789/55421)
 
-**Februar 2022** · Kapelios dokumentiert die Schäden. Die Grundfläche des Erdgeschosses umfasst 124,86 m² geschlossenen Raum und 42,45 m² Arkadengang. Teile des Hauses dienen als Ausstellungsräume. [264](https://dspace.lib.ntua.gr/xmlui/handle/123456789/55421)
+**Februar 2022** · Kapelios dokumentiert die Schäden. Die Grundfläche des Erdgeschosses umfasst 124,86 m² geschlossenen Raum und 42,45 m² Arkadengang. Teile des Hauses dienen als Ausstellungsräume. [271](https://dspace.lib.ntua.gr/xmlui/handle/123456789/55421)
 
-**5. November 2026** · Die Gemeinde will eine Studie zur Sanierung und weiteren Nutzung finanzieren lassen. Der Bericht bestätigt keine abgeschlossene Restaurierung. [265](https://www.tharrosnews.gr/2026/11/sto-leader-i-apokatastasi-tou-istorikou-archontikou-tarsouli-axelou-stin-koroni/)
+**5. November 2026** · Die Gemeinde will eine Studie zur Sanierung und weiteren Nutzung finanzieren lassen. Der Bericht bestätigt keine abgeschlossene Restaurierung. [272](https://www.tharrosnews.gr/2026/11/sto-leader-i-apokatastasi-tou-istorikou-archontikou-tarsouli-axelou-stin-koroni/)
 
 ## Vom Gelübde zum Wiederaufbau
 
@@ -808,33 +828,33 @@ Agios Charalambos war nacheinander eine katholische Kirche, eine Moschee und ein
 
 Für San Rocco zeigen wir einen möglichen Zustand der lateinischen Kirche um 1690. Wann genau die Weihe stattfand, bleibt offen. Der frühere Altar, die Gebetsnische und die Kanzel der Moschee sind Entwürfe. Die orthodoxe Einrichtung folgt der Zeichnung von 1898 und einer Liste von 1849. Vergleiche aus derselben Perspektive den Brandschaden 2012, das Gerüst 2017 und die erneuerte Kirche. Beim Brand sind der Dacheinsturz, die stehen gebliebenen Wände und die Ikonenwand aus Beton belegt. Die Verteilung der Trümmer und die Ausstattung nach der Reparatur sind Entwürfe. Die Zeitschicht Ende 2012 enthält außerdem das Haus Paraponiaris mit intaktem Dach.
 
-**1689 und 1698** · Das Kulturministerium datiert San Rocco auf 1689. Die lateinische Inschrift auf der Empore nennt auch 1698. Nach der Lesung von Ladas, Benetatos-Kiousis und Perrotis danken die venezianischen Soldaten in diesem Jahr dem heiligen Rochus für die Rettung der Stadt vor der Pest. [225](https://castleroute.culture.gov.gr/en/koroni/) [251](https://www.aol-apothetirio.com/files/original/1/3274/f1c2a44bae677bae1cff104e7900e10e.pdf) [257](https://www.academia.edu/105212827/)
+**1689 und 1698** · Das Kulturministerium datiert San Rocco auf 1689. Die lateinische Inschrift auf der Empore nennt auch 1698. Nach der Lesung von Ladas, Benetatos-Kiousis und Perrotis danken die venezianischen Soldaten in diesem Jahr dem heiligen Rochus für die Rettung der Stadt vor der Pest. [232](https://castleroute.culture.gov.gr/en/koroni/) [258](https://www.aol-apothetirio.com/files/original/1/3274/f1c2a44bae677bae1cff104e7900e10e.pdf) [264](https://www.academia.edu/105212827/)
 
-**Nach 1715** · Die Osmanen nutzen das Gebäude als Moschee. Am Ort des Minaretts steht heute der Glockenturm. Die Höhe des früheren Minaretts ist im Modell frei gewählt. [225](https://castleroute.culture.gov.gr/en/koroni/) [253](https://koroni-messinias.gr/index.php/peri-koronhs/monastery-timiou-prodromos)
+**Nach 1715** · Die Osmanen nutzen das Gebäude als Moschee. Am Ort des Minaretts steht heute der Glockenturm. Die Höhe des früheren Minaretts ist im Modell frei gewählt. [232](https://castleroute.culture.gov.gr/en/koroni/) [260](https://koroni-messinias.gr/index.php/peri-koronhs/monastery-timiou-prodromos)
 
-**21. Oktober 1828** · Perrotis datiert die orthodoxe Weihe durch Bischof Joseph von Androusa auf diesen Tag. Auf dem Plan von 1835 trägt die ehemalige Moschee die Nr. 4 und dient als Kirche. [257](https://www.academia.edu/105212827/) [260](https://eleftheriaonline.gr/stiles/apopseis/item/352716-apo-ton-san-rocco-ston-agio-xaralampo-ena-ergo-apokatastasis) [238](https://www.searchculture.gr/aggregator/edm/EIM/000042-354232?language=en)
+**21. Oktober 1828** · Perrotis datiert die orthodoxe Weihe durch Bischof Joseph von Androusa auf diesen Tag. Auf dem Plan von 1835 trägt die ehemalige Moschee die Nr. 4 und dient als Kirche. [264](https://www.academia.edu/105212827/) [267](https://eleftheriaonline.gr/stiles/apopseis/item/352716-apo-ton-san-rocco-ston-agio-xaralampo-ena-ergo-apokatastasis) [245](https://www.searchculture.gr/aggregator/edm/EIM/000042-354232?language=en)
 
-**12. April 1849** · Im Testament Nr. 922 vermacht der Burgpriester Konstantinos Oikonomou–Ieropsaltis seiner Pfarrkirche ein Evangelienbuch, ein Altartuch, liturgische Gefäße, einen silbernen Asteriskos, einen silbernen Kommunionlöffel, Tücher und eine Lanze. Ob diese Stücke 1898 noch vorhanden waren, wissen wir nicht. Schau dir den kleinen Bügel über dem Teller an. Das ist der Asteriskos. [263](https://olympias.lib.uoi.gr/jspui/handle/123456789/30949)
+**12. April 1849** · Im Testament Nr. 922 vermacht der Burgpriester Konstantinos Oikonomou–Ieropsaltis seiner Pfarrkirche ein Evangelienbuch, ein Altartuch, liturgische Gefäße, einen silbernen Asteriskos, einen silbernen Kommunionlöffel, Tücher und eine Lanze. Ob diese Stücke 1898 noch vorhanden waren, wissen wir nicht. Schau dir den kleinen Bügel über dem Teller an. Das ist der Asteriskos. [270](https://olympias.lib.uoi.gr/jspui/handle/123456789/30949)
 
-**1857** · Die bisherigen Friedhöfe bei Agios Dimitrios und Agios Charalambos werden bei der Burgkirche zusammengeführt. [260](https://eleftheriaonline.gr/stiles/apopseis/item/352716-apo-ton-san-rocco-ston-agio-xaralampo-ena-ergo-apokatastasis)
+**1857** · Die bisherigen Friedhöfe bei Agios Dimitrios und Agios Charalambos werden bei der Burgkirche zusammengeführt. [267](https://eleftheriaonline.gr/stiles/apopseis/item/352716-apo-ton-san-rocco-ston-agio-xaralampo-ena-ergo-apokatastasis)
 
-**August 1898** · Georgios Lambakis skizziert den Raum und schreibt die Inschrift ab. Auf dem Blatt stehen die beiden Jahreszahlen neben den römischen Ziffern. [250](https://www.aol-apothetirio.com/items/show/3274) [251](https://www.aol-apothetirio.com/files/original/1/3274/f1c2a44bae677bae1cff104e7900e10e.pdf)
+**August 1898** · Georgios Lambakis skizziert den Raum und schreibt die Inschrift ab. Auf dem Blatt stehen die beiden Jahreszahlen neben den römischen Ziffern. [257](https://www.aol-apothetirio.com/items/show/3274) [258](https://www.aol-apothetirio.com/files/original/1/3274/f1c2a44bae677bae1cff104e7900e10e.pdf)
 
 **6. Februar 1969** · Die Lokalzeitung Nestor berichtet von einer jährlichen Totenfeier in Agios Charalambos. Die Kerzen im Modell erinnern an diese Nutzung der Kirche als Ort des Gedenkens. [85](https://laiki-viv.collectiveaccess.gr/index.php/Detail/objects/24570)
 
 **1972** · Auf dem Bild von Machiel Kiel erkennt man den hellen Putz, das Ziegeldach und das breite Geländer am Turm. In der vermauerten Fensterrose bleibt nur eine kleine Öffnung. [39](https://www.nit-istanbul.org/kielarchive/pictures.php?country=Greece&region=Morea%20(Koroni,%20Methoni,%20Pylos))
 
-**25. November 2012** · Feuer zerstört die Ausstattung. Das Dach stürzt ein. Die Außenmauern und das Templon aus Beton bleiben stehen. Noch 2014 schildert ein Besucher den Verfall. [257](https://www.academia.edu/105212827/) [258](https://www.tharrosnews.gr/2014/06/εκπέμπει-sos-ο-ιστορικός-ναός-του-α/) [259](https://www.orthodoxianewsagency.gr/enories/ξαναγιεννέται-ο-ι-ν-αγ-χαραλάμπους-κο/)
+**25. November 2012** · Feuer zerstört die Ausstattung. Das Dach stürzt ein. Die Außenmauern und das Templon aus Beton bleiben stehen. Noch 2014 schildert ein Besucher den Verfall. [264](https://www.academia.edu/105212827/) [265](https://www.tharrosnews.gr/2014/06/εκπέμπει-sos-ο-ιστορικός-ναός-του-α/) [266](https://www.orthodoxianewsagency.gr/enories/ξαναγιεννέται-ο-ι-ν-αγ-χαραλάμπους-κο/)
 
-**11. August 2017** · Eine Fotografie zeigt die offene Kirche, das Gerüst an der Ikonenwand und die Balken am Ostgiebel. Im Modell sind die sichtbaren Teile nachgebildet. Der Verlauf der Streben hinter der Wand und die Menge des Schutts sind geschätzt. [218](https://commons.wikimedia.org/wiki/File:%CE%9D%CE%B1%CF%8C%CF%82_%CE%91%CE%B3%CE%AF%CE%BF%CF%85_%CE%A7%CE%B1%CF%81%CE%B1%CE%BB%CE%AC%CE%BC%CF%80%CE%BF%CF%85%2C_%CE%9A%CE%BF%CF%81%CF%8E%CE%BD%CE%B7_1922.jpg) [259](https://www.orthodoxianewsagency.gr/enories/ξαναγιεννέται-ο-ι-ν-αγ-χαραλάμπους-κο/)
+**11. August 2017** · Eine Fotografie zeigt die offene Kirche, das Gerüst an der Ikonenwand und die Balken am Ostgiebel. Im Modell sind die sichtbaren Teile nachgebildet. Der Verlauf der Streben hinter der Wand und die Menge des Schutts sind geschätzt. [225](https://commons.wikimedia.org/wiki/File:%CE%9D%CE%B1%CF%8C%CF%82_%CE%91%CE%B3%CE%AF%CE%BF%CF%85_%CE%A7%CE%B1%CF%81%CE%B1%CE%BB%CE%AC%CE%BC%CF%80%CE%BF%CF%85%2C_%CE%9A%CE%BF%CF%81%CF%8E%CE%BD%CE%B7_1922.jpg) [266](https://www.orthodoxianewsagency.gr/enories/ξαναγιεννέται-ο-ι-ν-αγ-χαραλάμπους-κο/)
 
 **2. August 2018** · Im Hintergrund einer Klosteraufnahme ist die Westfassade schon vom Putz befreit. Das große Rundfenster ist offen. Der Glockenturm trägt noch die breite Plattform. [37](https://commons.wikimedia.org/wiki/File:%CE%97_%CE%99%CE%B5%CF%81%CE%AC_%CE%9C%CE%BF%CE%BD%CE%AE_%CF%84%CE%BF%CF%85_%CE%A4%CE%B9%CE%BC%CE%AF%CE%BF%CF%85_%CE%A0%CF%81%CE%BF%CE%B4%CF%81%CF%8C%CE%BC%CE%BF%CF%85_%CE%B5%CE%BD%CF%84%CF%8C%CF%82_%CF%84%CE%BF%CF%85_%CE%9A%CE%AC%CF%83%CF%84%CF%81%CE%BF%CF%85_%CF%84%CE%B7%CF%82_%CE%9A%CE%BF%CF%81%CF%8E%CE%BD%CE%B7%CF%82.jpg)
 
 **14. August 2021** · Auf der Aufnahme von PLAKLE sind Metallstäbe im Rundfenster zu erkennen. Die Plattform am Glockenstuhl ist schmaler geworden. Das Foto belegt einen Zwischenstand der Arbeiten. [38](https://commons.wikimedia.org/wiki/File:%CE%9D%CE%B1%CF%8C%CF%82_%CE%91%CE%B3%CE%AF%CE%BF%CF%85_%CE%A7%CE%B1%CF%81%CE%AC%CE%BB%CE%B1%CE%BC%CF%80%CE%BF%CF%85%CF%82_%281689%29.jpg)
 
-**2017–2026** · Die Freunde der Burg bringen die Instandsetzung unter Aufsicht der Altertümerbehörde voran. Perrotis nennt ein Dach von 220 Quadratmetern, Mauerwerk, Turm, Türen, Altar und Boden. Im April 2026 berichtet er noch über laufende Arbeiten, auch an sechs Ikonen. [259](https://www.orthodoxianewsagency.gr/enories/ξαναγιεννέται-ο-ι-ν-αγ-χαραλάμπους-κο/) [260](https://eleftheriaonline.gr/stiles/apopseis/item/352716-apo-ton-san-rocco-ston-agio-xaralampo-ena-ergo-apokatastasis)
+**2017–2026** · Die Freunde der Burg bringen die Instandsetzung unter Aufsicht der Altertümerbehörde voran. Perrotis nennt ein Dach von 220 Quadratmetern, Mauerwerk, Turm, Türen, Altar und Boden. Im April 2026 berichtet er noch über laufende Arbeiten, auch an sechs Ikonen. [266](https://www.orthodoxianewsagency.gr/enories/ξαναγιεννέται-ο-ι-ν-αγ-χαραλάμπους-κο/) [267](https://eleftheriaonline.gr/stiles/apopseis/item/352716-apo-ton-san-rocco-ston-agio-xaralampo-ena-ergo-apokatastasis)
 
-**19. November 2026** · Ein Bericht dokumentiert die Spende für die Bestuhlung. Ein gesichertes Datum für die vollständige Wiedereröffnung geht daraus nicht hervor. [261](https://www.gazzetta.gr/plus/2587868/syllogos-koronis-politismos-klironomia-synergasia-gia-ton-iero-nao-agioy-haralampoys)
+**19. November 2026** · Ein Bericht dokumentiert die Spende für die Bestuhlung. Ein gesichertes Datum für die vollständige Wiedereröffnung geht daraus nicht hervor. [268](https://www.gazzetta.gr/plus/2587868/syllogos-koronis-politismos-klironomia-synergasia-gia-ton-iero-nao-agioy-haralampoys)
 
 ## Steinkirche in der Gasse
 
@@ -842,9 +862,9 @@ Unterhalb der kleinen Kuppel öffnen sich Bögen zum Vorhof. Von der höher gele
 
 Die Lage folgt der Karte. Abstände und Schmuck der Bögen, die Innenausstattung und die Raumhöhe sind angenähert.
 
-**August 1898** · Im Verzeichnis von Lambakis steht Agios Georgios unter den Kirchen des Ortes. Die Erwähnung belegt keine bestimmte Bauform. [250](https://www.aol-apothetirio.com/items/show/3274) [251](https://www.aol-apothetirio.com/files/original/1/3274/f1c2a44bae677bae1cff104e7900e10e.pdf)
+**August 1898** · Im Verzeichnis von Lambakis steht Agios Georgios unter den Kirchen des Ortes. Die Erwähnung belegt keine bestimmte Bauform. [257](https://www.aol-apothetirio.com/items/show/3274) [258](https://www.aol-apothetirio.com/files/original/1/3274/f1c2a44bae677bae1cff104e7900e10e.pdf)
 
-**Fotovorlagen** · Die Aufnahmen Nr. 110 und 269 zeigen den Vorhof und die Apsis von gegenüberliegenden Seiten. Sie helfen, den Raum zwischen Turm und Kirche einzuordnen. [255](https://churches.koroni.xyz/) [254](https://koroni-messhnias.webnode.gr/i-poli/)
+**Fotovorlagen** · Die Aufnahmen Nr. 110 und 269 zeigen den Vorhof und die Apsis von gegenüberliegenden Seiten. Sie helfen, den Raum zwischen Turm und Kirche einzuordnen. [262](https://churches.koroni.xyz/) [261](https://koroni-messhnias.webnode.gr/i-poli/)
 
 ## Agios Nikolaos über den Dächern
 
@@ -852,17 +872,17 @@ Die helle Fassade, das rote Kuppeldach und der seitliche Turm sind auch vom Hafe
 
 Die Höhe des Kirchplatzes von rund 36 Metern schätzen wir aus drei Ansichten vom Hafen. Für den Innenraum fehlt eine vollständige Aufnahme. Die Möblierung und die Form des Chorraums sind Vorschläge.
 
-**16. Dezember 1698** · Perrotis zitiert ein venezianisches Besitzverzeichnis. Damals gehörten der Kirche 42 Olivenbäume. Welche Mauern von damals noch stehen, ist offen. [263](https://olympias.lib.uoi.gr/jspui/handle/123456789/30949)
+**16. Dezember 1698** · Perrotis zitiert ein venezianisches Besitzverzeichnis. Damals gehörten der Kirche 42 Olivenbäume. Welche Mauern von damals noch stehen, ist offen. [270](https://olympias.lib.uoi.gr/jspui/handle/123456789/30949)
 
-**27. August 1857** · Die Inschrift der Nikolausikone nennt die Brüder Diamanteon aus Longa als Stifter. Sie ist mit „Π. Γ. Ζωγράφου“ signiert. Die Inschrift datiert das Bild. Das Baujahr der heutigen Kirche bleibt offen. [263](https://olympias.lib.uoi.gr/jspui/handle/123456789/30949)
+**27. August 1857** · Die Inschrift der Nikolausikone nennt die Brüder Diamanteon aus Longa als Stifter. Sie ist mit „Π. Γ. Ζωγράφου“ signiert. Die Inschrift datiert das Bild. Das Baujahr der heutigen Kirche bleibt offen. [270](https://olympias.lib.uoi.gr/jspui/handle/123456789/30949)
 
-**31. Juli 1858** · Als der Barbier Georgios Kraniou sein Testament aufnehmen lässt, zählt der Musiker Aristeidis Gialelis zu den Zeugen. Er gehört zur Pfarrei Agios Nikolaos im Vorort. [263](https://olympias.lib.uoi.gr/jspui/handle/123456789/30949)
+**31. Juli 1858** · Als der Barbier Georgios Kraniou sein Testament aufnehmen lässt, zählt der Musiker Aristeidis Gialelis zu den Zeugen. Er gehört zur Pfarrei Agios Nikolaos im Vorort. [270](https://olympias.lib.uoi.gr/jspui/handle/123456789/30949)
 
-**30. Juli 1860** · Der Fischer Ioannis Bombotas ordnet sein Haus der Nikolaos-Pfarrei zu. In seinem Testament bittet er die Erbin, den Kirchen Agios Nikolaos und Agios Dimitrios zu seinem und ihrem Gedächtnis je 200 Drachmen zu geben. Ob die Zahlungen erfolgten, bleibt offen. [263](https://olympias.lib.uoi.gr/jspui/handle/123456789/30949)
+**30. Juli 1860** · Der Fischer Ioannis Bombotas ordnet sein Haus der Nikolaos-Pfarrei zu. In seinem Testament bittet er die Erbin, den Kirchen Agios Nikolaos und Agios Dimitrios zu seinem und ihrem Gedächtnis je 200 Drachmen zu geben. Ob die Zahlungen erfolgten, bleibt offen. [270](https://olympias.lib.uoi.gr/jspui/handle/123456789/30949)
 
-**August 1898** · Lambakis erwähnt Agios Nikolaos in der Liste der Kirchen. Das Baujahr des heutigen Gebäudes lässt sich daraus nicht ableiten. [250](https://www.aol-apothetirio.com/items/show/3274) [251](https://www.aol-apothetirio.com/files/original/1/3274/f1c2a44bae677bae1cff104e7900e10e.pdf)
+**August 1898** · Lambakis erwähnt Agios Nikolaos in der Liste der Kirchen. Das Baujahr des heutigen Gebäudes lässt sich daraus nicht ableiten. [257](https://www.aol-apothetirio.com/items/show/3274) [258](https://www.aol-apothetirio.com/files/original/1/3274/f1c2a44bae677bae1cff104e7900e10e.pdf)
 
-**Die Eingangsfront** · Die Aufnahme Nr. 109 zeigt drei schmale Fenster mit runden Öffnungen, den Giebel und den seitlich vorgerückten Turm. [255](https://churches.koroni.xyz/) [254](https://koroni-messhnias.webnode.gr/i-poli/)
+**Die Eingangsfront** · Die Aufnahme Nr. 109 zeigt drei schmale Fenster mit runden Öffnungen, den Giebel und den seitlich vorgerückten Turm. [262](https://churches.koroni.xyz/) [261](https://koroni-messhnias.webnode.gr/i-poli/)
 
 ## Rundbastion von Livadia
 
@@ -870,15 +890,15 @@ Vom leicht versetzten Achteckpfeiler führen die Rauchöffnungen zu einer einzig
 
 Grundriss und Schnitt folgen der Aufnahme von Xeni Simou. Gefälle, Stufenanzahl und Fehlstellen sind angenähert. Die drei Bogenstufen des Portals sind teilweise ergänzt. Die Außentreppe erscheint nur in den jüngsten Ansichten. Der Zugang vor Ort kann gesperrt sein.
 
-**Erste Hälfte des 16. Jahrhunderts** · Xeni Simou ordnet die beiden runden Geschütztürme typologisch den frühen osmanischen Arbeiten zu. [226](https://doi.org/10.12871/9788833397948110) [227](https://www.academia.edu/111720540/SIMOU_X_2023_Ottoman_fortification_works_at_Koroni_castle_Messenia_Greece_1500_1685_)
+**Erste Hälfte des 16. Jahrhunderts** · Xeni Simou ordnet die beiden runden Geschütztürme typologisch den frühen osmanischen Arbeiten zu. [233](https://doi.org/10.12871/9788833397948110) [234](https://www.academia.edu/111720540/SIMOU_X_2023_Ottoman_fortification_works_at_Koroni_castle_Messenia_Greece_1500_1685_)
 
-**Überlieferte Maße** · Außen 24 m Durchmesser und 16 m Höhe. Im Inneren misst der überwölbte Raum 15,4 m im Durchmesser und 10,4 m in der Höhe. [227](https://www.academia.edu/111720540/SIMOU_X_2023_Ottoman_fortification_works_at_Koroni_castle_Messenia_Greece_1500_1685_) [72](https://nemertes.library.upatras.gr/bitstreams/25c8bf08-2e50-4298-aee4-0a1ba9ce9814/download#page=397)
+**Überlieferte Maße** · Außen 24 m Durchmesser und 16 m Höhe. Im Inneren misst der überwölbte Raum 15,4 m im Durchmesser und 10,4 m in der Höhe. [234](https://www.academia.edu/111720540/SIMOU_X_2023_Ottoman_fortification_works_at_Koroni_castle_Messenia_Greece_1500_1685_) [72](https://nemertes.library.upatras.gr/bitstreams/25c8bf08-2e50-4298-aee4-0a1ba9ce9814/download#page=397)
 
 **Zwei Ebenen** · Vier trichterförmige Geschützkammern enden unten in quadratischen Öffnungen. Auf der Plattform liegen fünf offene Scharten und kleinere Schießöffnungen. Die Außentreppe im Nordwesten kam später hinzu. [72](https://nemertes.library.upatras.gr/bitstreams/25c8bf08-2e50-4298-aee4-0a1ba9ce9814/download#page=397) [71](https://nemertes.library.upatras.gr/bitstreams/f8cb01ba-b530-472b-94d8-ee16c5c53c5c/download#page=727)
 
 **Die beschädigte Brustwehr** · In einem Abschnitt der Brustwehr hat Simou acht kleine Öffnungen eingezeichnet. Vergleiche die beschädigte Stelle mit den Fotos von 2017 und 2018. Die Linien im Gewölbe sind von einem Foto übernommen. Ihr baulicher Zustand wurde vor Ort nicht geprüft. [78](https://nemertes.library.upatras.gr/bitstreams/f8cb01ba-b530-472b-94d8-ee16c5c53c5c/download#page=646) [108](https://nemertes.library.upatras.gr/bitstreams/f8cb01ba-b530-472b-94d8-ee16c5c53c5c/download#page=660)
 
-**1944** · Der nördliche Partner dieses Turms wird gesprengt. Der hier gezeigte südliche Turm übersteht die Sprengung. [228](https://www.academia.edu/3636159/The_Fortifications_of_Messenia_from_Byzantium_to_the_Modern_Greek_State_in_Greek_) [225](https://castleroute.culture.gov.gr/en/koroni/)
+**1944** · Der nördliche Partner dieses Turms wird gesprengt. Der hier gezeigte südliche Turm übersteht die Sprengung. [235](https://www.academia.edu/3636159/The_Fortifications_of_Messenia_from_Byzantium_to_the_Modern_Greek_State_in_Greek_) [232](https://castleroute.culture.gov.gr/en/koroni/)
 
 ## Die Burgstadt von 1835
 
@@ -886,13 +906,13 @@ Hauptmann Metaxas verzeichnet ein großes Magazin, die Kaserne und das Hospital 
 
 Die Straßenachsen und Gebäudeblöcke sind näherungsweise eingepasst. Am Magazin sind Tragwerk, Fässer und Amphoren frei ergänzt. Bei der Badruine wurde die Lage im Modell um rund elf Meter nach Westen verschoben, damit der Weg zur Bastion frei bleibt.
 
-**Plan und Entwurf** · Im Plan stehen vorhandene Bauten neben Vorschlägen zur Neuordnung. Die großen Straßenzüge sind besser ablesbar als einzelne Parzellengrenzen. [238](https://www.searchculture.gr/aggregator/edm/EIM/000042-354232?language=en) [240](https://doi.org/10.1179/0307013114Z.00000000046)
+**Plan und Entwurf** · Im Plan stehen vorhandene Bauten neben Vorschlägen zur Neuordnung. Die großen Straßenzüge sind besser ablesbar als einzelne Parzellengrenzen. [245](https://www.searchculture.gr/aggregator/edm/EIM/000042-354232?language=en) [247](https://doi.org/10.1179/0307013114Z.00000000046)
 
-**Vier Einträge auf dem Plan** · Kaserne Nr. 7 und Hospital Nr. 8 liegen im Westen nahe der inneren Befestigung. Der T-förmige Bau im Osten ist die Kommandantur Nr. 12. Weiter südöstlich trägt ein weiteres Gebäude die Beschriftung „Caserne“. [238](https://www.searchculture.gr/aggregator/edm/EIM/000042-354232?language=en)
+**Vier Einträge auf dem Plan** · Kaserne Nr. 7 und Hospital Nr. 8 liegen im Westen nahe der inneren Befestigung. Der T-förmige Bau im Osten ist die Kommandantur Nr. 12. Weiter südöstlich trägt ein weiteres Gebäude die Beschriftung „Caserne“. [245](https://www.searchculture.gr/aggregator/edm/EIM/000042-354232?language=en)
 
-**Die Gasse des Basars** · Tsakopoulos erkennt auf Plänen von 1828, 1829 und 1856 eine Nord-Süd-Achse mit zwei Moscheen. Eine Querstraße führt zur Zitadelle. Das erklärt den kreuzenden Straßenverlauf im Modell. [262](https://www.academia.edu/106809088/Villes_en_transition_LUrbanisme_dans_le_P%C3%A9loponn%C3%A8se_au_XIX%C3%A8me_si%C3%A8cle_Volume_1_Full_text_pp_1_343) [238](https://www.searchculture.gr/aggregator/edm/EIM/000042-354232?language=en)
+**Die Gasse des Basars** · Tsakopoulos erkennt auf Plänen von 1828, 1829 und 1856 eine Nord-Süd-Achse mit zwei Moscheen. Eine Querstraße führt zur Zitadelle. Das erklärt den kreuzenden Straßenverlauf im Modell. [269](https://www.academia.edu/106809088/Villes_en_transition_LUrbanisme_dans_le_P%C3%A9loponn%C3%A8se_au_XIX%C3%A8me_si%C3%A8cle_Volume_1_Full_text_pp_1_343) [245](https://www.searchculture.gr/aggregator/edm/EIM/000042-354232?language=en)
 
-**Datumsfrage** · Der Museumskatalog nennt den 29. Oktober 1835. Auf dem Blatt lese ich „29 10br. 1835“. Dieses historische französische Kürzel spricht für Dezember. Ein zweiter Vermerk trägt die Jahreszahl 1836. [237](https://nhmuseum.gr/en/departments/into-the-museum-s-collection/item/7618-plandecorontopographicalplanofkoronipeloponnesebycaptmetaxasoctober291835thedrawingbelongedtothepersonalcollectionofgeneralpetrosstlykoudis) [238](https://www.searchculture.gr/aggregator/edm/EIM/000042-354232?language=en) [239](https://archives.finistere.fr/rechercher/aides-la-recherche/aide-la-recherche-notaires)
+**Datumsfrage** · Der Museumskatalog nennt den 29. Oktober 1835. Auf dem Blatt lese ich „29 10br. 1835“. Dieses historische französische Kürzel spricht für Dezember. Ein zweiter Vermerk trägt die Jahreszahl 1836. [244](https://nhmuseum.gr/en/departments/into-the-museum-s-collection/item/7618-plandecorontopographicalplanofkoronipeloponnesebycaptmetaxasoctober291835thedrawingbelongedtothepersonalcollectionofgeneralpetrosstlykoudis) [245](https://www.searchculture.gr/aggregator/edm/EIM/000042-354232?language=en) [246](https://archives.finistere.fr/rechercher/aides-la-recherche/aide-la-recherche-notaires)
 
 ## Timios Prodromos
 
@@ -900,11 +920,11 @@ Im Westbezirk liegt das Kloster Johannes des Täufers. Räume in den älteren Ma
 
 An der Klosterkirche sind der weiße Tambour und die Form der Fenster nach Fotos modelliert. Der Innenraum ist eine Annäherung. Private Zellen sind nicht nachgebaut.
 
-**1918** · Die Ortsstudie und der lokale Klosterbericht nennen den Mönch Theodoulos als Gründer der Gemeinschaft. Das Gründungsjahr datiert die einzelnen Gebäudeteile nur bedingt. [236](http://okeanis.lib.puas.gr/xmlui/handle/123456789/927) [253](https://koroni-messinias.gr/index.php/peri-koronhs/monastery-timiou-prodromos)
+**1918** · Die Ortsstudie und der lokale Klosterbericht nennen den Mönch Theodoulos als Gründer der Gemeinschaft. Das Gründungsjahr datiert die einzelnen Gebäudeteile nur bedingt. [243](http://okeanis.lib.puas.gr/xmlui/handle/123456789/927) [260](https://koroni-messinias.gr/index.php/peri-koronhs/monastery-timiou-prodromos)
 
-**1999 und 2019** · Die Beschreibung der Johanneskirche auf S. 161–162 der Ortsstudie und die späteren Fotos stimmen beim Leuchter, den farbigen Rundfenstern und dem geschnitzten Ikonenständer überein. [236](http://okeanis.lib.puas.gr/xmlui/handle/123456789/927) [219](https://beneas13.blogspot.com/2019/09/blog-post_42.html)
+**1999 und 2019** · Die Beschreibung der Johanneskirche auf S. 161–162 der Ortsstudie und die späteren Fotos stimmen beim Leuchter, den farbigen Rundfenstern und dem geschnitzten Ikonenständer überein. [243](http://okeanis.lib.puas.gr/xmlui/handle/123456789/927) [226](https://beneas13.blogspot.com/2019/09/blog-post_42.html)
 
-**Heute** · Der weiße Tambour unter der Kuppel und die flankierenden Türmchen heben sich vom Steinmauerwerk ab. Vom Kloster reicht der Blick bis zur Mole. [222](https://www.efamess.gr/en/pois/kastro-koronis/) [225](https://castleroute.culture.gov.gr/en/koroni/) [233](https://www.visitpeloponnese.com/de/prdct/burg-von-koroni) [247](https://koroni.xyz/koroni-360-sunset-monastery/) [253](https://koroni-messinias.gr/index.php/peri-koronhs/monastery-timiou-prodromos)
+**Heute** · Der weiße Tambour unter der Kuppel und die flankierenden Türmchen heben sich vom Steinmauerwerk ab. Vom Kloster reicht der Blick bis zur Mole. [229](https://www.efamess.gr/en/pois/kastro-koronis/) [232](https://castleroute.culture.gov.gr/en/koroni/) [240](https://www.visitpeloponnese.com/de/prdct/burg-von-koroni) [254](https://koroni.xyz/koroni-360-sunset-monastery/) [260](https://koroni-messinias.gr/index.php/peri-koronhs/monastery-timiou-prodromos)
 
 ## Pausanias in Asine
 
@@ -912,9 +932,9 @@ Der antike Autor nennt ein Heiligtum des Apollon und eines des Dryops. Er beschr
 
 Die Münzen lieferten Anregungen für Haltung und Attribute. Ob die Bilder bestimmte Statuen wiedergeben, ist offen. Beide Baupläne, ihre Lage, die Maße und die Bemalung sind Entwürfe. Das Ausblenden der Figuren lässt die Sockel im Raum stehen.
 
-**5. Jahrhundert v. Chr.** · Herodot ist die früheste hier geprüfte Textstelle. Sie liefert keine Angaben zur Gestalt eines Tempels. [220](https://www.perseus.tufts.edu/hopper/text?doc=Hdt.+8.73)
+**5. Jahrhundert v. Chr.** · Herodot ist die früheste hier geprüfte Textstelle. Sie liefert keine Angaben zur Gestalt eines Tempels. [227](https://www.perseus.tufts.edu/hopper/text?doc=Hdt.+8.73)
 
-**2. Jahrhundert n. Chr.** · Die beiden Heiligtümer sind bei Pausanias bezeugt. Die konkrete Lage der antiken Stadt wird in den modernen Ortsangaben unterschiedlich sicher beurteilt. [221](https://www.theoi.com/Text/Pausanias4B.html) [224](https://topostext.org/place/367222PAsi) [222](https://www.efamess.gr/en/pois/kastro-koronis/)
+**2. Jahrhundert n. Chr.** · Die beiden Heiligtümer sind bei Pausanias bezeugt. Die konkrete Lage der antiken Stadt wird in den modernen Ortsangaben unterschiedlich sicher beurteilt. [228](https://www.theoi.com/Text/Pausanias4B.html) [231](https://topostext.org/place/367222PAsi) [229](https://www.efamess.gr/en/pois/kastro-koronis/)
 
 **Römische Kaiserzeit** · Auf der von Hill beschriebenen Bronze hebt Dryops die linke Hand. In der Rechten hält er ein Trinkgefäß mit zwei hohen Henkeln. Auf der Vorderseite sieht man den Kopf Apollons mit einem Lorbeerkranz. [137](https://archive.org/details/cu31924029768565/page/157/mode/1up)
 

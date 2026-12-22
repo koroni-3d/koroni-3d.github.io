@@ -45,6 +45,10 @@
 
 Το `Koroni-Mini.html` λειτουργεί μόνο του. Διαθέτει όλες τις διαδρομές και εποχές. Οι εικόνες του μοντέλου και οι περισσότερες φωτογραφίες έχουν μικρότερη ανάλυση. Στο `Koroni-Mini.zip` θα βρεις αυτό το αρχείο και τις σύντομες οδηγίες `MINI.txt`. Για μεγαλύτερες εικόνες χρησιμοποίησε το `Koroni.html` ή το αρχείο πρωτοτύπων.
 
+## Από το λιμάνι στο κάστρο
+
+Πάτησε **Z** για τις **20 στάσεις** ή ξεκίνησε με `?lang=el&film=walk&safe=1`. Στη σημερινή πόλη περνάς από το Κιάρι, το Ποίκιλμα, την προκυμαία και τη λαϊκή πριν ανηφορίσεις στο κάστρο. Με **Space** σταματάς ή συνεχίζεις. Με το **W** ή το χειριστήριο αφής αναλαμβάνεις εσύ το περπάτημα. Από τη λίστα των στάσεων μπορείς να ανοίξεις το αντίστοιχο σημείο των δύο βίντεο ή να συγκρίνεις το μοντέλο με παλιότερη φωτογραφία. [Πηγές και αβεβαιότητες](Perikli-Ralli.md).
+
 ## Μαγαζιά και δρόμοι
 
 Πάτησε **K** την ώρα που περπατάς. Από την οθόνη αφής άνοιξε **Χάρτης → Μαγαζιά · Street View**. Στην κορυφή θα βρεις τη θέση και τη διεύθυνση όπου κοιτάζει η κάμερά σου. Το **Street View** ανοίγει σε νέα καρτέλα. Το **Google Maps** δείχνει ένα σημείο στον χάρτη και ο **Δορυφόρος** την περιοχή από ψηλά. Αν δεν υπάρχει λήψη στον δρόμο, γύρισε στην καρτέλα της Κορώνης. Μπορείς πάντα να δεις τις φωτογραφίες του αρχείου.
@@ -123,6 +127,10 @@ Wähle mit U lokale JPEG-, PNG- oder WebP-Dateien und richte sie im Bild aus. Si
 ## Kleine Ausgabe
 
 `Koroni-Mini.html` funktioniert allein. Die Wege und Epochen bleiben vollständig erhalten. Die Modellansichten und die meisten Fotos liegen in kleinerer Auflösung vor. `Koroni-Mini.zip` enthält diese Datei mit der Kurzanleitung `MINI.txt`. Für größere Bilder nutze `Koroni.html` oder das Paket mit Originaldateien.
+
+## Vom Hafen zur Burg
+
+Drücke **Z** für die **20 Stationen** oder beginne mit `?lang=de&film=walk&safe=1`. Der Weg führt über Kiari, Poikilma, die Promenade und den Markt hinauf zur Burg. Die Leertaste hält die Führung an oder setzt sie fort. Mit **W** oder dem Touch-Stick übernimmst du selbst. Die Liste der Stationen enthält die Zeitmarken beider Videos und Vergleiche mit früheren Fotos. [Quellen und offene Fragen](Perikli-Ralli.md).
 
 ## Geschäfte und Straßen
 
