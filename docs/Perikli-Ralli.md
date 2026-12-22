@@ -4,7 +4,7 @@
 
 ## Στην Περικλή Ράλλη
 
-Με το **Ζ** εμφανίζονται 21 στάσεις. Μπορείς να ξεκινήσεις από [το Κιάρι](https://koroni-3d.github.io/?lang=el&film=walk&from=kiari&hdr=1) ή να έρθεις με τα πόδια από το λιμάνι. Στο Κιάρι υπάρχουν δύο είσοδοι. Δοκίμασε να μπεις από τη μία, να πλησιάσεις τον πάγκο και να βγεις από την άλλη. Με το πλήκτρο διαστήματος κάνεις παύση και με το **W** συνεχίζεις μόνος σου.
+Με το **Ζ** εμφανίζονται 22 στάσεις. Μπορείς να ξεκινήσεις από [το Κιάρι](https://koroni-3d.github.io/?lang=el&film=walk&from=kiari&hdr=1) ή να έρθεις με τα πόδια από το λιμάνι. Στο Κιάρι υπάρχουν δύο είσοδοι. Δοκίμασε να μπεις από τη μία, να πλησιάσεις τον πάγκο και να βγεις από την άλλη. Με το πλήκτρο διαστήματος κάνεις παύση και με το **W** συνεχίζεις μόνος σου.
 
 Στη [φωτογραφία του C messier](https://commons.wikimedia.org/wiki/File:Κορώνη_1323.jpg) της 5ης Αυγούστου 2017, ο φακός κοιτάζει κατά μήκος της αγοράς. Δεξιά φαίνονται το Κιάρι, τα κεντήματα, οι τσάντες, η κούκλα με το λευκό καπέλο και τα σιδερένια φουρούσια. Αριστερά ξεχωρίζουν τα πέτρινα υπέρθυρα, τα γαλάζια κουφώματα με την αγγελία RE/MAX και η πινακίδα «ΚΟΥΡΕΙΟΝ». Το έτος δίπλα στο παράθυρο προστέθηκε στο μοντέλο για να χρονολογεί την ένδειξη. Η σημερινή χρήση κάθε χώρου μπορεί να έχει αλλάξει.
 
@@ -14,7 +14,7 @@
 
 ## Die Straße hinter dem Kai
 
-**Z** öffnet die 21 Stationen. Beginne [direkt vor Kiari](https://koroni-3d.github.io/?lang=de&film=walk&from=kiari&hdr=1) oder gehe vom Hafen hinauf. Du kannst durch eine Tür hineingehen, vor dem Tresen die Seite wechseln und durch die andere Tür wieder hinausgehen. Die Leertaste hält den Rundgang an. Mit **W** gehst du selbst weiter.
+**Z** öffnet die 22 Stationen. Beginne [direkt vor Kiari](https://koroni-3d.github.io/?lang=de&film=walk&from=kiari&hdr=1) oder gehe vom Hafen hinauf. Du kannst durch eine Tür hineingehen, vor dem Tresen die Seite wechseln und durch die andere Tür wieder hinausgehen. Die Leertaste hält den Rundgang an. Mit **W** gehst du selbst weiter.
 
 Auf dem [Foto von C messier](https://commons.wikimedia.org/wiki/File:Κορώνη_1323.jpg) vom 5. August 2017 blickt man die Geschäftsstraße entlang. Rechts erkennt man Kiari, Handarbeiten, Taschen und die Schaufensterpuppe mit weißem Hut. Die gebogenen Eisen unter dem Balkon helfen, das Gebäude zuzuordnen. Links stehen Stürze aus Holz im Mauerwerk. Auf den blauen Rahmen mit einem Hinweis auf RE/MAX folgt das Schild «ΚΟΥΡΕΙΟΝ». Die Jahresangabe im Fenster ist eine Anmerkung im Modell. Die heutige Nutzung kann sich geändert haben.
 
@@ -28,10 +28,16 @@ Die Kapitelmarken verknüpfen die Erzählungen geografisch. Die Reihenfolge im M
 
 Οι στάσεις ενώνουν τις δύο αφηγήσεις με βάση τη γεωγραφία της πόλης. Οι μήνες αφορούν τη δημοσίευση. Χρησιμοποιήθηκαν οι περιγραφές, τα κεφάλαια και τα διαθέσιμα αποσπάσματα απομαγνητοφώνησης. Δεν ήταν δυνατή η αναπαραγωγή των εικόνων των βίντεο. Οι σύνδεσμοι οδηγούν απευθείας στην αντίστοιχη στιγμή στο YouTube. Η περιήγηση λειτουργεί και χωρίς σύνδεση στο YouTube.
 
+**Ταινία και 3D** · [Δίχτυα](https://koroni-3d.github.io/?lang=el&film=diktya&compare=1&safe=1) · [Κιάρι](https://koroni-3d.github.io/?lang=el&film=kiari&compare=1&safe=1) · [Ζάγκα](https://koroni-3d.github.io/?lang=el&film=zaga&compare=1&safe=1)
+
+**Film und 3D** · [Fischernetze](https://koroni-3d.github.io/?lang=de&film=diktya&compare=1&safe=1) · [Kiari](https://koroni-3d.github.io/?lang=de&film=kiari&compare=1&safe=1) · [Zaga](https://koroni-3d.github.io/?lang=de&film=zaga&compare=1&safe=1)
+
 | Ταινία · Film | Σημεία · Stellen |
 |---|---|
-| The House Hoppers · Απρίλιος / April 2026 | [Άγιος Δημήτριος · 01:55](https://www.youtube.com/watch?v=F3w7vzv57Ho&t=115s) · [Οικία Ταρσούλη · 06:50](https://www.youtube.com/watch?v=F3w7vzv57Ho&t=410s) · [Πύλη · 10:22](https://www.youtube.com/watch?v=F3w7vzv57Ho&t=622s) · [Αγία Σοφία · 14:40](https://www.youtube.com/watch?v=F3w7vzv57Ho&t=880s) · [Μονή · 17:20](https://www.youtube.com/watch?v=F3w7vzv57Ho&t=1040s) |
+| The House Hoppers · Απρίλιος / April 2026 | [Άγιος Δημήτριος · 01:55](https://www.youtube.com/watch?v=F3w7vzv57Ho&t=115s) · [Οικία Ταρσούλη · 06:50](https://www.youtube.com/watch?v=F3w7vzv57Ho&t=410s) · [Πύλη · 10:22](https://www.youtube.com/watch?v=F3w7vzv57Ho&t=622s) · [Ζάγκα · 13:50](https://www.youtube.com/watch?v=F3w7vzv57Ho&t=830s) · [Αγία Σοφία · 14:40](https://www.youtube.com/watch?v=F3w7vzv57Ho&t=880s) · [Μονή · 17:20](https://www.youtube.com/watch?v=F3w7vzv57Ho&t=1040s) |
 | Authentic Tuscany · Αύγουστος / August 2026 | [Ψαράδες · 03:00](https://www.youtube.com/watch?v=xHga_b2kDpM&t=180s) · [Στενά · 04:14](https://www.youtube.com/watch?v=xHga_b2kDpM&t=254s) · [Ποίκιλμα · 09:27](https://www.youtube.com/watch?v=xHga_b2kDpM&t=567s) · [Κιάρι · 10:50](https://www.youtube.com/watch?v=xHga_b2kDpM&t=650s) · [Λαϊκή · 15:43](https://www.youtube.com/watch?v=xHga_b2kDpM&t=943s) |
+
+[Στο δυτικό τείχος και στην παραλία της Ζάγκας · Vom westlichen Wehrgang zum Strand von Zaga](Zaga.md)
 
 ## Αντιστοίχιση και άδειες · Rekonstruktion und Lizenzen
 

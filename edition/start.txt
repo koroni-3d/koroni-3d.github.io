@@ -1729,6 +1729,50 @@ html:lang(el) .overline{letter-spacing:.118em}
 @media(max-height:730px){.extraWalk{margin-top:8px}.entryWalk{font-size:13px;min-height:33px}#cover #introduction:has(.extraWalk){margin-bottom:14px}}
 @media(max-width:670px){.extraWalk{font-size:13px;gap:5px 16px}.entryWalk{gap:8px;min-height:39px}}
 
+
+/* Comparison with a time-coded source chosen by the visitor. The movie
+   has its own unoccluded rectangle: no custom controls over the player. */
+.fcCompare{padding:0 var(--pad) calc(var(--pad) + var(--safeB))}
+.fcSwitch,.fcTurns,.fcSwitch nav,.fcStamp,.fcFrames h3,.fcCaption{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.fcSwitch{justify-content:space-between;margin:9px 0 17px}
+.fcSwitch nav{min-width:0;gap:6px;flex:1}
+.fcStamp{font-size:13px;font-weight:650;line-height:1.45;border-radius:20px;min-height:38px;min-width:0;padding:7px 13px;border:1px solid var(--line);color:var(--blue)}
+.fcCompare time{font-variant-numeric:tabular-nums}
+.fcStamp[aria-current=true]{background:var(--blue);border-color:var(--blue);color:var(--ivory)}
+.fcTurns .ico{width:37px;height:37px;border:1px solid var(--line)}
+.fcFrames{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.fcFrames section{min-width:0;display:grid;grid-template-rows:auto auto 1fr auto;align-content:start}
+#panel .fcFrames h3{margin:0 0 12px;font-weight:670;font-size:16px;line-height:1.45;display:block;overflow-wrap:anywhere;align-self:end}
+#panel .fcFrames h3 .icon{display:inline-block;vertical-align:-2px;margin-right:3px}
+.fcSwitch .fcIssued{font-weight:620;letter-spacing:.02em;display:inline-flex;flex-wrap:wrap;gap:4px 8px;align-items:center;color:var(--dim);font-size:13px;line-height:1.55;padding:0;border:0;border-radius:0}
+.fcIssued time{color:var(--terra);font-weight:730}
+.fcModel,.fcProjection{position:relative;display:grid;align-items:center;width:100%;min-width:0;aspect-ratio:16/9;min-height:225px;margin:0;background:#112f36;color:#fff}
+.fcModel{border-radius:8px;overflow:hidden}
+.fcModel img,.fcProjection video,.fcProjection iframe{display:block;width:100%;height:100%;inset:0;position:absolute;object-fit:contain;border:0}
+.fcProjection iframe,.fcProjection video{min-width:200px;min-height:200px}
+.fcConsent{margin:auto;max-width:43ch;padding:15px 19px;text-align:center;min-width:0}
+.fcConsent p,.fcCaption,.fcHint,.fcRef,.fcComment{line-height:1.53}
+.fcConsent p{font-size:14px;color:#fff;margin:0 0 16px}
+.fcCompare .action{max-width:100%;height:auto;min-height:44px;padding:8px 16px;line-height:1.38;white-space:normal;text-decoration:none}
+.fcCaption{column-gap:20px;row-gap:2px;align-self:start;padding:12px 0 5px}
+.fcHint{font-size:13px;color:var(--dim);margin:0}
+.fcComment{font-size:16px;border-top:1px solid var(--line);margin:21px 0 9px;padding-top:16px;max-width:83ch}
+.fcRef{color:var(--dim);font-size:13px}
+@media(min-width:950px){.fcFrames section{grid-template-rows:subgrid;grid-row:span 4;gap:0}}
+@media(max-width:949px){
+ .fcFrames{grid-template-columns:minmax(0,1fr)}
+ .fcFrames section{display:block}
+ .fcSwitch{margin-block:5px 13px}
+ .fcConsent p{font-size:13px;margin-bottom:12px}
+ .fcStamp{font-size:12px;gap:6px;padding:7px 10px}
+ #panel .fcFrames h3{font-size:15px}
+ .fcModel{min-height:0}
+ .fcConsent{padding:14px}
+ .fcProjection,.fcModel{width:min(100%,690px);margin-inline:auto}
+ .fcComment{font-size:15px}
+}
+@media(max-width:369px){.fcSwitch nav{flex-basis:100%}.fcTurns{margin-left:auto}.fcCompare .action{font-size:13px}}
+
 </style></head><body><noscript>Ενεργοποιήστε τη JavaScript στο πρόγραμμα περιήγησης. Η τρισδιάστατη περιήγηση χρησιμοποιεί WebGL 2 ή WebAssembly.<br>Bitte aktiviere JavaScript in einem aktuellen Browser. Die 3D-Ansicht verwendet WebGL 2 oder WebAssembly.</noscript><div id="mount" style="height:100%">
  <div id="opening" style="display:grid;min-height:100vh;min-height:100dvh;background:#092d38;color:#faf7ec;place-items:center;text-align:center;padding:1.6rem;box-sizing:border-box;font:500 16px/1.6 Manrope,system-ui,sans-serif">
   <div style="max-width:31rem">

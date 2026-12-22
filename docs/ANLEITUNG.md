@@ -47,7 +47,15 @@
 
 ## Από το λιμάνι στο κάστρο
 
-Πάτησε **Z** για τις **21 στάσεις** ή ξεκίνησε με `?lang=el&film=walk&safe=1`. Στη σημερινή πόλη ξεκινάς από τους ψαράδες και περνάς από το Κιάρι, το Ποίκιλμα, τα ασβεστωμένα σκαλιά και τη λαϊκή πριν ανηφορίσεις στο κάστρο. Με **Space** σταματάς ή συνεχίζεις. Με το **W** ή το χειριστήριο αφής αναλαμβάνεις εσύ το περπάτημα. Από τη λίστα των στάσεων μπορείς να ανοίξεις το αντίστοιχο σημείο των δύο βίντεο ή να συγκρίνεις το μοντέλο με παλιότερη φωτογραφία. [Πηγές και αβεβαιότητες](Perikli-Ralli.md).
+Πάτησε **Z** για τις **22 στάσεις** ή ξεκίνησε με `?lang=el&film=walk&safe=1`. Στη σημερινή πόλη ξεκινάς από τους ψαράδες και περνάς από το Κιάρι, το Ποίκιλμα, τα ασβεστωμένα σκαλιά και τη λαϊκή πριν ανηφορίσεις στο κάστρο. Με **Space** σταματάς ή συνεχίζεις. Με το **W** ή το χειριστήριο αφής αναλαμβάνεις εσύ το περπάτημα. Από τη λίστα των στάσεων μπορείς να ανοίξεις το αντίστοιχο σημείο των δύο βίντεο ή να συγκρίνεις το μοντέλο με παλιότερη φωτογραφία. [Πηγές και αβεβαιότητες](Perikli-Ralli.md).
+
+### Ταινία και 3D
+
+Στις στάσεις επίλεξε **Ταινία και 3D**. Η φωτογραφική απόδοση της σκηνής εμφανίζεται δίπλα στο βίντεο ή από κάτω του σε στενή οθόνη. Πάτησε μια χρονοσήμανση, αν υπάρχουν περισσότερες από μία. Η γωνία λήψης και η χρονολογία του μοντέλου μπορεί να διαφέρουν.
+
+- Στην ιστοσελίδα πάτησε **Φόρτωση από το YouTube** για να συνδεθείς με το YouTube. Τότε μεταδίδονται η διεύθυνση IP και η διεύθυνση προέλευσης της σελίδας. Αν η ενσωμάτωση δεν επιτρέπεται, ο εξωτερικός σύνδεσμος ανοίγει τη χρονική στιγμή σε νέα καρτέλα.
+- Η επιλογή **Αρχείο βίντεο** ανοίγει μια δική σου τοπική εγγραφή MP4 ή WebM. Το αρχείο μένει στη συσκευή. Η χρονοσήμανση ταιριάζει μόνο αν η εγγραφή έχει την ίδια αρχή και διάρκεια με το αντίστοιχο βίντεο.
+- Με **Ξεκίνα από εδώ** συνεχίζεις τον περίπατο. Η έξοδος στη [Ζάγκα](Zaga.md) περιλαμβάνει διαδρομή με σκαλιά από την άμμο ως τον παραλιακό δρόμο.
 
 ## Μαγαζιά και δρόμοι
 
@@ -130,7 +138,15 @@ Wähle mit U lokale JPEG-, PNG- oder WebP-Dateien und richte sie im Bild aus. Si
 
 ## Vom Hafen zur Burg
 
-Drücke **Z** für die **21 Stationen** oder beginne mit `?lang=de&film=walk&safe=1`. Der Weg beginnt bei den Fischern und führt über Kiari, Poikilma, die Kalktreppe und den Markt hinauf zur Burg. Die Leertaste hält die Führung an oder setzt sie fort. Mit **W** oder dem Touch-Stick übernimmst du selbst. Die Liste der Stationen enthält die Zeitmarken beider Videos und Vergleiche mit früheren Fotos. [Quellen und offene Fragen](Perikli-Ralli.md).
+Drücke **Z** für die **22 Stationen** oder beginne mit `?lang=de&film=walk&safe=1`. Der Weg beginnt bei den Fischern und führt über Kiari, Poikilma, die Kalktreppe und den Markt hinauf zur Burg. Die Leertaste hält die Führung an oder setzt sie fort. Mit **W** oder dem Touch-Stick übernimmst du selbst. Die Liste der Stationen enthält die Zeitmarken beider Videos und Vergleiche mit früheren Fotos. [Quellen und offene Fragen](Perikli-Ralli.md).
+
+### Film und 3D
+
+Wähle an einer Station **Film und 3D**. Das gerenderte Bild des Standorts steht neben dem Film oder auf schmalen Bildschirmen darunter. Gibt es mehrere Zeitmarken, kannst du zwischen ihnen wechseln. Blickwinkel und Jahr der Szene können von der Aufnahme abweichen.
+
+- Über **YouTube-Player laden** baust du auf der Website eine Verbindung zu YouTube auf. Dabei werden IP-Adresse und Herkunftsadresse der Seite übermittelt. Falls der Anbieter das Einbetten verhindert, öffnet der externe Link die Filmstelle im eigenen Tab.
+- Mit **Eigene Videodatei** öffnest du eine lokale MP4- oder WebM-Datei. Sie bleibt auf deinem Gerät. Die Zeitmarken passen nur zur entsprechenden, gleich geschnittenen Aufnahme.
+- Über **Ab hier gehen** setzt du den Rundgang fort. Der Abstecher nach [Zaga](Zaga.md) führt über eine Treppe vom Sand zur Küstenstraße.
 
 ## Geschäfte und Straßen
 
