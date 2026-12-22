@@ -22,6 +22,44 @@ Für Kiari lassen sich die [Reportage vom 25. Mai 2018](https://metomati.gr/κι
 
 Der Bericht über Poikilma nennt einen Abstand von wenigen Türen zu Kiari. Eine [Händlerliste](https://kokkosammou.gr/find-a-store/) bestätigt den Ortsnamen. Die genaue Position im Straßenzug, das Schaufenster und der Innenraum sind ein Entwurf. Die Erzählung beschreibt handgemachte Ketten und Brillenetuis. Das Foto von 2017 zeigt das Umfeld und belegt keine Zuordnung dieses Geschäfts.
 
+## Περικλή Ράλλη 9 · Perikli Ralli 9
+
+[Στην είσοδο](https://koroni-3d.github.io/?lang=el&place=jewels&safe=1) · [Διαδρομή από το λιμάνι](https://koroni-3d.github.io/?lang=el&place=jewelsin&walk=1&safe=1) · [Προθήκες και πιθάρια με HDR](https://koroni-3d.github.io/?lang=el&place=jewelsin&hdr=1)
+
+Στάσου στο Κιάρι και κοίτα απέναντι. Πάνω από την ξύλινη είσοδο, ένα φανάρι κρέμεται από την πέτρα. Δεξιά και αριστερά υπάρχουν βιτρίνες. Στη [λήψη του 2017](https://commons.wikimedia.org/wiki/File:Κορώνη_1323.jpg) του C messier φαίνονται η είσοδος και η δεξιά βιτρίνα. Το κοινό σχήμα των τόξων, τα αγκωνάρια και η θέση του φαναριού επιτρέπουν την ταύτιση με τη [μετωπική φωτογραφία](https://thejewellerygirl.com/wp-content/uploads/2023/03/ROB_5579.jpg) του καταστήματος The Jewellery Girl.
+
+Η [επιχείρηση](https://thejewellerygirl.com/about-us/) αναφέρει ότι άνοιξε στην Κορώνη το 2006. Η ηλικία του κτιρίου είναι άγνωστη. Στη [φωτογραφία του εσωτερικού](https://thejewellerygirl.com/wp-content/uploads/2023/03/ROB_5610.jpg) ξεχωρίζουν τα πιθάρια, οι λεκάνες σε μεταλλικές βάσεις και οι φωτισμένες εσοχές. Οι δύο φωτογραφίες της επιχείρησης βρίσκονται στον φάκελο του Μαρτίου 2023. Δεν δίνεται ημερομηνία λήψης. Η έρευνα στο Ποίκιλμα, που αναφέρεται στο δεύτερο βίντεο στο 09:27, αφορά διαφορετικό κατάστημα.
+
+Το σημείο της πόρτας προκύπτει από την αντιστοίχιση των δύο όψεων του δρόμου. Το πλάτος της πρόσοψης στο μοντέλο είναι περίπου 6,2 μ. και το βάθος του επισκέψιμου χώρου περίπου 4,2 μ. Οι διαστάσεις, η πίσω όψη, η διάταξη των πιθαριών και τα κοσμήματα περιέχουν υποθέσεις. Οι προθήκες με HDR αντανακλούν τη γειτονιά του μοντέλου ανάλογα με τη θέση του επισκέπτη.
+
+[Vor der Tür](https://koroni-3d.github.io/?lang=de&place=jewels&safe=1) · [Vom Hafen bis ins Atelier](https://koroni-3d.github.io/?lang=de&place=jewelsin&walk=1&safe=1) · [Zur Auslage mit HDR](https://koroni-3d.github.io/?lang=de&place=jewelsin&hdr=1)
+
+Stell dich bei Kiari an die Straße und dreh dich um. Über der Holztür hängt eine Laterne. Links und rechts liegen zwei Schaufenster. Auf der [Straßenaufnahme von 2017](https://commons.wikimedia.org/wiki/File:Κορώνη_1323.jpg) von C messier sieht man die Tür und das rechte Fenster. Die flachen Bögen, die Werksteine und die Position der Laterne stimmen gut mit der [Frontalaufnahme des Ateliers](https://thejewellerygirl.com/wp-content/uploads/2023/03/ROB_5579.jpg) überein.
+
+[The Jewellery Girl](https://thejewellerygirl.com/about-us/) gibt als Eröffnungsjahr in Koroni 2006 an. Die Bauzeit des Hauses bleibt offen. Auf dem [Innenfoto](https://thejewellerygirl.com/wp-content/uploads/2023/03/ROB_5610.jpg) sind große Tonkrüge, flache Schalen auf Metallgestellen und beleuchtete Wandnischen zu erkennen. Beide Fotos liegen im Webverzeichnis vom März 2023. Die Aufnahmedaten fehlen. Poikilma, im zweiten Video bei 09:27 genannt, ist ein eigenes Geschäft.
+
+Die Lage der Tür wurde aus beiden Fassadenansichten abgeleitet. Die Auswertung von 13 Bildpunkten mit dem Werkzeug `tools/streets/goldsmith.py` ergibt je nach Annahme eine Fassadenbreite von rund 6,5 m. Mit Rücksicht auf die angrenzende Gasse und die benachbarte blaue Front verwendet das Modell rund 6,2 m. Die Raumtiefe von rund 4,2 m, die Rückseite und die genaue Stellung der Gefäße sind geschätzt. Die Schmuckstücke sind eigene Entwürfe. Im HDR-Modus spiegelt das Glas je nach Blickpunkt die Häuser gegenüber. Die Betreiberfotos sind hier zur Ansicht verlinkt. Für die Texturen verwenden wir freigegebene Materialien und Ausschnitte der Straßenaufnahme von 2017.
+
+## Χαρτί & Μολύβι
+
+[Στη βιτρίνα](https://koroni-3d.github.io/?lang=el&place=book&safe=1) · [Περίπατος από το λιμάνι](https://koroni-3d.github.io/?lang=el&place=bookin&walk=1&safe=1) · [Οι τρεις φωτογραφίες](https://koroni-3d.github.io/?lang=el&place=bookin&hdr=1)
+
+Στην Περικλή Ράλλη, περίπατος προς τα ανατολικά, πρόσεξε τα πράσινα φουρούσια κάτω από το μπαλκόνι. Οι δύο βιτρίνες πλαισιώνουν την κεντρική πόρτα. Μπες ανάμεσά τους και άγγιξε μία από τις τρεις κορνίζες στον πίσω τοίχο. Η μικρή έκθεση ανήκει στην περιήγηση. Τα τρία πρωτότυπα του C messier δείχνουν [το αρχοντικό Ταρσούλη](https://commons.wikimedia.org/wiki/File:Αρχοντικό_Ταρσούλη,_Κορώνη_2105-HDR.jpg), [τον δρόμο προς το Κιάρι](https://commons.wikimedia.org/wiki/File:Κορώνη_1323.jpg) και [την παραλία Ζάγκα](https://commons.wikimedia.org/wiki/File:Παραλία_Ζάγκα,_Κορώνη_2041.jpg) το 2017. Διατίθενται στα Wikimedia Commons με άδεια [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
+
+Στις 14 Ιανουαρίου 2020 το [Messinia.mobi](https://messinia.mobi/el/article/agores/bibliopoleia-katastimata-paixnidion/bibliopoleio-xarti-molubi-/1830) καταχώρισε το βιβλιοπωλείο στην Περικλή Ράλλη 9. Τον ίδιο αριθμό δημοσιεύει το κοσμηματοπωλείο απέναντι από το Κιάρι. Οι δύο προσόψεις διαφέρουν στα υλικά, στο σχήμα των τόξων και στα κιγκλιδώματα. Το μοντέλο χρησιμοποιεί τη θέση που δίνει ο τοπικός κατάλογος για το τμήμα του δρόμου και τοποθετεί τη βιτρίνα περίπου 25 μέτρα δυτικότερα από το κοσμηματοπωλείο. Η θέση της πόρτας παραμένει προσέγγιση.
+
+Η [λήψη του τοπικού συλλόγου](https://koroni-guide.gr/wp-content/uploads/2020/07/paper-and-pencil.jpg) δημοσιεύτηκε με την [καταχώριση της 1ης Ιουλίου 2020](https://koroni-guide.gr/en/paper-and-pencil-bookstore-hrysovalanti-leutaki/). Η [εικόνα από την άλλη πλευρά του δρόμου](https://ipanematravels.com/wp-content/uploads/2025/04/Bookstore-in-Koroni.jpg) συνοδεύει τον [οδηγό της 20ής Απριλίου 2025](https://ipanematravels.com/things-to-do-in-koroni-greece/). Οι ημερομηνίες αφορούν τη δημοσίευση. Η ηλικία του κτιρίου είναι άγνωστη. Τα πράσινα πλαίσια, οι πινακίδες και τα εξωτερικά τραπεζάκια σχεδιάστηκαν από την αρχή για το μοντέλο. Η διάταξη των βιβλιοθηκών, τα βιβλία, το ταμείο και ο όροφος είναι υποθέσεις. Δεν αποδίδουμε το συγκεκριμένο κατάστημα στους δημιουργούς των δύο βίντεο.
+
+## Die Buchhandlung
+
+[Zum Schaufenster](https://koroni-3d.github.io/?lang=de&place=book&safe=1) · [Zu Fuß vom Hafen](https://koroni-3d.github.io/?lang=de&place=bookin&walk=1&safe=1) · [Zur Fotoausstellung](https://koroni-3d.github.io/?lang=de&place=bookin&hdr=1)
+
+Wenn du die Perikli Ralli nach Osten entlanggehst, erkennst du links die grünen Konsolen unter dem Balkon. Zwischen zwei Schaufenstern liegt der Eingang. Tippe drinnen auf die drei gerahmten Aufnahmen von 2017. Die kleine Ausstellung mit Bildern von C messier aus Koroni wurde für diesen Rundgang eingerichtet. Sie zeigt das Tarsouli-Haus, die Gasse bei Kiari und Zaga. Die drei Originale und ihre Lizenz sind oben verlinkt.
+
+Das regionale Verzeichnis nennt am 14. Januar 2020 dieselbe Hausnummer wie die Schmuckwerkstatt gegenüber von Kiari. Material, Rundbögen und Geländer unterscheiden die beiden Läden deutlich. Der Standort im örtlichen Verzeichnis spricht für einen eigenen Eingang rund 25 Meter weiter westlich. Die Modellfassade liegt an der Straßenseite des Blocks neben dem Fußweg zum Kai. Die genaue Position der Tür bleibt offen.
+
+Das Foto des Gewerbevereins und die Ansicht aus dem Reisebericht wurden 2020 und 2025 veröffentlicht. Die Aufnahmetage sind unbekannt. Für beide Perspektiven ermittelt `tools/streets/paper.py` gemeinsame Maße der drei Öffnungen. Die angenommene Breite der Tür bestimmt den Maßstab. Die geschätzte Fassadenbreite von 6,7 Metern und die geschätzte Türhöhe von 2,2 Metern sind keine Aufmaße. Die Ladenfront, die beiden Schriftzüge und die Auslage sind neu gezeichnet. Bücher, Regale, Kasse, Raumtiefe und Obergeschoss sind Entwürfe. Aus den zugänglichen Filmtexten geht keine Zuordnung dieses Geschäfts hervor.
+
 ## Δύο αφηγήσεις · Zwei Erzählungen
 
 Die Kapitelmarken verknüpfen die Erzählungen geografisch. Die Reihenfolge im Modell folgt dem Fußweg. Die Monate beziehen sich auf die Veröffentlichung. Verwendet wurden Beschreibungen, Kapitel und zugängliche Transkriptpassagen. Die Videobilder konnten hier nicht abgespielt werden. Ein Klick öffnet die betreffende Stelle direkt bei YouTube. Die Simulation funktioniert unabhängig von YouTube.
