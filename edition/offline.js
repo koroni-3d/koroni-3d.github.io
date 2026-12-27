@@ -17,6 +17,7 @@
   };
   async function get(name,size,expected){
    const url=new URL(name,base);
+   if(name.startsWith('edition/')||name==='koroni.js')url.searchParams.set('v','07-7191d989');
    if(!url.href.startsWith(base.href)||url.origin!==location.origin)throw Error('Local resource required');
    for(let tries=0;;tries++){
     try{

@@ -167,6 +167,9 @@ button:active:not(:disabled){filter:brightness(.91)}
 .touch #joystick{display:block}
 .hudfoot{display:flex;align-items:center;position:absolute;bottom:calc(8px + var(--safeB));left:var(--edge);right:var(--edge);font-size:10px;text-shadow:0 1px 4px #04191d;gap:14px;color:#fffcf1;flex-wrap:wrap;font-weight:650}
 #skin a{text-decoration:underline}
+#dimModels:not([hidden]){display:inline-flex;align-items:center;font-size:12px;line-height:1.32;padding:6px 11px;background:#fcf1d8;color:#183346;text-shadow:none;text-decoration:none;border-radius:20px}
+.clean #dimModels{display:none!important}
+@media(max-width:600px){#dimModels:not([hidden]){font-size:10px;padding:4px 8px}}
 .showhud{display:none;position:absolute;right:var(--edge);top:calc(var(--edge) + var(--safeT));color:white;opacity:.57}
 .showhud:hover{opacity:1}
 .clean #hud> :not(.hudfoot){display:none}
@@ -220,7 +223,7 @@ button:active:not(:disabled){filter:brightness(.91)}
  #buttons .speed{flex-grow:0;width:42px}
  #bar{min-width:0;max-width:none;flex-grow:1;padding:8px 11px 9px;height:42px}
  #bar div,#bar label{font-size:11px;white-space:nowrap;overflow:hidden}#bar strong{overflow:hidden;text-overflow:ellipsis}
- #buttons .i-walk,#buttons .i-plane{display:none}
+ #buttons .action .i-walk,#buttons .i-plane{display:none}
  #compass{position:absolute;right:0;bottom:115px;width:86px}
  .touch #hint{bottom:258px;max-width:78%;font-size:12px}
  #hint{bottom:245px;max-width:80%}
@@ -1213,6 +1216,19 @@ html:lang(el) .overline{letter-spacing:.118em}
 .deviceInfo dd{font-weight:680;overflow-wrap:anywhere;margin:0}
 .deviceInfo p{font-size:13px;color:#425354}
 
+#dimHour:not([hidden]){display:inline-flex;align-items:center;padding:6px 11px;background:#102e3be8;color:#fff4d8;border:1px solid #fff4d894;font-size:12px;font-variant-numeric:tabular-nums;line-height:1.32;cursor:pointer;pointer-events:auto;border-radius:20px}
+#dimHour[aria-pressed=true]{color:white;background:#16594f}
+.clean #dimHour,.shooting #dimHour{display:none!important}
+@media(max-width:600px){#dimHour:not([hidden]){font-size:10px;padding:4px 8px}}
+
+.dimOriginals{margin:14px 0;border:1px solid #80939366;border-radius:10px;padding:12px 14px;font-size:13px;line-height:1.55}
+.dimOriginals summary{font-weight:680;cursor:pointer}
+.dimOriginals>div{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:6px 0}
+.dimOriginals p{margin:7px 0;font-size:13px}
+.dimOriginals label,.dimOriginals input{display:block;max-width:100%;margin:2px 0}
+.dimOriginals select,.dimOriginals button{min-height:36px;border-radius:8px;border:1px solid #80939399;font-size:13px;max-width:100%;padding:5px 9px}
+.dimOriginals button[disabled]{opacity:.47;cursor:default}
+.dimOriginals [role="status"]:empty{display:none}
 
 /* A perspective-linked photograph and a large drag target, independent
    from the walking controls. The original film area is always perceivable. */
@@ -1451,7 +1467,8 @@ html:lang(el) .overline{letter-spacing:.118em}
 .sBack,.sList,.sBrand,.sZoom,.sActions,.sFoot,.sChooseHead,.sChoices button{display:flex;align-items:center}
 .sBack,.sList{gap:7px;font-size:14px;font-weight:700;min-height:44px;border-radius:28px;padding:0 18px}
 .sBack{justify-self:start}
-.sList{justify-self:end}
+.sTools{justify-self:end;display:flex;align-items:center;gap:7px}
+.sTools .sSound{display:grid;place-items:center;width:44px;height:44px}
 .sBrand{font-size:clamp(14px,1.35vw,22px);gap:10px;text-shadow:0 2px 6px #0227378f}
 .sBrand strong{font-weight:710;letter-spacing:-.03em}
 .sBrand span{color:var(--gold);border-left:1px solid #fff9;padding-left:10px;font-weight:700}
@@ -1504,7 +1521,7 @@ html:lang(el) .overline{letter-spacing:.118em}
 }
 @media(max-width:710px){
  .sTop{top:calc(var(--safeT) + 14px)}
- .sBack,.sList{padding:0;width:42px;height:42px;justify-content:center;min-height:0}
+ .sBack,.sList,.sTools .sSound{padding:0;width:42px;height:42px;justify-content:center;min-height:0}
  .sBack span,.sList span{display:none}
  .sZoom{position:absolute;bottom:calc(100% + 15px);right:0;gap:5px}
  .sInfo{grid-template-columns:1fr}
@@ -1525,6 +1542,9 @@ html:lang(el) .overline{letter-spacing:.118em}
  #toolrow .orbitBtn{width:39px;font-size:11px}
 }
 @media(max-width:395px){
+ .sTop:has(.sSound){grid-template-columns:auto 1fr auto}
+ .sTop:has(.sSound) .sBrand{justify-self:center;font-size:13px;gap:6px}
+ .sTools{gap:4px}
  #cover .actions .lead{font-size:13px;padding:0 12px}
  #cover .actions .lead .icon{width:16px}
  #toolrow .orbitBtn{width:35px;font-size:11px}
@@ -1662,6 +1682,139 @@ html:lang(el) .overline{letter-spacing:.118em}
  .srLimits{font-size:12px}
 }
 
+
+/* Plateia · a single source sheet and a list ordered clockwise. */
+.plEntry,.plActions{display:flex;gap:12px;flex-wrap:wrap;align-items:center}
+.plEntry{justify-content:space-between;background:#efe9d9;padding:16px 21px;border-radius:16px;margin:6px 0 14px}
+.plEntry strong,.plEntry span{display:block}
+.plEntry span{color:var(--dim);font-size:13px;margin-top:3px}
+.plScroll{padding:4px var(--pad) calc(var(--pad) + var(--safeB))}
+.plGrid{display:grid;grid-template-columns: minmax(0,1.3fr) minmax(0,1fr);align-items:start;gap:clamp(20px,3vw,48px)}
+.plGrid h4{font-size:13px;letter-spacing:.04em;margin:0 0 8px;color:var(--dim)}
+.plDetail{grid-column:2;grid-row:1;position:sticky;top:0;padding:clamp(18px,2.4vw,36px);background:#eeeadd;border-radius:19px}
+.plDetail .overline{color:#8f4427}
+.plDetail h3{font:600 clamp(25px,2.2vw,34px)/1.13 var(--read);margin:14px 0}
+.plDetail p{font-size:15px;line-height:1.55}
+.plJump{display:none}
+.plDetail .still{margin:0 auto;width:min(100%,39vh)}
+.plDetail .still button{aspect-ratio:1.6}
+.plDetail .still figcaption{font-size:11px;padding-top:5px;text-align:center}
+.plDetail .still img{object-fit:contain}
+.plActions{margin:14px 0 12px;gap:8px}
+.plActions .action{padding:0 16px}
+.plDetail a{display:block;font-weight:650;font-size:13px;line-height:1.45;padding:7px 0;color:var(--blue);text-decoration:underline;text-underline-offset:3px;overflow-wrap:anywhere}
+.plRef{font-size:12px;padding:8px 0}
+.plRef a{display:inline}
+.plRef summary{cursor:zoom-in;display:flex;align-items:center;gap:14px;font-weight:600;line-height:1.55;font-size:13px;margin:0 0 9px}
+.plRef img{width:auto;height:auto;max-height:116px;max-width:40%;border-radius:4px;object-fit:contain}
+.plRef small{display:block;color:var(--blue);text-decoration:underline;text-underline-offset:3px}
+.plRef details[open] summary{flex-direction:column;align-items:flex-start;cursor:zoom-out;gap:6px}
+.plRef details[open] img{max-width:100%;max-height:70vh}
+.plRef details[open] small{display:none}
+.plGrid nav{grid-column:1;grid-row:1;columns:2;column-gap:20px}
+.plGrid nav section{min-width:0;break-inside:avoid;padding-bottom:18px}
+.plRow{display:flex;text-align:left;align-items:center;gap:10px;border-top:1px solid var(--line);width:100%;min-height:52px;padding:8px 4px;font-size:13px;line-height:1.32;font-weight:650}
+.plRow b{display:grid;place-items:center;flex:none;width:30px;height:30px;background:#dfe6dc;color:var(--ink);border-radius:50%;font-size:12px}
+.plRow:hover,.plRow[aria-pressed=true]{color:var(--terra);background:#f6eedc}
+.plRow[aria-pressed=true] b{color:white;background:var(--terra)}
+.plNote{font-size:13px;line-height:1.6;color:var(--dim);max-width:90ch;padding:18px 0}
+@media (max-width:930px),(max-height:590px){
+ .plGrid{display:flex;flex-direction:column;gap:18px}
+ .plDetail,.plGrid nav{width:100%;position:static}
+ .plDetail{padding:18px}
+ .plDetail h3{font-size:25px;margin:10px 0}
+ .plDetail p{font-size:14px}
+ .plJump{display:inline-flex}
+ .plAll{display:none}
+ .plActions{margin:12px 0}
+ .plDetail .still{width:min(100%,320px)}
+}
+@media (max-width:610px){
+ .plGrid nav{display:flex;flex-direction:column;gap:12px}
+ .plGrid nav section{width:100%;padding-bottom:0}
+ .plRow{min-height:44px;font-size:14px}
+}
+/* At the square the credit, time and model controls can span more than
+   one line. Let the actual footer height set the clearance for walking. */
+#squareGuide:not([hidden]){
+ display:inline-flex;align-items:center;padding:6px 11px;background:#fcf1d8;color:#183346;
+ font-weight:700;font-size:12px;line-height:1.32;border-radius:20px;pointer-events:auto;
+ text-shadow:none;white-space:nowrap
+}
+.clean #squareGuide,.shooting #squareGuide{display:none!important}
+#hud:has(#plateiaSurface:not([hidden])){
+ display:grid;grid-template-rows:1fr auto auto;grid-template-columns:minmax(0,1fr);
+ row-gap:7px;padding:0 var(--edge) calc(7px + var(--safeB))
+}
+#hud:has(#plateiaSurface:not([hidden])) > :where(#lower,.hudfoot){
+ position:relative;inset:auto;min-width:0;grid-column:1
+}
+#hud:has(#plateiaSurface:not([hidden])) > #lower{grid-row:2}
+#hud:has(#plateiaSurface:not([hidden])) > .hudfoot{grid-row:3;row-gap:3px}
+@media(max-width:600px){
+ #hud:has(#plateiaSurface:not([hidden])){padding-inline:15px}
+ #squareGuide:not([hidden]){font-size:10px;padding:4px 8px}
+ #buttons:has([data-go^="plateia:"]) .ico{min-width:39px}
+}
+
+/* Private mural viewer at the southern edge of the square */
+.mwOpen{background:#e2d4b8;color:#213b40;max-width:100%}
+.mwOpen:hover{background:#ddd1af}
+#panel.wall{--pad:clamp(18px,4vw,36px);width:min(505px,100%);text-align:left}
+#panel.wall .diahead h2{font-size:clamp(26px,3.8vw,33px);line-height:1.13}
+.mwBox{padding:0 var(--pad) calc(var(--pad) + var(--safeB));font-size:14px;line-height:1.52}
+.mwText{font-size:16px;line-height:1.55;margin:6px 0 17px}
+.mwSource{display:grid;grid-template-columns: minmax(136px,43%) minmax(0,1fr);align-items:center;gap:14px;padding:14px 0;border-top:1px solid var(--line)}
+.mwSource small{display:block;color:var(--dim);font-size:12px}
+.mwBox a{color:var(--blue);text-decoration:underline;text-underline-offset:3px;font-weight:650;overflow-wrap:anywhere}
+.mwSource button.action{padding:0 10px;justify-content:center;line-height:1.2;font-size:14px}
+.mwSource button:disabled{opacity:.73;cursor:progress}
+.mwStatus:empty{display:none}
+.mwStatus{padding:11px 14px;background:#dfe9de;border-radius:9px;color:#294a44;font-weight:650}
+.mwInfo{font-size:13px;color:var(--dim);line-height:1.56;margin:12px 0 18px}
+.mwBox details{border-top:1px solid var(--line)}
+.mwBox summary{cursor:pointer;padding:14px 0;font-weight:700}
+.mwBox details[open]{padding-bottom:18px}
+.mwBox details[open] summary{padding-bottom:4px}
+.mwFooter{border-top:1px solid var(--line);padding-top:18px;display:flex;flex-wrap:wrap;gap:9px}
+.mwFooter button.action{height:auto;min-height:44px;font-size:14px;padding:0 16px}
+@media (max-width:420px){
+ .mwSource{gap:10px}
+ .mwSource button.action{font-size:13px}
+ .mwSource .action svg{display:none}
+ .mwSource a{font-size:13px}
+ .mwText{font-size:15px}
+ .mwFooter button.action{padding:0 11px}
+}
+.mwFull{overflow:auto;touch-action:pan-x pan-y;overscroll-behavior:contain}
+.mwFull img{display:block;cursor:zoom-in}
+.mwFull.zoomed img{height:auto;width:auto;max-width:none;max-height:none;cursor:zoom-out}
+#buttons button.action.mwFlip{flex:1 1 auto;padding:0 12px;min-width:0;justify-content:center}
+@media (max-width:430px){
+ #buttons button.action.mwFlip{font-size:13px;padding:0 6px}
+}
+@media (max-height:480px){
+ #photo .mwFull+footer{padding:9px 16px}
+ #photo .mwFull+footer h2{font-size:16px}
+ #photo .mwFull+footer p{display:none}
+}
+.mwLoading{position:absolute;inset:30% 10%;display:grid;place-content:center;color:#fff;text-align:center}
+.mwFull img[hidden]{display:none}
+.mwActions{display:flex;align-items:center;gap:8px;flex-shrink:0;flex-wrap:wrap}
+#photo .mwActions button.action{padding:0 15px;justify-content:center}
+#photo .mwActions button.glass{border:1px solid #819597}
+#photo .mwCompare p{max-width:680px}
+@media (max-width:740px){
+ #photo footer.mwCompare{flex-wrap:wrap;gap:11px;padding:13px 15px calc(13px + var(--safeB))}
+ #photo .mwCompare h2{font-size:19px}
+ #photo .mwActions button.action{font-size:13px;padding:0 12px}
+ #photo .mwCompare p{font-size:11px}
+}
+@media (max-height:480px){
+ #photo footer.mwCompare{padding:8px 13px;gap:5px}
+ #photo .mwActions button.action{font-size:12px;padding:0 9px;height:36px}
+ #photo .mwCompare h2{font-size:15px}
+}
 
 /* A short list of stops and an unobstructed view of the location. */
 .fcScroll{padding:0 var(--pad) calc(var(--pad) + var(--safeB))}

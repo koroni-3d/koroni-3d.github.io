@@ -2,6 +2,12 @@
 
 [Περιήγηση στα ελληνικά](https://koroni-3d.github.io/?lang=el) · [Rundgang auf Deutsch](https://koroni-3d.github.io/?lang=de)
 
+## Έκδοση 07 · Πλατεία Αγίου Δημητρίου
+
+[Λιμάνι](https://koroni-3d.github.io/?lang=el&safe=1) · [Πλατεία](https://koroni-3d.github.io/?lang=el&safe=1&place=plateia) · [Κεντρική είσοδος](https://koroni-3d.github.io/?lang=el&safe=1&place=dimdoor) · [Μέσα στον ναό](https://koroni-3d.github.io/?lang=el&safe=1&place=dimin) · [Στενό της αγοράς](https://koroni-3d.github.io/?lang=el&safe=1&place=plw3) · [Τα Κολλητήρια](https://koroni-3d.github.io/?lang=el&safe=1&place=kollitiria)
+
+Σύγκρινε την ίδια πρόσοψη τον [Δεκέμβριο του 2012](https://koroni-3d.github.io/?lang=el&safe=1&era=fire&place=timesgrill), τον [Αύγουστο του 2017](https://koroni-3d.github.io/?lang=el&safe=1&era=rest&place=timesgrill) και [σήμερα](https://koroni-3d.github.io/?lang=el&safe=1&place=timesgrill). Η πινακίδα του 2012 μένει κενή επειδή δεν τεκμηριώνεται η επωνυμία. Οι χρονολογίες δείχνουν στιγμές της αναπαράστασης. Η ακριβής ημερομηνία αλλαγής χρήσης παραμένει άγνωστη.
+
 ## Η εικονική πόλη
 
 Περπάτησε από την προκυμαία έως την Παναγία Ελεήστρια. Δοκίμασε το πλήκτρο M για τον χάρτη ή επίλεξε μια από τις πέντε στάσεις. Με W, A, S, D κινείσαι. Σύρε με το ποντίκι ή ενεργοποίησε την ελεύθερη θέαση με Q. Το Esc απελευθερώνει τον δείκτη.
@@ -24,10 +30,16 @@
 - [Χάρτης περιπάτων](https://koroni-3d.github.io/Koroni-Wege.html?lang=el)
 - [Από το λιμάνι στο παγωτατζίδικο](https://koroni-3d.github.io/?lang=el&safe=1&era=now&place=gelatoin&walk=1)
 - [Βιβλίο περιήγησης](Koroni-Lesebuch.html?lang=el)
-- [Μικρή έκδοση σε ένα αρχείο](Koroni-Mini.html)
+- [Μικρή έκδοση · αρχείο της 22.12.2026](Koroni-Mini.html)
 - [Πηγές και δικαιώματα](docs/PIGES.md)
 
 Οι δεκαπέντε εποχές είναι τεκμηριωμένες μελέτες με υποθετικές συμπληρώσεις. Για αρκετά κτίρια γνωρίζουμε μόνο το περίγραμμα. Οι αποστάσεις αφορούν το μοντέλο. Ο χάρτης και οι ιστορικές διαδρομές δεν προορίζονται για πλοήγηση στην πραγματική πόλη. Οι προσωπικές σου φωτογραφίες παραμένουν στη συσκευή σου.
+
+## Version 07 · Platz vor Agios Dimitrios
+
+[Hafen](https://koroni-3d.github.io/?lang=de&safe=1) · [Platz](https://koroni-3d.github.io/?lang=de&safe=1&place=plateia) · [Haupteingang](https://koroni-3d.github.io/?lang=de&safe=1&place=dimdoor) · [Kircheninneres](https://koroni-3d.github.io/?lang=de&safe=1&place=dimin) · [Marktgasse](https://koroni-3d.github.io/?lang=de&safe=1&place=plw3) · [Τα Κολλητήρια](https://koroni-3d.github.io/?lang=de&safe=1&place=kollitiria)
+
+Vergleiche dieselbe Ladenfront im [Dezember 2012](https://koroni-3d.github.io/?lang=de&safe=1&era=fire&place=timesgrill), im [August 2017](https://koroni-3d.github.io/?lang=de&safe=1&era=rest&place=timesgrill) und [heute](https://koroni-3d.github.io/?lang=de&safe=1&place=timesgrill). Für 2012 fehlt ein sicherer Geschäftsname. Die Ansicht von 2017 zeigt Ο Παγώνας, die heutige Τα Κολλητήρια. Der genaue Zeitpunkt des Wechsels ist offen.
 
 ## Die virtuelle Stadt
 
@@ -52,7 +64,7 @@ Wähle einen von fünf Einstiegen oder gehe vom Hafen bis zur Wallfahrtskirche P
 - [Direkt zum Hafen mit geringeren Grafikanforderungen](https://koroni-3d.github.io/?lang=de&safe=1)
 - [Rundgang ohne WebGL](https://koroni-3d.github.io/?lang=de&cpu=1)
 - [Lesebuch](Koroni-Lesebuch.html?lang=de)
-- [Kleine Ausgabe in einer Datei](Koroni-Mini.html)
+- [Kleine Ausgabe · Archiv vom 22.12.2026](Koroni-Mini.html)
 - [Quellen und Rechte](docs/QUELLEN.md)
 
 Die fünfzehn Zeitschnitte enthalten dokumentierte Befunde und gekennzeichnete Annahmen. Für viele Gebäude kennen wir nur den Umriss. Weglängen sind Modellwerte. Der historische Stadtplan und die Modellwege eignen sich ausschließlich für den virtuellen Besuch. Eigene Fotos bleiben auf deinem Gerät.

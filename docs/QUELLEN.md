@@ -1,5 +1,14 @@
 # Κορώνη Μεσσηνίας · Quellen und Rechte
 
+## Agios Dimitrios und Plateia · Version 07
+
+- [Rauenstein · 2009](https://commons.wikimedia.org/wiki/File:Koroni_church.jpg) · [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/)
+- [C messier · 2017](https://commons.wikimedia.org/wiki/File:Άγιος_Δημήτριος,_Κορώνη_1324.jpg) · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)
+
+Koroni 3D hat Perspektive und Farben der Aufnahmen angepasst. Die Westfassade der Kirche verwendet Details aus beiden Fotos. Die Ausschnitte E3 und S1 stammen aus dem Foto vom 5. August 2017. Die bearbeiteten Texturen der Westfassade und des Platzes sowie die beiden Ausschnitte stehen unter [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Die Ansichten aus dem Modell sind Rekonstruktionen. Verdeckte Partien und unbekannte Maße bleiben Schätzungen.
+
+Für die Wandbilder ist die [Aufnahme von Jens Thieme aus dem Jahr 2025](https://thie.me/motorhome-trip-spring-2025-western-balkans-greece/koroni-in-white-a-curious-corner-of-the-peloponnese) verlinkt. Das Foto wird erst auf Wunsch von der externen Quelle geladen. Die [Bildnachweise](credits.csv) nennen für die verwendeten Fotoausschnitte jeweils Urheber, Lizenz und Bearbeitung.
+
 Virtuelle Aufnahmen wurden aus dem Modell gerendert. Für die Archivbilder gelten die jeweiligen Urheber- und Nutzungsrechte.
 
 Sechs Aufnahmen von Machiel Kiel erscheinen ausschließlich im Rahmen der Publikation. Die Bedingungen stehen beim NIT.
