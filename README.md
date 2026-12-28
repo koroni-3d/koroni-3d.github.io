@@ -1,5 +1,9 @@
 # Κορώνη Μεσσηνίας · Koroni
 
+**[09 · Σχέδιο αναπαράστασης / Bauplan](docs/atlas-09/README.md)** · [Κατάσταση / Status #4](https://github.com/koroni-3d/koroni-3d.github.io/issues/4) · [100 βήματα / 100 Aufgaben](docs/atlas-09/Aufgaben.md) · [Άτλας / Karte](docs/atlas-09/Koroni-Atlas.pdf) · [Οδηγίες / Arbeitsablauf](docs/atlas-09/AGENTS.md)
+
+Στον κλάδο αυτό οργανώνουμε την επόμενη έκδοση. Η 08 παραμένει online. Dieser Zweig enthält den Arbeitsplan. Die folgenden Rundgänge zeigen weiterhin Ausgabe 08.
+
 [Περιήγηση στα ελληνικά](https://koroni-3d.github.io/?lang=el) · [Rundgang auf Deutsch](https://koroni-3d.github.io/?lang=de)
 
 ## Έκδοση 08 · Πλατεία Αγίου Δημητρίου
