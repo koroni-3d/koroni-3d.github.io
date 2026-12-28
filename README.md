@@ -2,7 +2,11 @@
 
 [Περιήγηση στα ελληνικά](https://koroni-3d.github.io/?lang=el) · [Rundgang auf Deutsch](https://koroni-3d.github.io/?lang=de)
 
-## Έκδοση 07 · Πλατεία Αγίου Δημητρίου
+## Έκδοση 08 · Πλατεία Αγίου Δημητρίου
+
+**Στην αγορά και την πλατεία**
+
+[Από το περίπτερο](https://koroni-3d.github.io/?lang=el&safe=1&place=plw3) · [Τα Κολλητήρια](https://koroni-3d.github.io/?lang=el&safe=1&place=kollitiria) · [Η Ραχήλ](https://koroni-3d.github.io/?lang=el&safe=1&place=rachel) · [Περίπτερο στη σκάλα](https://koroni-3d.github.io/?lang=el&safe=1&place=periptero) · [Αθηναϊκόν](https://koroni-3d.github.io/?lang=el&safe=1&place=athinaikonin) · [Σάββας](https://koroni-3d.github.io/?lang=el&safe=1&place=savvasin) · [Σύγκριση με το Blender και φωτογραφικές πηγές](docs/Marktgasse.md)
 
 [Λιμάνι](https://koroni-3d.github.io/?lang=el&safe=1) · [Πλατεία](https://koroni-3d.github.io/?lang=el&safe=1&place=plateia) · [Κεντρική είσοδος](https://koroni-3d.github.io/?lang=el&safe=1&place=dimdoor) · [Μέσα στον ναό](https://koroni-3d.github.io/?lang=el&safe=1&place=dimin) · [Στενό της αγοράς](https://koroni-3d.github.io/?lang=el&safe=1&place=plw3) · [Τα Κολλητήρια](https://koroni-3d.github.io/?lang=el&safe=1&place=kollitiria)
 
@@ -30,12 +34,16 @@
 - [Χάρτης περιπάτων](https://koroni-3d.github.io/Koroni-Wege.html?lang=el)
 - [Από το λιμάνι στο παγωτατζίδικο](https://koroni-3d.github.io/?lang=el&safe=1&era=now&place=gelatoin&walk=1)
 - [Βιβλίο περιήγησης](Koroni-Lesebuch.html?lang=el)
-- [Μικρή έκδοση · αρχείο της 22.12.2026](Koroni-Mini.html)
+- [Μικρή έκδοση 08](Koroni-Mini.html)
 - [Πηγές και δικαιώματα](docs/PIGES.md)
 
 Οι δεκαπέντε εποχές είναι τεκμηριωμένες μελέτες με υποθετικές συμπληρώσεις. Για αρκετά κτίρια γνωρίζουμε μόνο το περίγραμμα. Οι αποστάσεις αφορούν το μοντέλο. Ο χάρτης και οι ιστορικές διαδρομές δεν προορίζονται για πλοήγηση στην πραγματική πόλη. Οι προσωπικές σου φωτογραφίες παραμένουν στη συσκευή σου.
 
-## Version 07 · Platz vor Agios Dimitrios
+## Version 08 · Platz vor Agios Dimitrios
+
+**In der Marktgasse und am Platz**
+
+[Ab Kiosk](https://koroni-3d.github.io/?lang=de&safe=1&place=plw3) · [Τα Κολλητήρια](https://koroni-3d.github.io/?lang=de&safe=1&place=kollitiria) · [Bäckerei Η Ραχήλ](https://koroni-3d.github.io/?lang=de&safe=1&place=rachel) · [Kiosk an der Treppe](https://koroni-3d.github.io/?lang=de&safe=1&place=periptero) · [Αθηναϊκόν](https://koroni-3d.github.io/?lang=de&safe=1&place=athinaikonin) · [Σάββας](https://koroni-3d.github.io/?lang=de&safe=1&place=savvasin) · [Bildvergleich und Originalquellen](docs/Marktgasse.md)
 
 [Hafen](https://koroni-3d.github.io/?lang=de&safe=1) · [Platz](https://koroni-3d.github.io/?lang=de&safe=1&place=plateia) · [Haupteingang](https://koroni-3d.github.io/?lang=de&safe=1&place=dimdoor) · [Kircheninneres](https://koroni-3d.github.io/?lang=de&safe=1&place=dimin) · [Marktgasse](https://koroni-3d.github.io/?lang=de&safe=1&place=plw3) · [Τα Κολλητήρια](https://koroni-3d.github.io/?lang=de&safe=1&place=kollitiria)
 
@@ -64,7 +72,7 @@ Wähle einen von fünf Einstiegen oder gehe vom Hafen bis zur Wallfahrtskirche P
 - [Direkt zum Hafen mit geringeren Grafikanforderungen](https://koroni-3d.github.io/?lang=de&safe=1)
 - [Rundgang ohne WebGL](https://koroni-3d.github.io/?lang=de&cpu=1)
 - [Lesebuch](Koroni-Lesebuch.html?lang=de)
-- [Kleine Ausgabe · Archiv vom 22.12.2026](Koroni-Mini.html)
+- [Kleine Ausgabe 08](Koroni-Mini.html)
 - [Quellen und Rechte](docs/QUELLEN.md)
 
 Die fünfzehn Zeitschnitte enthalten dokumentierte Befunde und gekennzeichnete Annahmen. Für viele Gebäude kennen wir nur den Umriss. Weglängen sind Modellwerte. Der historische Stadtplan und die Modellwege eignen sich ausschließlich für den virtuellen Besuch. Eigene Fotos bleiben auf deinem Gerät.

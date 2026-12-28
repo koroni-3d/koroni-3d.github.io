@@ -485,6 +485,8 @@ dt{font-weight:800}dd{margin:0;font-weight:530}
 #photo footer{display:flex;align-items:center;justify-content:space-between;padding:18px 26px calc(21px + var(--safeB));gap:18px}
 #photo .overline{color:var(--gold);font-size:10px;line-height:1.52;margin-bottom:6px}
 #photo h2{font-size:26px}#photo footer p{font-size:12px;margin-top:5px}
+#photo .shopSource{display:inline-block;padding:6px 0;text-underline-offset:3px;color:#ffda90}
+#photo .shopSource:focus-visible{outline:2px solid currentColor;outline-offset:3px}
 #photo a.action{text-decoration:none}
 #photo .glass{background:#081a24a3}
 /* Map, in metres with north up */

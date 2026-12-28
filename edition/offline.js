@@ -17,7 +17,7 @@
   };
   async function get(name,size,expected){
    const url=new URL(name,base);
-   if(name.startsWith('edition/')||name==='koroni.js')url.searchParams.set('v','07-7191d989');
+   if(name.startsWith('edition/')||name==='koroni.js'||["assets/materials/plateia-light-08.png","assets/materials/plateia-probes-08.webp","assets/views/athinaikonin.webp","assets/views/kollitiria.webp","assets/views/periptero.webp","assets/views/plw3.webp","assets/views/rachel.webp","assets/views/savvasin.webp"].includes(name))url.searchParams.set('v','08-fcd34d39db');
    if(!url.href.startsWith(base.href)||url.origin!==location.origin)throw Error('Local resource required');
    for(let tries=0;;tries++){
     try{
