@@ -1,12 +1,16 @@
 # Κορώνη · 100 επόμενα βήματα / Arbeitsplan 09
 
-**[Ζωντανή κατάσταση / Aktueller Status #4](https://github.com/koroni-3d/koroni-3d.github.io/issues/4)** · [Κανόνες / Bauweise](Arbeitsregel.md) · [Διαδικασία / Tagesablauf](AGENTS.md) · [Άτλας / Karte](Koroni-Atlas.pdf) · [Αρίθμηση / Register](daten/README.md)
+**[Ζωντανή κατάσταση / Aktueller Status #4](https://github.com/koroni-3d/koroni-3d.github.io/issues/4)** · [Κανόνες / Bauweise](Arbeitsregel.md) · [Διαδικασία / Arbeitsablauf](AGENTS.md) · [Άτλας / Karte](Koroni-Atlas.pdf) · [Αρίθμηση / Register](daten/README.md)
 
 **29.12.2026 · Europe/Athens** · Σειρά προτεραιότητας, όχι χρονοδιάγραμμα. Prioritäten, keine Termin- oder Fertigstellungszusage. Eine abgeschlossene Recherche gibt ein Gebäude niemals automatisch frei. Eine offene Position darf weder ergänzt noch stillschweigend entfernt werden.
 
+**09.2 · Κατάργηση ημερήσιου ορίου / Auswahl nach Aufgabennummer.** Die 100 ursprünglichen Kennungen bleiben erhalten. Weitere Einzel-Issues und die aktuelle Reihenfolge stehen in [#4](https://github.com/koroni-3d/koroni-3d.github.io/issues/4). Zuerst K09-101 und K09-102, Bewegungsdaten und Motion Matching. Die technische Kontrolle K09-113 ist Voraussetzung für die persönliche Grafikentscheidung K09-114. Aufträge einzeln, als Liste oder als Bereich ausführen. Auch 10 oder 50 nacheinander am selben Tag sind zulässig. Keine automatischen Starts und keine Zusatzkosten.
+
+Επιλογή με κωδικό, λίστα ή εύρος χωρίς ημερήσιο όριο. Πρόσθετοι κωδικοί και σειρά στο #4. Πρώτα η κίνηση και η επιλογή έκδοσης. Κάθε νέα γραφική εργασία προϋποθέτει προσωπική έγκριση στο #22.
+
 ## Οδηγίες · Anwendung
 
-1. **Μία εργασία / Genau ein Auftrag.** Vor dem Start [#4](https://github.com/koroni-3d/koroni-3d.github.io/issues/4) und das verlinkte Einzel-Issue lesen. Der Stand in diesem Dokument ist eine datierte Planfassung. Im Zweifel die Arbeit sperren, bis ein Widerspruch geklärt ist. `WAIT` wartet auf Auswahl oder Vorbedingungen. `BLOCKED` hat eine bereits bekannte Sperre. Nur ein markiertes `READY` darf übernommen werden.
+1. **Μία κάθε φορά / Ein Auftrag gleichzeitig.** Vor dem Start [#4](https://github.com/koroni-3d/koroni-3d.github.io/issues/4) und das verlinkte Einzel-Issue lesen. Der Stand in diesem Dokument ist eine datierte Planfassung. Im Zweifel die Arbeit sperren, bis ein Widerspruch geklärt ist. `WAIT` wartet auf Auswahl oder Vorbedingungen. `BLOCKED` hat eine bereits bekannte Sperre. Nur ein markiertes `READY` darf übernommen werden.
 2. **Προϋποθέσεις / Voraussetzungen.** Die Nummern unter „Vorher“ sind Mindestabhängigkeiten. Die [Bau- und Prüfregeln](Arbeitsregel.md) gelten zusätzlich immer. R sucht und prüft Belege. M setzt ein Bauteil um. W bearbeitet einen Weg. S entwickelt eine isolierte Funktion. Q prüft unabhängig. Ein positives Ergebnis aus einer anderen Aufgabe ersetzt kein fehlendes Aufmaß. Das Fotoarchiv ist vor jeder Recherche zu prüfen.
 3. **Τεκμήρια / Quellen.** P, B und W im [Register](daten/README.md) nachschlagen. V kennzeichnet Nutzungen. L führt zum örtlichen [Branchenverzeichnis](Betriebe.md). AD verweist auf [B-000001](B-000001.md). Weitere Kürzel sind Fundschlüssel des Fotoarchivs. Externe erhalten freigegebene Quellen im Einzel-Issue. Fehlt ein Prüfbeleg, keine Freigabe und kein Zugriff auf private Daten. Fragezeichen kennzeichnen Hypothesen.
 4. **Αποτέλεσμα / Abnahme.** Pro Aufgabe eine Ergebnisdatei oder ein abgegrenzter Änderungsstand, Quellen mit Datum und Nutzungsrecht, dokumentierter Test sowie offene Punkte. Nur ein unabhängiger Prüfer darf schließen. Ist nur eine Teilfrage ausführbar, sie vor der Übernahme als eigenen kleineren Auftrag festhalten. Keine Schätzung als vollständige Bearbeitung verkaufen.
