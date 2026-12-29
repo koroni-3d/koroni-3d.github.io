@@ -2,22 +2,23 @@
 
 **[Αριθμημένες εργασίες / Auftragsstatus #4](https://github.com/koroni-3d/koroni-3d.github.io/issues/4)**  ·  [100 βήματα / 100 Aufgaben](Aufgaben.md)  ·  [Χάρτης / Kartenatlas](Koroni-Atlas.pdf)  ·  [3D · 08](https://koroni-3d.github.io/?lang=el&safe=1)
 
-**29.12.2026 · Europe/Athens**
+**29.12.2026 · Europe/Athens** · [Hermes · Ανάθεση / Übergabe](Hermes.md) · [09.3 · Διαδικασία / Ablauf](AGENTS.md) · [Εκδόσεις / Versionen](https://koroni-3d.github.io/versions/?lang=el)
 
 Η σημερινή έκδοση 08 παραμένει online. Στην επόμενη έκδοση εμφανίζονται μόνο τα κτίρια που ελέγχθηκαν για τη σωστή θέση και τη συγκεκριμένη εποχή.
 
-Die öffentliche 08 bleibt unverändert. Ab dem nächsten Stand dürfen nur geprüfte Gebäude am richtigen Ort und für den jeweiligen Zeitstand sichtbar sein.
+Der öffentliche 3D-Rundgang bleibt auf 08. Ab dem nächsten Stand dürfen nur geprüfte Gebäude am richtigen Ort und für den jeweiligen Zeitstand sichtbar sein.
 
 | Κατάσταση / Status | Εργασία / Aufgabe | Αποτέλεσμα / Ergebnis |
 |---|---|---|
 | DONE | [K09-001 · Γεωαναφορά / Koordinaten](K09-001.md) | [#3](https://github.com/koroni-3d/koroni-3d.github.io/issues/3) · Η μετατροπή λειτουργεί / Umrechnung bestätigt |
 | DONE | [K09-002 · Άγιος Δημήτριος](https://github.com/koroni-3d/koroni-3d.github.io/issues/5) | Μόνο έρευνα / Recherche abgeschlossen. Die tatsächlichen Mauerkanten sind ungeklärt. |
 | DONE | [K09-003 · Έλεγχος έκδοσης 08](https://github.com/koroni-3d/koroni-3d.github.io/issues/6) | Απογραφή / Bestand, Erkundungswege und Abweichungen dokumentiert. |
-| WAIT | [K09-101 · Κίνηση / Third-Person](https://github.com/koroni-3d/koroni-3d.github.io/issues/8) · [K09-102 · Εκδόσεις / Menü](https://github.com/koroni-3d/koroni-3d.github.io/issues/9) | Πρώτη προτεραιότητα / Zuerst Bewegung und Auswahl im Spiel. [Motion Matching](https://github.com/koroni-3d/koroni-3d.github.io/issues/11) folgt nach dem Skelettabgleich. |
+| DONE | [K09-101](https://github.com/koroni-3d/koroni-3d.github.io/issues/8) – [K09-110](https://github.com/koroni-3d/koroni-3d.github.io/issues/17) · Κίνηση και εκδόσεις / Bewegung und Versionen | Εσωτερική δοκιμή δέκα εργασιών / Zehn intern geprüfte Aufgaben. Spielbar im öffentlichen Rundgang bleibt 08. |
+| WAIT | [K09-111](https://github.com/koroni-3d/koroni-3d.github.io/issues/18) · [K09-112](https://github.com/koroni-3d/koroni-3d.github.io/issues/19) · [K09-072](https://github.com/koroni-3d/koroni-3d.github.io/issues/20) · [K09-113](https://github.com/koroni-3d/koroni-3d.github.io/issues/21) | Χωρίς ανάθεση / Rückmeldung, optionale Unreal-Prüfung, Gehweg und gemeinsamer Spieltest. Vor jeder Übernahme #4 prüfen. |
 | BLOCKED | [K09-114 · Γραφικά / Grafik](https://github.com/koroni-3d/koroni-3d.github.io/issues/22) | Μόνο μετά την προσωπική έγκριση / Gesperrt bis zur persönlichen Zustimmung nach dem [Spieltest](https://github.com/koroni-3d/koroni-3d.github.io/issues/21). |
 | OPEN | [Πλήρης οικισμός / Ortsbestand](daten/README.md) | Δεν υπάρχει ακόμη πλήθος επαληθευμένων κτιρίων για το σύνολο του οικισμού. Die Gesamtzahl der realen Gebäude ist noch unbekannt. |
 
-**09.2 · 29.12.2026** · [#4](https://github.com/koroni-3d/koroni-3d.github.io/issues/4) bestimmt die Reihenfolge. Auswahl nach Aufgabennummer, Liste oder Bereich. Keine Tagesgrenze. Auch 10 oder 50 sind nacheinander möglich. Prüfnachweis je Nummer, keine zusätzlichen Kosten oder automatische Ausführung. Οι εργασίες επιλέγονται με αριθμό, χωρίς ημερήσιο όριο. Ανεξάρτητος έλεγχος για καθεμία. Η 08 παραμένει online.
+**09.3 · 29.12.2026** · [#4](https://github.com/koroni-3d/koroni-3d.github.io/issues/4) bestimmt die Reihenfolge. Auswahl nach Aufgabennummer, Liste oder Bereich. Keine Tagesgrenze. Auch 10 oder 50 sind nacheinander möglich. Prüfnachweis je Nummer, keine zusätzlichen Kosten oder automatische Ausführung. Οι εργασίες επιλέγονται με αριθμό, χωρίς ημερήσιο όριο. Ανεξάρτητος έλεγχος για καθεμία. Η 08 παραμένει online.
 
 ## Πού ξεκινάμε · Der erste Bauabschnitt
 
