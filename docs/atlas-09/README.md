@@ -2,7 +2,9 @@
 
 **[Αριθμημένες εργασίες / Auftragsstatus #4](https://github.com/koroni-3d/koroni-3d.github.io/issues/4)**  ·  [100 βήματα / 100 Aufgaben](Aufgaben.md)  ·  [Χάρτης / Kartenatlas](Koroni-Atlas.pdf)  ·  [3D · 08](https://koroni-3d.github.io/?lang=el&safe=1)
 
-**29.12.2026 · Europe/Athens** · [Hermes · Ανάθεση / Übergabe](Hermes.md) · [09.3 · Διαδικασία / Ablauf](AGENTS.md) · [Εκδόσεις / Versionen](https://koroni-3d.github.io/versions/?lang=el)
+**30.12.2026 · Europe/Athens** · [Hermes · Ανάθεση / Übergabe](Hermes.md) · [09.4 · Διαδικασία / Ablauf](AGENTS.md) · [Εκδόσεις / Versionen](https://koroni-3d.github.io/versions/?lang=el)
+
+**Ανάληψη / Übernahme · 09.4** · Ο πράκτορας σχολιάζει στο επιμέρους θέμα με `ACTIVE` και κατόπιν με `REVIEW` ή `BLOCKED`. Ο Codex ελέγχει και προωθεί την εγκεκριμένη έκδοση. / Beauftragte Agenten melden die Übernahme im Einzel-Issue mit `ACTIVE`. Erst nach Bestätigung dort und in #4 beginnen. Nach `REVIEW` oder `BLOCKED` anhalten. Codex prüft und pusht die abgenommene Fassung. Erst nach Remote-Abgleich folgt `DONE`.
 
 Η σημερινή έκδοση 08 παραμένει online. Στην επόμενη έκδοση εμφανίζονται μόνο τα κτίρια που ελέγχθηκαν για τη σωστή θέση και τη συγκεκριμένη εποχή.
 
@@ -18,7 +20,7 @@ Der öffentliche 3D-Rundgang bleibt auf 08. Ab dem nächsten Stand dürfen nur g
 | BLOCKED | [K09-114 · Γραφικά / Grafik](https://github.com/koroni-3d/koroni-3d.github.io/issues/22) | Μόνο μετά την προσωπική έγκριση / Gesperrt bis zur persönlichen Zustimmung nach dem [Spieltest](https://github.com/koroni-3d/koroni-3d.github.io/issues/21). |
 | OPEN | [Πλήρης οικισμός / Ortsbestand](daten/README.md) | Δεν υπάρχει ακόμη πλήθος επαληθευμένων κτιρίων για το σύνολο του οικισμού. Die Gesamtzahl der realen Gebäude ist noch unbekannt. |
 
-**09.3 · 29.12.2026** · [#4](https://github.com/koroni-3d/koroni-3d.github.io/issues/4) bestimmt die Reihenfolge. Auswahl nach Aufgabennummer, Liste oder Bereich. Keine Tagesgrenze. Auch 10 oder 50 sind nacheinander möglich. Prüfnachweis je Nummer, keine zusätzlichen Kosten oder automatische Ausführung. Οι εργασίες επιλέγονται με αριθμό, χωρίς ημερήσιο όριο. Ανεξάρτητος έλεγχος για καθεμία. Η 08 παραμένει online.
+**09.4 · 30.12.2026** · [#4](https://github.com/koroni-3d/koroni-3d.github.io/issues/4) bestimmt die Reihenfolge. Auswahl nach Aufgabennummer, Liste oder Bereich. Keine Tagesgrenze. Auch 10 oder 50 sind nacheinander möglich. Prüfnachweis je Nummer, keine zusätzlichen Kosten oder automatische Ausführung. Οι εργασίες επιλέγονται με αριθμό, χωρίς ημερήσιο όριο. Ανεξάρτητος έλεγχος για καθεμία. Η 08 παραμένει online.
 
 ## Πού ξεκινάμε · Der erste Bauabschnitt
 
