@@ -8,6 +8,10 @@
 
 Die öffentliche 08 bleibt unverändert. Ab dem nächsten Stand dürfen nur geprüfte Gebäude am richtigen Ort und für den jeweiligen Zeitstand sichtbar sein.
 
+**K09-002 · Άγιος Δημήτριος** · [Ευρήματα / Befunde](K09-002/README.md) · [Διάγραμμα / Karte](K09-002/Vergleich.png) · [Έλεγχος / Gegenrechnung](K09-002/Kontrolle.md) · [Τρέχουσα κατάσταση / Aktueller Status #5](https://github.com/koroni-3d/koroni-3d.github.io/issues/5)
+
+### Αρχικό σχέδιο · Planstand vor der Übernahme von #5
+
 | Κατάσταση / Status | Εργασία / Aufgabe | Αποτέλεσμα / Ergebnis |
 |---|---|---|
 | DONE | [K09-001 · Γεωαναφορά / Koordinaten](K09-001.md) | [#3](https://github.com/koroni-3d/koroni-3d.github.io/issues/3) · Η μετατροπή λειτουργεί / Umrechnung bestätigt |
