@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="el">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#092d38">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; base-uri 'none'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'none'; object-src 'none'; form-action 'none'">
+  <meta name="description" content="Κορώνη Μεσσηνίας · Εικόνες, σχέδια και έλεγχοι των εκδόσεων 07, 08 και 09. Koroni in Messenien · Versionen und Bildvergleich.">
+  <title>Εκδόσεις · Κορώνη 3D</title>
+  <link rel="icon" href="seal.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="versions.css">
+  <script defer src="versions.js"></script>
+</head>
+<body>
+  <header class="mast">
+    <div class="wrap">
+      <div class="top">
+        <a class="brand" id="home" href="../?lang=el"><img width="46" height="46" alt="" src="seal.svg">
+          <span>ΚΟΡΩΝΗ<small>ΜΕΣΣΗΝΙΑΣ</small></span>
+        </a>
+        <nav class="langs" id="langs" aria-label="Γλώσσα">
+          <a lang="el" hreflang="el" href="?lang=el">ΕΛ</a>
+          <a lang="de" hreflang="de" href="?lang=de">DE</a>
+        </nav>
+      </div>
+      <div class="headline">
+        <h1 id="title">Εκδόσεις</h1>
+        <a class="button gold" id="walk" href="../?lang=el&amp;safe=1">Περιήγηση 08</a>
+      </div>
+      <span class="credit" id="coverCredit">3D · 08</span>
+    </div>
+  </header>
+  <main class="wrap" id="main">
+    <nav id="releases" aria-label="Εκδόσεις">
+      <a href="#K09-003"><b>09</b><span>Μελέτες</span></a>
+      <a href="#kollitiria"><b>08</b><span>Σύγκριση με την 07</span></a>
+    </nav>
+    <p id="summary">Η περιήγηση παραμένει στην έκδοση 08. Η 09 περιλαμβάνει μέχρι τώρα χάρτες και ελέγχους.</p>
+    <div id="fallback">
+      <a href="media/Vergleich.png">Άγιος Δημήτριος · Grundrisse</a> ·
+      <a href="media/Raster.png">Χάρτης · Karte</a> ·
+      <a href="../?lang=de&amp;safe=1">Rundgang 08</a> ·
+      <a href="https://github.com/koroni-3d/koroni-3d.github.io/issues/4">GitHub · 09</a>
+    </div>
+    <div id="review" hidden>
+      <nav id="places" aria-label="Θέματα"></nav>
+      <article class="stage">
+        <div id="visual"></div>
+        <section class="info" aria-labelledby="name">
+          <p class="eyebrow" id="tag"></p>
+          <h2 id="name" aria-live="polite"></h2>
+          <p id="result"></p>
+          <p id="limit"></p>
+          <details id="routes" hidden>
+            <summary></summary><p></p>
+          </details>
+          <div class="links" id="links"></div>
+          <div class="respond">
+            <button type="button" class="button primary" id="accept">Επιβεβαίωση</button>
+            <button type="button" class="text" id="change">Διόρθωση</button>
+          </div>
+        </section>
+      </article>
+      <div class="record">
+        <span id="record"></span>
+        <a id="comments" target="_blank" rel="noopener noreferrer"></a>
+      </div>
+      <p class="notice" id="notice"></p>
+    </div>
+  </main>
+  <footer>
+    <div class="wrap">
+      <nav id="sources"><a href="https://github.com/koroni-3d/koroni-3d.github.io/issues/4">GitHub</a></nav>
+      <p>© <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a> · <a href="https://opendatacommons.org/licenses/odbl/1-0/">ODbL 1.0</a> · © Microsoft Corporation · <a href="https://github.com/microsoft/GlobalMLBuildingFootprints">Global ML Building Footprints</a> · <a href="https://cdla.dev/permissive-2-0/">CDLA-Permissive 2.0</a></p>
+    </div>
+  </footer>
+  <dialog id="confirm" aria-labelledby="question" aria-describedby="explain">
+    <div class="dialogBody">
+      <p id="subject" class="eyebrow"></p>
+      <h2 id="question"></h2>
+      <p id="explain"></p>
+      <p id="privacy"></p>
+      <div class="respond">
+        <a id="github" target="_blank" rel="noopener noreferrer" class="button primary"></a>
+        <button type="button" class="text" id="cancel" autofocus></button>
+      </div>
+    </div>
+  </dialog>
+</body>
+</html>
