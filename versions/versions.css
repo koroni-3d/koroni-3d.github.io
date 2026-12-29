@@ -49,6 +49,27 @@ h2{font-size:clamp(1.95rem,2.6vw,2.65rem);text-wrap:balance;overflow-wrap:anywhe
 #releases b{font:580 1.65rem/1.15 Serif,serif;font-variant-numeric:lining-nums;color:inherit}
 #releases a[aria-current]{border-color:#b2502c;color:var(--sea)}
 #releases [aria-current] b{color:#a84925}
+#changes{border-bottom:1px solid var(--line);margin-top:5px}
+#changes summary{padding:14px 0;line-height:1.55}
+#changes summary span{margin-right:1em}
+#changes small{display:inline-block;font:650 .78rem/1.5 Manrope,Arial,sans-serif;letter-spacing:.015em;color:var(--quiet)}
+#notesTitle{font-size:1.04rem}
+.notesBody{padding:0 0 18px;font-size:.95rem;max-width:83ch}
+#notesList{margin:14px 0;display:grid;grid-template-columns:minmax(12em,1fr) 2fr;gap:12px 24px}
+#notesList dt{font-weight:770}
+#notesList small{display:block}
+#notesList dd{margin:0}
+#notesLimit{font-size:.92rem;color:var(--quiet)}
+#notesLinks{margin-top:8px;display:flex;flex-wrap:wrap;gap:0 24px}
+#notesLinks a{display:inline-flex;align-items:center;min-height:44px;font-weight:730;color:var(--a)}
+@media(max-width:680px){
+  #notesList{display:block}
+  #notesList dt{margin:12px 0 3px}
+  #notesList small{margin-left:8px;display:inline-block}
+  #notesDate{display:block}
+  #changes summary{padding-block:11px}
+  .notesBody{font-size:.91rem}
+}
 #summary{padding-top:18px;font-size:1.03rem}
 #places{flex-wrap:wrap;gap:8px;margin:17px 0 20px}
 #places a,.switches button{border:1px solid var(--line);border-radius:24px;padding:10px 17px;font-size:.86rem;font-weight:750;line-height:1.35}

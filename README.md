@@ -2,6 +2,8 @@
 
 [Περιήγηση στα ελληνικά](https://koroni-3d.github.io/?lang=el) · [Rundgang auf Deutsch](https://koroni-3d.github.io/?lang=de)
 
+[Εκδόσεις και αλλαγές](https://koroni-3d.github.io/versions/?lang=el&info=09.3) · [Versionen und Änderungen](https://koroni-3d.github.io/versions/?lang=de&info=09.3) · [Hermes · Οδηγίες και κείμενο ανάθεσης / Aufgaben und Starttext](https://github.com/koroni-3d/koroni-3d.github.io/blob/plan/koroni-09/docs/atlas-09/Hermes.md) · [09.3 · Συνεργασία / Mitarbeit](AGENTS.md) · [#4](https://github.com/koroni-3d/koroni-3d.github.io/issues/4)
+
 ## Έκδοση 08 · Πλατεία Αγίου Δημητρίου
 
 **Στην αγορά και την πλατεία**

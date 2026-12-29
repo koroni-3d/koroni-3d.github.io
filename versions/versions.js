@@ -151,7 +151,7 @@
       fragment = '#'+item.key+suffix;
       view = i===-1 ? pictures.slice(0,2).map(p=>p[0]).join(' / ') : pictures[i][0];
       if (userAction) history.replaceState(null,'',fragment);
-      for (const a of links) a.href = '?lang='+a.lang+fragment;
+      syncNavigation();
       options.forEach((b,k)=>b.setAttribute('aria-pressed',String(modes[k][0] === i)));
       frame.replaceChildren();
       frame.classList.toggle('split',i===-1);
@@ -196,6 +196,58 @@
   let selected, fragment, view;
   const tabs = Array.from($('releases').children);
   const links = Array.from($('langs').children);
+  // Release notes are not a playable release or a review subject.
+  const changes = $('changes');
+  const noteVersion = document.querySelector('meta[name="koroni-notes"]').content;
+  function syncNavigation() {
+    const details = changes.open ? '&info=' + noteVersion : '';
+    const focus = changes.open && !location.hash ? '' : (fragment || '');
+    for (const a of links) a.href = '?lang=' + a.lang + details + focus;
+    if (selected && fragment) {
+      const label = changes.open && !location.hash
+        ? $('notesTitle').textContent + ' · K09-110'
+        : selected.name + ' · ' + title + ' ' + version(selected);
+      document.title = label + ' · Κορώνη 3D';
+    }
+  }
+  function showChanges() {
+    changes.open = new URLSearchParams(location.search).get('info') === noteVersion;
+    changes.addEventListener('toggle', () => {
+      const current = new URL(location.href);
+      if (changes.open) current.searchParams.set('info', noteVersion);
+      else current.searchParams.delete('info');
+      if (current.href !== location.href) history.replaceState(null, '', current.href);
+      syncNavigation();
+    });
+    $('notesTitle').textContent = t('Κίνηση και εκδόσεις', 'Bewegung und Versionen');
+    $('notesDate').textContent = t('Ενημέρωση ', 'Hinweise ') + noteVersion + ' · 29.12.2026';
+    $('notesIntro').textContent = t(
+      'Η δημόσια περιήγηση παραμένει στην 08. Οι δέκα εργασίες K09-101 έως K09-110 ελέγχθηκαν σε εσωτερική δοκιμή στον φυλλομετρητή.',
+      'Öffentlich spielbar bleibt Version 08. Die zehn Aufgaben K09-101 bis K09-110 wurden in einer internen Browserfassung geprüft.');
+    const entries = [
+      ['101–104', t('Κάμερα και κίνηση', 'Kamera und Bewegung'),
+        t('Εναλλαγή πρώτου και τρίτου προσώπου, μενού εκδόσεων και Motion Matching με 14 δοκιμαστικές κινήσεις.',
+          'Wechsel zwischen Ego- und Third-Person-Ansicht, Versionsmenü und Motion Matching mit 14 eigenen Testbewegungen.')],
+      ['105–108', t('Βήματα και άλματα', 'Schritte und Sprünge'),
+        t('Έλεγχος εκκίνησης, στροφής, κίνησης των άκρων στο σπριντ, άλματος και επαφής των ποδιών με το έδαφος.',
+          'Anlaufen, Wenden, Arm- und Beinbewegungen beim Sprint, Springen und Bodenkontakt wurden geprüft.')],
+      ['109–110', t('Σύγκριση στο ίδιο σημείο', 'Vergleich am selben Ort'),
+        t('Αλλαγή μεταξύ δύο δοκιμαστικών εκδόσεων με διατήρηση θέσης και κατεύθυνσης. Το σχόλιο παραμένει προσχέδιο μέχρι να το στείλει ο χρήστης.',
+          'Beim Wechsel der beiden Teststände bleiben Position und Blickrichtung erhalten. Die Rückmeldung bleibt bis zum manuellen Absenden ein Entwurf.')]
+    ];
+    for (const [ids, label, copy] of entries) {
+      const dt = elem('dt', label);
+      dt.append(elem('small', 'K09-' + ids));
+      $('notesList').append(dt, elem('dd', copy));
+    }
+    $('notesLimit').textContent = t(
+      'Η δοκιμή έγινε χωρίς Unreal Engine. Η έγκριση για νέα γραφικά και η δημόσια έκδοση του παιχνιδιού εκκρεμούν.',
+      'Die Testfassung läuft ohne Unreal Engine. Die Freigaben für neue Grafik und für eine neue öffentliche Spielfassung stehen noch aus.');
+    $('notesLinks').setAttribute('aria-label', t('Πρόοδος και συνεργασία','Fortschritt und Mitarbeit'));
+    $('notesLinks').replaceChildren(
+      link(t('Έλεγχοι στο GitHub', 'Prüfberichte auf GitHub'), repo+'/issues/4'),
+      link(t('Hermes · Οδηγίες ', 'Hermes · Anleitung ') + noteVersion, repo+'/blob/plan/koroni-09/docs/atlas-09/Hermes.md'));
+  }
   const version = item => item.sha === base ? '08' : '09';
   const reviewName = item => 'KORONI-'+version(item)+'-'+item.key+'-'+item.sha.slice(0,7);
   const address = () => 'https://koroni-3d.github.io/versions/?lang='+lang+fragment;
@@ -207,7 +259,6 @@
     const is08 = item.sha === base;
     const list = is08 ? shops : inventory;
     const ver = version(item);
-    document.title = item.name+' · '+title+' '+ver+' · Κορώνη 3D';
     for (const a of links) {
       selectLink(a,a.lang===lang);
     }
@@ -217,8 +268,8 @@
     $('summary').textContent = is08 ?
       t('Η 08 είναι η έκδοση που μπορείς να περπατήσεις. Σύγκρινε έξι σημεία με εικόνες της 07 και αποδόσεις του Blender.',
         '08 ist begehbar. Vergleiche sechs Orte mit den Bildern aus 07 und den Blender-Renderings.') :
-      t('Για την 09 έχουν ολοκληρωθεί τρεις μελέτες. Η περιήγηση παραμένει στην 08.',
-        'Für 09 liegen drei Untersuchungen vor. Der begehbare Rundgang bleibt auf 08.');
+      t('Τρεις μελέτες για την 09. Τα κουμπιά ελέγχου αφορούν την επιλεγμένη εικόνα.',
+        'Drei Untersuchungen für 09. Die Rückmeldung bezieht sich auf das ausgewählte Bild.');
     const focused = $('places').contains(document.activeElement);
     $('places').replaceChildren(...list.map(x=>{
       const a = elem('a',x.label);
@@ -296,6 +347,7 @@
   $('accept').onclick = ()=>respond(true);
   $('change').onclick = ()=>respond(false);
   $('github').onclick = ()=>$('confirm').close();
+  showChanges();
   window.addEventListener('hashchange',paint);
   paint();
   $('fallback').hidden = true;
